@@ -23,7 +23,7 @@ No hay que reinstalar la APK. Solo se envían informes a ese chat, no se aceptan
 3. Mantén pulsado el mensaje de filtros que acabas de enviar y elige **Fijar**. Deja ese mensaje como el último fijado. El bot usará esos filtros en cada revisión.
 4. Si cambias de filtros en Campichollo, vuelve a compartirlos y fija el nuevo mensaje. Cambiarlos en el móvil no cambia el informe hasta que compartas la selección. Los filtros, incluido el texto de búsqueda, permanecen en ese chat privado; no se escriben en el GitHub público. No se incluyen los favoritos ni los filtros de la pestaña Comercios.
 
-Si el bot no encuentra un mensaje válido fijado, pide que lo configures en lugar de enviarte un informe con filtros distintos.
+Si el bot no encuentra filtros válidos fijados, el informe completo indica que muestra todo el catálogo. Las alertas del radar siguen esperando filtros fijados.
 
 ## Añadir un segundo chat privado sin sustituir el primero
 

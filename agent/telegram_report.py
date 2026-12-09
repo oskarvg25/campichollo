@@ -296,21 +296,24 @@ def main():
                 if not re.fullmatch(r"[1-9][0-9]*", chat):
                     raise ReportError("TELEGRAM_CHAT_ID debe corresponder a un chat privado.")
                 filters = get_filters(token, chat)
-            if args.preview or args.failed or filters is not None:
+            if args.preview or args.failed:
                 message = report(data, now, args.failed, filters)
-                if filters is not None and not args.failed:
-                    message = full_catalogue(message, data, filters)
-                    print("Informe completo preparado con los filtros del chat.")
             else:
-                message = ("Campichollo: la revisión terminó. Para recibir el informe con tus filtros, "
-                           "envíalos desde Ajustes de la app a este chat y fija ese mensaje en Telegram.")
+                fixed = filters is not None
+                if not fixed:
+                    filters = {**{k:"" for k in FILTER_TEXT}, "category":"", "familyOnly":False}
+                summary = report(data, now, filters=filters)
+                if not fixed:
+                    summary = summary.replace("Filtros: Toda España · todos los tipos",
+                        "Sin filtros fijados: catálogo de toda España. Puedes fijar tu selección desde la app.",1)
+                message = full_catalogue(summary, data, filters)
+                count = sum(matches(o, filters) for o in data.get("offers", []))
+                print(f"Informe completo preparado: {count} ofertas. Filtros fijados: {'sí' if fixed else 'no'}.")
             if args.preview:
                 print(message)
             else:
                 secondary = os.environ.get("TELEGRAM_SECOND_CHAT", "").strip()
-                send_reports(token, chat, message, secondary if filters is not None or args.failed else "")
-                if secondary and filters is None and not args.failed:
-                    print("No se envió al chat adicional: falta fijar los filtros en el chat principal.")
+                send_reports(token, chat, message, secondary)
         if not args.preview:
             print("Telegram confirmó el envío.")
     except ReportError as e:
