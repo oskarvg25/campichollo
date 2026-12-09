@@ -59,3 +59,49 @@ test('ordena prefiendo provincia, comunidad y después demás zonas',()=>{
 test('el histórico retiene su información de informe aunque no tenga ofertas',()=>{
   assert.deepEqual(m.parseHistory({offers:[],events:[],reports:{totalDiscovered:0}}).reports,{totalDiscovered:0});
 });
+test('fechas guardadas se convierten al formato ISO; euros aceptan coma o punto',()=>{
+  assert.deepEqual(m.validateTripInput({travelStart:'06/08/2027',travelEnd:'2027-08-13',partySize:'5',maxBudget:'699,95'}),{
+    travelStart:'2027-08-06',travelEnd:'2027-08-13',partySize:5,maxBudget:699.95,
+  });
+  assert.deepEqual(m.validateTripInput({travelStart:'',travelEnd:'',partySize:'',maxBudget:''}),m.TRIP_DEFAULT);
+  assert.throws(()=>m.validateTripInput({travelStart:'29/02/2027'}),/fechas/);
+  assert.throws(()=>m.validateTripInput({travelStart:'09/08/2027',travelEnd:'08/08/2027'}),/vuelta/);
+  assert.throws(()=>m.validateTripInput({partySize:'0'}),/viajeros/);
+  assert.throws(()=>m.validateTripInput({maxBudget:'123,999'}),/máximo/);
+  assert.throws(()=>m.validateTripInput({maxBudget:'0'}),/máximo/);
+});
+test('filtrar fechas usa exclusivamente la entrada y salida cotizadas',()=>{
+  const travelStart='2027-08-06',travelEnd='2027-08-13';
+  assert.equal(m.matchTrip(base({expiresAt:travelStart}),{travelStart}),false);
+  assert.equal(m.matchTrip(base({travelStart,travelEnd}),{travelStart}),true);
+  assert.equal(m.matchTrip(base({travelStart,travelEnd}),{travelEnd:'2027-08-12'}),false);
+  assert.equal(m.matchTrip(base({travelStart,travelEnd}),{travelStart,travelEnd}),true);
+});
+test('capacidad conocida sin cotización puede usarse con viajeros sin presupuesto, nunca desconocida',()=>{
+  assert.equal(m.matchTrip(base({capacity:5}),{partySize:6}),false);
+  assert.equal(m.matchTrip(base({capacity:5}),{partySize:5}),true);
+  assert.equal(m.matchTrip(base({category:'hotel',capacity:null}),{partySize:2}),false);
+  assert.equal(m.matchTrip(base({category:'vuelo',capacity:8}),{partySize:4}),false);
+  assert.equal(m.matchTrip(base({category:'vuelo',partySize:4}),{partySize:4}),true);
+});
+test('presupuesto incluye solo totales EUR de las fechas y viajeros, con tope inclusivo',()=>{
+  const travelStart='2027-08-06',travelEnd='2027-08-13',partySize=5;
+  const quote={travelStart,travelEnd,partySize,totalPrice:649.95,currency:'EUR'};
+  const filters={travelStart,travelEnd,partySize,maxBudget:649.95};
+  assert.equal(m.matchTrip(base(quote),filters),true);
+  assert.equal(m.matchTrip(base({...quote,totalPrice:649.96}),filters),false);
+  assert.equal(m.matchTrip(base({...quote,price:50,priceUnit:'noche',totalPrice:null}),filters),false);
+  assert.equal(m.matchTrip(base({...quote,currency:'USD'}),filters),false);
+  assert.equal(m.matchTrip(base({...quote,partySize:null}),{maxBudget:700}),false);
+  assert.equal(m.matchTrip(base({...quote,partySize:4,capacity:8}),filters),false);
+  assert.equal(m.matchTrip(base({...quote,travelEnd:undefined}),{maxBudget:700}),false);
+  assert.equal(m.matchTrip(base(quote),{maxBudget:700}),true);
+});
+test('los avisos respetan los filtros del viaje guardados',()=>{
+  const travelStart='2027-08-06',travelEnd='2027-08-13',partySize=5;
+  const offer=base({travelStart,travelEnd,partySize,totalPrice:220.5,currency:'EUR'});
+  const next=feed([offer],[event()],after);
+  const old=feed([]);
+  assert.deepEqual(m.selectAlerts(next,old,{alerts:true,travelStart,travelEnd,partySize,maxBudget:219},[],Date.parse(future)),[]);
+  assert.equal(m.selectAlerts(next,old,{alerts:true,travelStart,travelEnd,partySize,maxBudget:220.5},[],Date.parse(future)).length,1);
+});

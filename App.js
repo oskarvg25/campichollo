@@ -55,8 +55,72 @@ function ZonePick({region,province,onChange,items,preferred=false}){
       all={preferred?'Sin prioridad por provincia':'Todas las provincias'} onChange={v=>onChange(region,v)}/>
   </View>;
 }
+const dateLabel=v=>v?v.split('-').reverse().join('/'):'';
+const tripDraft=p=>({travelStart:dateLabel(p.travelStart),travelEnd:dateLabel(p.travelEnd),
+  partySize:p.partySize==null?'':String(p.partySize),maxBudget:p.maxBudget==null?'':String(p.maxBudget).replace('.',',')});
+function dateDraft(v){
+  if(/^\d{4}-\d{2}-\d{2}$/.test(v.trim()))return dateLabel(v.trim());
+  const d=v.replace(/[^\d]/g,'').slice(0,8);
+  return [d.slice(0,2),d.slice(2,4),d.slice(4)].filter(Boolean).join('/');
+}
+function TravelFilters({prefs,onSave}){
+  const applied=model.tripPrefs(prefs);
+  const [draft,setDraft]=useState(null);
+  const [error,setError]=useState('');
+  const [saving,setSaving]=useState(false);
+  const update=(k,v)=>{setError('');setDraft(d=>({...d,[k]:v}));};
+  const set=async(next)=>{
+    setSaving(true);
+    try {await onSave(next);setDraft(null);setError('');}
+    catch(e){setError(e.message||'No se guardaron los filtros.');}
+    finally{setSaving(false);}
+  };
+  const summary=[
+    applied.travelStart&&'Ida '+dateLabel(applied.travelStart),
+    applied.travelEnd&&'Vuelta '+dateLabel(applied.travelEnd),
+    applied.partySize&&(applied.partySize+' '+(applied.partySize===1?'viajero':'viajeros')),
+    applied.maxBudget!==null&&'Hasta '+euro(applied.maxBudget)+' en total',
+  ].filter(Boolean);
+  return <View style={s.card}>
+    <Text style={s.cardTitle}>Fechas, viajeros y presupuesto</Text>
+    {!draft?<>
+      <Text style={s.body}>{summary.length?summary.join(' · '):'Sin fechas, viajeros ni presupuesto máximo.'}</Text>
+      <View style={s.filters}>
+        <Button subtle title={summary.length?'Editar filtros':'Añadir filtros'} onPress={()=>{setError('');setDraft(tripDraft(applied));}}/>
+        {!!summary.length&&<Button subtle title="Quitar filtros" disabled={saving} onPress={()=>set(model.TRIP_DEFAULT)}/>}
+      </View>
+    </>:<>
+      <Note>Todos los campos son opcionales. En alojamientos, usa las fechas de entrada y salida.</Note>
+      <View style={s.filters}>
+        <View style={[s.selectGroup,s.grow]}><Text style={s.label}>Ida o entrada</Text>
+          <TextInput accessibilityLabel="Fecha de ida o entrada" placeholder="DD/MM/AAAA" placeholderTextColor={C.muted} style={s.input}
+            keyboardType="number-pad" value={draft.travelStart} onChangeText={v=>update('travelStart',dateDraft(v))}/></View>
+        <View style={[s.selectGroup,s.grow]}><Text style={s.label}>Vuelta o salida</Text>
+          <TextInput accessibilityLabel="Fecha de vuelta o salida" placeholder="DD/MM/AAAA" placeholderTextColor={C.muted} style={s.input}
+            keyboardType="number-pad" value={draft.travelEnd} onChangeText={v=>update('travelEnd',dateDraft(v))}/></View>
+      </View>
+      <View style={s.filters}>
+        <View style={[s.selectGroup,s.grow]}><Text style={s.label}>Viajeros</Text>
+          <TextInput accessibilityLabel="Número de viajeros" placeholder="Ej. 5" placeholderTextColor={C.muted} style={s.input}
+            keyboardType="number-pad" maxLength={2} value={draft.partySize} onChangeText={v=>update('partySize',v)}/></View>
+        <View style={[s.selectGroup,s.grow]}><Text style={s.label}>Máximo total (€)</Text>
+          <TextInput accessibilityLabel="Presupuesto máximo para todo el viaje en euros" placeholder="Ej. 650" placeholderTextColor={C.muted} style={s.input}
+            keyboardType="decimal-pad" maxLength={12} value={draft.maxBudget} onChangeText={v=>update('maxBudget',v)}/></View>
+      </View>
+      <Note>El máximo es para el viaje completo. No se comparan precios por noche, por persona, «desde» ni importes sin confirmar.</Note>
+      <View style={s.filters}>
+        <Button title="Aplicar y guardar" disabled={saving} onPress={()=>{
+          try{set(model.validateTripInput(draft));}catch(e){setError(e.message);}
+        }}/>
+        <Button subtle title="Cancelar" disabled={saving} onPress={()=>{setDraft(null);setError('');}}/>
+      </View>
+    </>}
+    {!!error&&<Text style={s.warning} accessibilityLiveRegion="polite">{error}</Text>}
+  </View>;
+}
 function OfferCard({o,saved,toggle,expired}) {
-  const price=euro(o.price);
+  const total=model.totalQuote(o);
+  const price=euro(total?o.totalPrice:o.price);
   return <View style={s.card}>
     <View style={s.cardTop}>
       <View style={s.grow}>
@@ -71,8 +135,9 @@ function OfferCard({o,saved,toggle,expired}) {
     {o.description ? <Text style={s.body}>{o.description}</Text>:null}
     <View style={s.metaBar}>
       <View style={s.grow}>
-        {price ? <Text style={s.price}>{price}{o.priceUnit?' / '+o.priceUnit:''}</Text>:<Text style={s.label}>Consultar precio y disponibilidad</Text>}
-        {price&&euro(o.previousPrice)&&o.previousPrice>o.price&&<Text style={s.former}>{euro(o.previousPrice)}</Text>}
+        {price ? <Text style={s.price}>{price}{total?' en total':o.priceUnit?' / '+o.priceUnit:''}</Text>:<Text style={s.label}>Consultar precio y disponibilidad</Text>}
+        {total&&<Note>{o.partySize} {o.partySize===1?'viajero':'viajeros'} · {dateLabel(o.travelStart)} – {dateLabel(o.travelEnd)}</Note>}
+        {!total&&price&&euro(o.previousPrice)&&o.previousPrice>o.price&&<Text style={s.former}>{euro(o.previousPrice)}</Text>}
         <Note>{o.expiresAt?'Hasta '+fmt(o.expiresAt,true)+' · ':''}{typeof o.source==='string'?o.source:'Fuente original'}</Note>
       </View>
       <Button title="Ver fuente ↗" subtle onPress={()=>safeOpen(o.url)}/>
@@ -165,7 +230,8 @@ function Overview(){
   const all=useMemo(()=>[...offers,...partners,...(state?.archive?.offers||[])],[state?.feed,state?.archive]);
   const allSaved=state?.favs||[];
   const hasSaved=id=>allSaved.some(x=>x.id===id);
-  const selected=useMemo(()=>offers.filter(o=>model.isLive(o)&&model.matchZone(o,region,province)&&(!offerCategory||model.offerType(o)===offerCategory)&&(!familyOnly||o.familyDiscount)&&(!query||model.norm([o.title,o.camping,o.province,o.description].filter(Boolean).join(' ')).includes(model.norm(query))))
+  const trip=model.tripPrefs(prefs);
+  const selected=useMemo(()=>offers.filter(o=>model.isLive(o)&&model.matchTrip(o,prefs)&&model.matchZone(o,region,province)&&(!offerCategory||model.offerType(o)===offerCategory)&&(!familyOnly||o.familyDiscount)&&(!query||model.norm([o.title,o.camping,o.province,o.description].filter(Boolean).join(' ')).includes(model.norm(query))))
     .sort((a,b)=>model.priority(a,prefs)-model.priority(b,prefs)||Number(!!b.familyDiscount)-Number(!!a.familyDiscount)||a.camping.localeCompare(b.camping,'es')),[offers,region,province,offerCategory,familyOnly,query,prefs]);
   const selectedPartners=partners.filter(p=>model.isLive(p)&&model.matchZone(p,region,province)&&(!category||model.norm(p.category)===model.norm(category)))
     .sort((a,b)=>model.priority(a,prefs)-model.priority(b,prefs)||a.name.localeCompare(b.name,'es'));
@@ -196,10 +262,17 @@ function Overview(){
         <Select label="Tipo de oferta" items={model.OFFER_TYPES} value={offerCategory} onChange={setOfferCategory} all="Todos los tipos"/>
         <TextInput accessibilityLabel="Buscar por alojamiento o localidad" placeholder="Alojamiento, destino o palabra clave" placeholderTextColor={C.muted} style={s.input} value={query} onChangeText={setQuery}/>
         <View style={s.switchRow}><Text style={s.switchLabel}>Solo descuentos para familias numerosas</Text><Switch accessibilityLabel="Solo descuentos para familias numerosas" value={familyOnly} onValueChange={setFamilyOnly} trackColor={{true:'#85ab92'}}/></View>
+        <TravelFilters prefs={prefs} onSave={savePrefs}/>
         {selected.length>0?<><Note>{selected.length} {selected.length===1?'oferta':'ofertas'}. Verifica precio y disponibilidad al reservar.</Note>
           {selected.map(o=><OfferCard key={o.id} o={o} saved={hasSaved(o.id)} toggle={toggle}/>)}</>
          : state===null||loading&&!state.feed ? <ActivityIndicator color={C.green}/> :
-         <Empty title={state?.feed?'No hay ofertas para esta búsqueda':'Configura el catálogo'} body={state?.feed?'No hay ofertas verificadas para estos filtros. En campings solo se incluyen alojamientos de 5 plazas o más.':'Abre Ajustes, guarda la dirección del catálogo y sincroniza una vez para consultarlo después sin conexión.'}/>}
+         <Empty title={state?.feed?'No hay ofertas para esta búsqueda':'Configura el catálogo'} body={state?.feed
+           ? model.anyTripFilter(trip)
+             ? trip.maxBudget!==null
+               ? 'No tenemos un precio total confirmado que encaje con estos filtros. Eso no significa que viajar cueste más: algunas fuentes no publican un total para compararlo.'
+               : 'No tenemos ofertas que confirmen las fechas o el número de viajeros que has indicado. Prueba a cambiar o quitar los filtros.'
+             : 'No hay ofertas verificadas para estos filtros. En campings solo se incluyen alojamientos de 5 plazas o más.'
+           : 'Abre Ajustes, guarda la dirección del catálogo y sincroniza una vez para consultarlo después sin conexión.'}/>}
       </>}
       {tab==='favs'&&<>
         <Text style={s.h1}>Ofertas guardadas</Text>
@@ -230,14 +303,14 @@ function Overview(){
         <View style={s.card}>
           <View style={s.switchRow}><Text style={s.cardTitle}>Avisos de ofertas</Text>
             <Switch accessibilityLabel="Avisos de ofertas" value={prefs.alerts} onValueChange={v=>setAlerts(v).catch(showError)} trackColor={{true:'#85ab92'}}/></View>
-          <Note>Solo nuevas ofertas y bajadas de al menos un 10 %. Hasta cuatro avisos por actualización, primero tu zona. Android puede aplazar la comprobación en segundo plano.</Note>
+          <Note>Solo nuevas ofertas y bajadas de al menos un 10 % que encajen con tus fechas, viajeros y presupuesto guardados. Hasta cuatro avisos por actualización, primero tu zona. Android puede aplazar la comprobación en segundo plano.</Note>
         </View>
         <View style={s.card}>
           <Text style={s.cardTitle}>Informe diario por Telegram</Text>
-          <Note>Comparte los filtros actuales con tu bot en privado y fija el mensaje allí. Repite al cambiarlos. No se comparten favoritos ni datos de tu cuenta.</Note>
+          <Note>Comparte los filtros actuales, incluidos fechas, viajeros y presupuesto guardados, con tu bot en privado y fija el mensaje allí. Repite al cambiarlos. No se comparten favoritos ni datos de tu cuenta.</Note>
           <Button title="Compartir filtros con Telegram" onPress={async()=>{
             const clean=v=>String(v||'').trim().slice(0,120);
-            const filters={region:clean(region),province:clean(province),category:offerCategory,familyOnly,query:clean(query),priorityRegion:clean(prefs.zoneRegion),priorityProvince:clean(prefs.zone)};
+            const filters={region:clean(region),province:clean(province),category:offerCategory,familyOnly,query:clean(query),priorityRegion:clean(prefs.zoneRegion),priorityProvince:clean(prefs.zone),...trip};
             try {await Share.share({title:'Filtros de Campichollo',message:'/campichollo_filtros '+JSON.stringify(filters)},{dialogTitle:'Envía los filtros a tu bot privado de Campichollo'});}catch(e){showError(e);}
           }}/>
         </View>

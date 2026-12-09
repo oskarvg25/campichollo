@@ -101,3 +101,14 @@ class TelegramTests(unittest.TestCase):
             send_reports("unused", "123", "Hoy", "@example_account:123")
             sender.assert_called_once()
             api.assert_not_called()
+
+    def test_budget_and_dates_require_a_matching_quote(self):
+        from telegram_report import matches_trip, valid_trip_filters
+        f = {"travelStart": "2027-07-14", "travelEnd": "2027-07-18", "partySize": 5, "maxBudget": 500}
+        o = dict(travelStart=f["travelStart"], travelEnd=f["travelEnd"], partySize=5, totalPrice=499, currency="EUR")
+        self.assertTrue(valid_trip_filters(f))
+        self.assertTrue(matches_trip(o, f))
+        self.assertFalse(matches_trip(dict(o, totalPrice=None, price=74, priceUnit="noche"), f))
+        self.assertFalse(matches_trip(dict(o, partySize=4, capacity=6), f))
+        self.assertFalse(matches_trip(dict(o, travelEnd="2027-07-19"), f))
+        self.assertFalse(valid_trip_filters(dict(f, travelEnd="2027-07-32")))

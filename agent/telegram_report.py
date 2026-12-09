@@ -2,12 +2,13 @@
 import argparse
 import hmac
 import json
+import math
 import os
 import re
 import sys
 import urllib.request
 import unicodedata
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -110,13 +111,56 @@ def get_filters(token, chat_id):
         return None
     if (not isinstance(f, dict) or type(f.get("familyOnly")) is not bool
             or not isinstance(f.get("category"), str) or f["category"] not in (*CATEGORIES, "")
-            or any(not isinstance(f.get(k), str) or len(f[k]) > 120 for k in FILTER_TEXT)):
+            or any(not isinstance(f.get(k), str) or len(f[k]) > 120 for k in FILTER_TEXT)
+            or not valid_trip_filters(f)):
         return None
     return f
 
 
+def date_filter(value):
+    if not isinstance(value, str) or value[:4] < "1900" or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+        return False
+    try:
+        date.fromisoformat(value)
+    except ValueError:
+        return False
+    return True
+
+
+def valid_trip_filters(f):
+    start, end = f.get("travelStart"), f.get("travelEnd")
+    people, max_budget = f.get("partySize"), f.get("maxBudget")
+    return ((start in ("", None) or date_filter(start)) and (end in ("", None) or date_filter(end))
+            and (not start or not end or start <= end)
+            and (people is None or type(people) is int and 1 <= people <= 99)
+            and (max_budget is None or type(max_budget) in (int, float)
+                 and math.isfinite(max_budget) and 0 < max_budget <= 100_000_000
+                 and abs(max_budget * 100 - round(max_budget * 100)) < 0.00001))
+
+
+def matches_trip(o, f):
+    start, end = f.get("travelStart"), f.get("travelEnd")
+    people, budget = f.get("partySize"), f.get("maxBudget")
+    if (start and o.get("travelStart") != start) or (end and o.get("travelEnd") != end):
+        return False
+    quoted = o.get("partySize")
+    capacity = o.get("capacity")
+    if people and quoted != people and not (o.get("category", "camping") in ("camping", "hotel")
+            and type(capacity) is int and capacity >= people):
+        return False
+    if budget is not None:
+        total = o.get("totalPrice")
+        if (type(total) not in (int,float) or not 0 <= total <= budget or o.get("currency") != "EUR"
+                or abs(total * 100 - round(total * 100)) >= 0.00001
+                or type(quoted) is not int or quoted < 1 or people and quoted != people
+                or not date_filter(o.get("travelStart")) or not date_filter(o.get("travelEnd"))
+                or o["travelStart"] > o["travelEnd"]):
+            return False
+    return True
+
+
 def matches(o, f):
-    return ((not f["region"] or region_key(f["region"]) == region_key(o.get("region")))
+    return (matches_trip(o, f) and (not f["region"] or region_key(f["region"]) == region_key(o.get("region")))
             and (not f["province"] or norm(f["province"]) == norm(o.get("province")))
             and (not f["category"] or f["category"] == o.get("category", "camping"))
             and (not f["familyOnly"] or o.get("familyDiscount") is True)
@@ -147,7 +191,15 @@ def report(data, now, failed=False, filters=None):
             details.append("solo familia numerosa")
         if f["query"]:
             details.append(f"búsqueda: {f['query']}")
+        if f.get("travelStart") or f.get("travelEnd"):
+            details.append("viaje: " + (f.get("travelStart") or "…") + " a " + (f.get("travelEnd") or "…"))
+        if f.get("partySize"):
+            details.append(f"{f['partySize']} personas")
+        if f.get("maxBudget") is not None:
+            details.append(f"hasta {f['maxBudget']:g} € en total")
         lines.append("Filtros: " + " · ".join(details))
+        if not active and (f.get("travelStart") or f.get("travelEnd") or f.get("maxBudget") is not None):
+            lines.append("Se excluyen las ofertas sin fechas o precio total comprobables para esos filtros.")
     lines += [f"Ofertas activas en el catálogo: {active}.", f"Nuevas: {new} · Bajadas ≥10 %: {drops}."]
     if not new and not drops:
         lines.append("Sin novedades detectadas en las fuentes disponibles.")

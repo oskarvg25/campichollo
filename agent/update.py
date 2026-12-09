@@ -1,7 +1,7 @@
 """Actualización de ofertas consentidas; no extrae páginas comerciales."""
 import argparse
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal
 import hashlib
 import json
@@ -77,6 +77,27 @@ def normalize(d, *, partner=False, provider=None):
         out["familyDiscount"] = d.get("familyDiscount", False)
         if "capacityEvidence" in out and not https(out["capacityEvidence"]):
             raise ValueError("Evidencia de capacidad no válida")
+        for key in ("travelStart", "travelEnd"):
+            if key in d:
+                raw_date = d[key]
+                if not isinstance(raw_date, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", raw_date):
+                    raise ValueError("Fecha de viaje inválida")
+                out[key] = date.fromisoformat(raw_date).isoformat()
+        if out.get("travelStart") and out.get("travelEnd") and out["travelStart"] > out["travelEnd"]:
+            raise ValueError("Fechas de viaje invertidas")
+        if "partySize" in d:
+            people = d["partySize"]
+            if type(people) is not int or not 1 <= people <= 99 or people > out.get("capacity", 99):
+                raise ValueError("Ocupación de la cotización inválida")
+            out["partySize"] = people
+        if "totalPrice" in d:
+            total = d["totalPrice"]
+            if (type(total) not in (int,float) or not math.isfinite(total) or not 0 <= total <= 100_000
+                    or abs(total * 100 - round(total * 100)) >= 0.00001
+                    or d.get("currency") != "EUR" or "partySize" not in out
+                    or not out.get("travelStart") or not out.get("travelEnd")):
+                raise ValueError("El precio total debe ser en EUR y tener fechas y ocupación confirmadas")
+            out.update(totalPrice=float(total), currency="EUR")
         if "price" in d:
             value = d["price"]
             if type(value) not in (int,float) or not 0 < value <= 100_000 or not math.isfinite(value):

@@ -18,7 +18,7 @@ export function subscribe(cb) { listeners.add(cb); return ()=>listeners.delete(c
 export async function readState(){
   try {
     const saved=JSON.parse(await AsyncStorage.getItem(m.KEY));
-    if (saved && typeof saved==='object') return { ...BLANK, ...saved, prefs:{...BLANK.prefs,...saved.prefs} };
+    if (saved && typeof saved==='object') return { ...BLANK, ...saved, prefs:{...BLANK.prefs,...saved.prefs,url:m.https(saved.prefs?.url)?saved.prefs.url:START_URL,...m.tripPrefs(saved.prefs||{})} };
   } catch(e) { /* Fresh install or storage could not be read; next write is handled by the UI. */ }
   return BLANK;
 }
