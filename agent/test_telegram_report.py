@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timezone
 from unittest.mock import patch
-from telegram_report import pair, report, send, get_filters, PREFIX, ReportError
+from telegram_report import pair, report, send, get_filters, PREFIX, ReportError, send_reports
 import json
 
 NOW = datetime(2026, 12, 8, 23, 30, tzinfo=timezone.utc)
@@ -80,3 +80,24 @@ class TelegramTests(unittest.TestCase):
             self.assertEqual(get_filters("unused", "123"), f)
             pin["from"]["id"] = 456
             self.assertIsNone(get_filters("unused", "123"))
+
+    def test_secondary_same_report_and_exact_username(self):
+        with patch("telegram_report.send") as sender, patch(
+            "telegram_report.api", return_value={"id": 456, "type": "private", "username": "Example_Account"}
+        ):
+            send_reports("unused", "123", "Hoy", "@example_account:456")
+            self.assertEqual([x.args[1:] for x in sender.call_args_list], [("123", "Hoy"), ("456", "Hoy")])
+
+    def test_secondary_mismatch_never_receives_report(self):
+        with patch("telegram_report.send") as sender, patch(
+            "telegram_report.api", return_value={"id": 456, "type": "private", "username": "not_matching"}
+        ):
+            with self.assertRaises(ReportError):
+                send_reports("unused", "123", "Hoy", "@example_account:456")
+            sender.assert_called_once_with("unused", "123", "Hoy")
+
+    def test_deduplicate_same_recipient(self):
+        with patch("telegram_report.send") as sender, patch("telegram_report.api") as api:
+            send_reports("unused", "123", "Hoy", "@example_account:123")
+            sender.assert_called_once()
+            api.assert_not_called()

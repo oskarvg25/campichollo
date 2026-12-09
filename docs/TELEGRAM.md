@@ -24,3 +24,9 @@ No hay que reinstalar la APK. Solo se envían informes a ese chat, no se aceptan
 4. Si cambias de filtros en Campichollo, vuelve a compartirlos y fija el nuevo mensaje. Cambiarlos en el móvil no cambia el informe hasta que compartas la selección. Los filtros, incluido el texto de búsqueda, permanecen en ese chat privado; no se escriben en el GitHub público. No se incluyen los favoritos ni los filtros de la pestaña Comercios.
 
 Si el bot no encuentra un mensaje válido fijado, pide que lo configures en lugar de enviarte un informe con filtros distintos.
+
+## Añadir un segundo chat privado sin sustituir el primero
+
+1. Crea un nuevo secreto temporal `TELEGRAM_PAIRING_CODE` con un código aleatorio de al menos 20 caracteres. Desde la cuenta adicional abre el mismo bot, pulsa **Iniciar** y envíale `/enlazar TU_CÓDIGO`. Ejecuta el flujo con `enlazar_telegram` marcado.
+2. El bot responde a ese chat con su identificador. En GitHub crea `TELEGRAM_SECOND_CHAT` con el formato `@usuario:número` (por ejemplo `@ejemplo:12345`, usa los tuyos). Deja `TELEGRAM_CHAT_ID` intacto y borra el secreto temporal.
+3. Ejecuta el flujo sin marcar `enlazar_telegram` para probar ambos envíos. El informe usa los filtros fijados en el chat principal. El bot comprueba el nombre de usuario del chat adicional antes de enviarle nada. Si ambas configuraciones indican el mismo chat, solo se envía un mensaje.

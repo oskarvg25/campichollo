@@ -67,7 +67,9 @@ def pair(token, code):
     if len(matches) > 1:
         raise ReportError("Varios chats usaron el mismo código; genera otro privado.")
     chat_id = matches.pop()
-    send(token, chat_id, f"Campichollo: guarda {chat_id} como TELEGRAM_CHAT_ID en GitHub. Borra TELEGRAM_PAIRING_CODE y ejecuta el informe para probarlo.")
+    send(token, chat_id, f"Campichollo · Identificador de este chat: {chat_id}. "
+         "Si es tu chat principal, guárdalo como TELEGRAM_CHAT_ID. Si es un chat adicional, "
+         "sigue la guía del segundo destinatario sin reemplazar el chat principal.")
 
 
 PREFIX = "/campichollo_filtros "
@@ -166,6 +168,32 @@ def report(data, now, failed=False, filters=None):
     return "\n".join(lines)
 
 
+def send_reports(token, primary, message, secondary=""):
+    send(token, primary, message)
+    print("Telegram confirmó el envío al chat principal.")
+    if not secondary:
+        return
+    config = re.fullmatch(r"@([A-Za-z0-9_]{5,32}):([1-9][0-9]*)", secondary)
+    if not config:
+        raise ReportError("TELEGRAM_SECOND_CHAT debe tener el formato @usuario:número.")
+    username, chat_id = config.groups()
+    if chat_id == primary:
+        print("El destinatario adicional ya es el principal; no se duplicó el envío.")
+        return
+    try:
+        info = api(token, "getChat", {"chat_id": int(chat_id)})
+    except ReportError:
+        raise ReportError("No se pudo verificar el chat adicional; el principal ya recibió el informe.") from None
+    if (str(info.get("id")) != chat_id or info.get("type") != "private"
+            or (info.get("username") or "").lower() != username.lower()):
+        raise ReportError("El chat adicional no coincide con el usuario indicado; no se le envió nada.")
+    try:
+        send(token, chat_id, message)
+    except ReportError:
+        raise ReportError("Telegram no confirmó el envío adicional; el principal sí se envió.") from None
+    print("Telegram confirmó el envío al chat adicional.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pair", action="store_true")
@@ -195,7 +223,10 @@ def main():
             if args.preview:
                 print(message)
             else:
-                send(token, chat, message)
+                secondary = os.environ.get("TELEGRAM_SECOND_CHAT", "").strip()
+                send_reports(token, chat, message, secondary if filters is not None or args.failed else "")
+                if secondary and filters is None and not args.failed:
+                    print("No se envió al chat adicional: falta fijar los filtros en el chat principal.")
         if not args.preview:
             print("Telegram confirmó el envío.")
     except ReportError as e:
