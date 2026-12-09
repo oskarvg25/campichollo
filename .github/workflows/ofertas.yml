@@ -6,7 +6,8 @@ on:
   schedule:
     - cron: '23 6 * * *'
       timezone: Europe/Madrid
-    - cron: '0 12 * * *'
+    # Evitar la cola de GitHub al inicio de cada hora.
+    - cron: '4 12 * * *'
       timezone: Europe/Madrid
   workflow_dispatch:
     inputs:
