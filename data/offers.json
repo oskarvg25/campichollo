@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T08:52:38Z",
+  "generatedAt": "2026-12-09T09:21:36Z",
   "reports": {
-    "totalDiscovered": 8,
-    "observations": 8,
-    "runs": 5,
-    "activeOffers": 7,
+    "totalDiscovered": 11,
+    "observations": 11,
+    "runs": 6,
+    "activeOffers": 10,
     "byProvince": [
       {
         "province": "Castellón",
@@ -17,22 +17,26 @@
       },
       {
         "province": "Gipuzkoa",
-        "count": 1
+        "count": 2
       },
       {
         "province": "Huesca",
         "count": 1
       },
       {
-        "province": "Toda España",
+        "province": "Tarragona",
         "count": 1
+      },
+      {
+        "province": "Toda España",
+        "count": 2
       }
     ],
     "lastRun": {
-      "at": "2026-12-09T08:52:38Z",
+      "at": "2026-12-09T09:21:36Z",
       "status": "verified_catalog_only",
-      "activeOffers": 7,
-      "newOffers": 0,
+      "activeOffers": 10,
+      "newOffers": 3,
       "priceDrops": 0,
       "providersConfigured": 0,
       "providerErrors": []
@@ -55,10 +59,28 @@
           "count": 16
         }
       ],
-      "fetchedAt": "2026-12-09T08:52:38Z"
+      "fetchedAt": "2026-12-09T09:21:36Z"
     }
   },
   "offers": [
+    {
+      "id": "hirukide-zumaia-2026",
+      "title": "10 % con Hirukide en bungalows de Zumaia",
+      "camping": "Camping Zumaia",
+      "province": "Gipuzkoa",
+      "region": "Euskadi",
+      "source": "Hirukide",
+      "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=16",
+      "description": "La guía 2026 anuncia el descuento para socios de Hirukide en bungalows y parcelas. El bungalow Basusta admite cinco. Confirma la vigencia del convenio y las fechas con el camping.",
+      "verifiedAt": "2026-12-09",
+      "reviewBy": "2026-12-31T22:59:59Z",
+      "capacityEvidence": "https://www.campingzumaia.com/bungalows/id5-basusta.html",
+      "category": "camping",
+      "capacity": 5,
+      "familyDiscount": true,
+      "firstSeen": "2026-12-09T09:21:36Z",
+      "lastSeen": "2026-12-09T09:21:36Z"
+    },
     {
       "id": "paradores-dos-noches-hondarribia",
       "title": "15 % con dos noches en Paradores",
@@ -83,10 +105,10 @@
       "region": "Comunitat Valenciana",
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/inicio.html?noresponsive=1",
-      "reviewBy": "2027-01-08T22:59:59Z",
-      "capacityEvidence": "https://www.campingaltomira.com/alojamientos.html",
       "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
       "verifiedAt": "2026-12-08",
+      "reviewBy": "2027-01-08T22:59:59Z",
+      "capacityEvidence": "https://www.campingaltomira.com/alojamientos.html",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -101,9 +123,9 @@
       "region": "Comunitat Valenciana",
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/alojamientos.html",
-      "reviewBy": "2027-01-08T22:59:59Z",
       "description": "Bungalows Espadán de seis plazas. Estancia de siete noches o más, durante todo el año, no acumulable con otras promociones. Consulta disponibilidad y acreditación al reservar.",
       "verifiedAt": "2026-12-08",
+      "reviewBy": "2027-01-08T22:59:59Z",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -118,10 +140,10 @@
       "region": "Castilla-La Mancha",
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
-      "reviewBy": "2027-01-08T22:59:59Z",
-      "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
       "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
       "verifiedAt": "2026-12-08",
+      "reviewBy": "2027-01-08T22:59:59Z",
+      "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -136,10 +158,10 @@
       "region": "Castilla-La Mancha",
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
-      "reviewBy": "2027-01-08T22:59:59Z",
-      "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
       "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
       "verifiedAt": "2026-12-08",
+      "reviewBy": "2027-01-08T22:59:59Z",
+      "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -154,15 +176,33 @@
       "region": "Aragón",
       "source": "Camping Peña Montañesa",
       "url": "https://www.penamontanesa.com/ofertas/familias-monoparentales-numerosas/",
-      "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
       "expiresAt": "2026-12-31T22:59:59Z",
       "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
       "verifiedAt": "2026-12-08",
+      "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
       "firstSeen": "2026-12-08T20:00:00Z",
       "lastSeen": "2026-12-08T20:00:00Z"
+    },
+    {
+      "id": "hirukide-stel-roda-2026",
+      "title": "10 % con Hirukide en Camping Stel Roda de Berà",
+      "camping": "Camping Stel · Roda de Berà",
+      "province": "Tarragona",
+      "region": "Cataluña",
+      "source": "Hirukide",
+      "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=15",
+      "description": "Convenio de la guía Hirukide 2026 para socios: no aplica en agosto y solo cubre un alojamiento. Hay un bungalow apto para cinco. Consulta disponibilidad y confirma la aplicación del convenio.",
+      "verifiedAt": "2026-12-09",
+      "reviewBy": "2026-12-31T22:59:59Z",
+      "capacityEvidence": "https://www.stelrodadebera.com/es/bungalow-stel-6-ac/",
+      "category": "camping",
+      "capacity": 5,
+      "familyDiscount": true,
+      "firstSeen": "2026-12-09T09:21:36Z",
+      "lastSeen": "2026-12-09T09:21:36Z"
     },
     {
       "id": "iberia-bonificacion-familias",
@@ -172,13 +212,29 @@
       "region": "España",
       "source": "Iberia · condiciones oficiales",
       "url": "https://agencias.iberia.com/es-es/informacion-viaje/viajeros/familias-externa-numerosas/",
-      "reviewBy": "2027-02-08T22:59:59Z",
       "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas.",
       "verifiedAt": "2026-12-08",
+      "reviewBy": "2027-02-08T22:59:59Z",
       "category": "vuelo",
       "familyDiscount": true,
       "firstSeen": "2026-12-08T20:00:00Z",
       "lastSeen": "2026-12-08T20:00:00Z"
+    },
+    {
+      "id": "renfe-familias-numerosas",
+      "title": "20 % o 50 % para familias numerosas",
+      "camping": "Renfe",
+      "province": "Toda España",
+      "region": "España",
+      "source": "Renfe",
+      "url": "https://www.renfe.com/es/es/viajar/prepara-tu-viaje/descuentos/familia-numerosa",
+      "description": "Bonificación por título de familia numerosa: 20 % para categoría general y 50 % para especial. Renfe excluye el AVE internacional España–Francia. No es un precio observado ni confirma plazas.",
+      "verifiedAt": "2026-12-09",
+      "reviewBy": "2027-01-09T22:59:59Z",
+      "category": "otros",
+      "familyDiscount": true,
+      "firstSeen": "2026-12-09T09:21:36Z",
+      "lastSeen": "2026-12-09T09:21:36Z"
     }
   ],
   "partners": [
@@ -193,7 +249,7 @@
       "expiresAt": "2027-01-31T22:59:59Z",
       "description": "Los vales de la campaña pueden canjearse en establecimientos de Euskadi, con las tarjetas EROSKI Club y Hirukide. Consulta cada cupón y sus condiciones.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T08:52:38Z"
+      "lastSeen": "2026-12-09T09:21:36Z"
     },
     {
       "id": "hirukide-euskadi-lowcost",
@@ -206,7 +262,7 @@
       "reviewBy": "2026-12-31T22:59:59Z",
       "description": "La guía 2026 publica 3 céntimos por litro con la tarjeta correspondiente. Incluye estaciones de Berriz, Gordexola y Ortuella; solicita las instrucciones a Hirukide.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T08:52:38Z"
+      "lastSeen": "2026-12-09T09:21:36Z"
     },
     {
       "id": "hirukide-ocio-cine-ballonti-2026",
@@ -219,7 +275,7 @@
       "expiresAt": "2026-12-16T22:59:59Z",
       "description": "Cine familiar del 19 de diciembre en Portugalete. Tres euros por persona, máximo 15 por familia; inscripción hasta el 16 de diciembre, sujeta a plazas.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T08:52:38Z"
+      "lastSeen": "2026-12-09T09:21:36Z"
     },
     {
       "id": "hirukide-krunch",
@@ -232,10 +288,40 @@
       "reviewBy": "2026-12-31T22:59:59Z",
       "description": "La guía autonómica 2026 lista un 10 % salvo productos que ya estén en oferta. Comprueba las condiciones en el local antes del pedido.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T08:52:38Z"
+      "lastSeen": "2026-12-09T09:21:36Z"
     }
   ],
   "events": [
+    {
+      "id": "56df31d49682ed799f0a",
+      "offerId": "renfe-familias-numerosas",
+      "type": "new",
+      "date": "2026-12-09T09:21:36Z",
+      "province": "Toda España",
+      "region": "España",
+      "title": "20 % o 50 % para familias numerosas",
+      "category": "otros"
+    },
+    {
+      "id": "5bc2578247423fde867e",
+      "offerId": "hirukide-stel-roda-2026",
+      "type": "new",
+      "date": "2026-12-09T09:21:36Z",
+      "province": "Tarragona",
+      "region": "Cataluña",
+      "title": "10 % con Hirukide en Camping Stel Roda de Berà",
+      "category": "camping"
+    },
+    {
+      "id": "724552d71f39839bcef7",
+      "offerId": "hirukide-zumaia-2026",
+      "type": "new",
+      "date": "2026-12-09T09:21:36Z",
+      "province": "Gipuzkoa",
+      "region": "Euskadi",
+      "title": "10 % con Hirukide en bungalows de Zumaia",
+      "category": "camping"
+    },
     {
       "id": "01d3994da63ba117e450",
       "offerId": "paradores-dos-noches-hondarribia",
