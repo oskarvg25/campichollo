@@ -112,3 +112,19 @@ class TelegramTests(unittest.TestCase):
         self.assertFalse(matches_trip(dict(o, partySize=4, capacity=6), f))
         self.assertFalse(matches_trip(dict(o, travelEnd="2027-07-19"), f))
         self.assertFalse(valid_trip_filters(dict(f, travelEnd="2027-07-32")))
+
+    def test_complete_report_includes_existing_offers_with_pagination(self):
+        from telegram_report import full_catalogue
+        f = {"region":"Cataluña","province":"","category":"camping","familyOnly":False,
+             "query":"","priorityRegion":"Cataluña","priorityProvince":"Tarragona"}
+        data = {"offers": [
+            {"id":str(i),"title":f"Oferta {i}","region":"Cataluña","province":"Tarragona",
+             "camping":"Camping de prueba","category":"camping","capacity":5,
+             "url":"https://example.test/"+("z"*1300)+str(i)} for i in range(10)
+        ] + [{"id":"other","title":"Oferta de fuera","region":"Madrid","province":"Madrid",
+              "category":"camping","camping":"No corresponde","url":"https://example.org/"}]}
+        pages = full_catalogue("Resumen", data, f)
+        self.assertGreater(len(pages), 1)
+        self.assertTrue(all(len(p.encode("utf-16-le"))//2 <= 3650 for p in pages))
+        self.assertEqual(sum(p.count("https://example.test/") for p in pages), 10)
+        self.assertNotIn("Oferta de fuera", "\n".join(pages))

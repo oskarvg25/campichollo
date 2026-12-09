@@ -59,7 +59,7 @@ jobs:
           git commit -m "Actualizar ofertas e historial"
           git push
       - name: Enviar informe diario a Telegram
-        if: ${{ !cancelled() && github.event_name != 'push' }}
+        if: ${{ !cancelled() && (github.event_name != 'push' || github.event.head_commit.message == 'Publicar y enviar catálogo completo de Campichollo') }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

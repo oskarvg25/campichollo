@@ -30,3 +30,5 @@ Si el bot no encuentra un mensaje válido fijado, pide que lo configures en luga
 1. Crea un nuevo secreto temporal `TELEGRAM_PAIRING_CODE` con un código aleatorio de al menos 20 caracteres. Desde la cuenta adicional abre el mismo bot, pulsa **Iniciar** y envíale `/enlazar TU_CÓDIGO`. Ejecuta el flujo con `enlazar_telegram` marcado.
 2. El bot responde a ese chat con su identificador. En GitHub crea `TELEGRAM_SECOND_CHAT` con el formato `@usuario:número` (por ejemplo `@ejemplo:12345`, usa los tuyos). Deja `TELEGRAM_CHAT_ID` intacto y borra el secreto temporal.
 3. Ejecuta el flujo sin marcar `enlazar_telegram` para probar ambos envíos. El informe usa los filtros fijados en el chat principal. El bot comprueba el nombre de usuario del chat adicional antes de enviarle nada. Si ambas configuraciones indican el mismo chat, solo se envía un mensaje.
+
+Los dos informes programados incluyen también el listado completo de ofertas vigentes que coinciden con los filtros del chat principal, aunque no sean nuevas. Si el listado es largo se divide en varios mensajes. Los avisos del radar son independientes y solo salen cuando detecta una novedad que cumple los criterios.

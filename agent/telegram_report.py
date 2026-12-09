@@ -220,8 +220,36 @@ def report(data, now, failed=False, filters=None):
     return "\n".join(lines)
 
 
+def full_catalogue(summary, data, filters):
+    matches_now = [o for o in data.get("offers", []) if matches(o, filters)]
+    prov, region = norm(filters["priorityProvince"]), region_key(filters["priorityRegion"])
+    matches_now.sort(key=lambda o: (not prov or norm(o.get("province")) != prov,
+                                    not region or region_key(o.get("region")) != region,
+                                    -(o.get("stars") or 0), o.get("province", ""),
+                                    o.get("camping", "")))
+    if not matches_now:
+        return [summary]
+    pages = []
+    page = summary + "\n\nTodas las ofertas vigentes que encajan:"
+    for n, o in enumerate(matches_now, 1):
+        name = " ".join((o.get("camping") or "").split())[:110]
+        key = " ".join(o["title"].split())[:185]
+        sub = [v for v in [o.get("province"), f"{o['stars']}★" if o.get("stars") else None,
+                            f"{o['capacity']} plazas" if o.get("capacity") else None,
+                            f"{o['totalPrice']:g} € en total" if o.get("totalPrice") is not None else None] if v]
+        segment = f"\n\n{n}. {name}: {key}\n" + " · ".join(sub) + "\n" + o["url"]
+        if len((page + segment).encode("utf-16-le")) // 2 > 3650:
+            pages.append(page)
+            page = "🏕️ Campichollo · continuación"
+        page += segment
+    pages.append(page)
+    return pages
+
+
 def send_reports(token, primary, message, secondary=""):
-    send(token, primary, message)
+    messages = [message] if isinstance(message, str) else message
+    for part in messages:
+        send(token, primary, part)
     print("Telegram confirmó el envío al chat principal.")
     if not secondary:
         return
@@ -240,7 +268,8 @@ def send_reports(token, primary, message, secondary=""):
             or (info.get("username") or "").lower() != username.lower()):
         raise ReportError("El chat adicional no coincide con el usuario indicado; no se le envió nada.")
     try:
-        send(token, chat_id, message)
+        for part in messages:
+            send(token, chat_id, part)
     except ReportError:
         raise ReportError("Telegram no confirmó el envío adicional; el principal sí se envió.") from None
     print("Telegram confirmó el envío al chat adicional.")
@@ -269,6 +298,9 @@ def main():
                 filters = get_filters(token, chat)
             if args.preview or args.failed or filters is not None:
                 message = report(data, now, args.failed, filters)
+                if filters is not None and not args.failed:
+                    message = full_catalogue(message, data, filters)
+                    print("Informe completo preparado con los filtros del chat.")
             else:
                 message = ("Campichollo: la revisión terminó. Para recibir el informe con tus filtros, "
                            "envíalos desde Ajustes de la app a este chat y fija ese mensaje en Telegram.")
