@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T08:46:38Z",
+  "generatedAt": "2026-12-09T08:52:38Z",
   "reports": {
     "totalDiscovered": 8,
     "observations": 8,
-    "runs": 4,
+    "runs": 5,
     "activeOffers": 7,
     "byProvince": [
       {
@@ -29,7 +29,7 @@
       }
     ],
     "lastRun": {
-      "at": "2026-12-09T08:46:38Z",
+      "at": "2026-12-09T08:52:38Z",
       "status": "verified_catalog_only",
       "activeOffers": 7,
       "newOffers": 0,
@@ -55,7 +55,7 @@
           "count": 16
         }
       ],
-      "fetchedAt": "2026-12-09T08:46:38Z"
+      "fetchedAt": "2026-12-09T08:52:38Z"
     }
   },
   "offers": [
@@ -68,8 +68,8 @@
       "source": "Paradores",
       "url": "https://paradores.es/es/reservas/ofertas/788/338",
       "expiresAt": "2027-12-29T22:59:59Z",
-      "verifiedAt": "2026-12-08",
       "description": "Oferta limitada. Este parador es una excepción a la media pensión: exige alojamiento y desayuno, con un mínimo de dos noches. No confirma ocupación de cinco personas en una habitación.",
+      "verifiedAt": "2026-12-08",
       "category": "hotel",
       "familyDiscount": false,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -84,9 +84,9 @@
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/inicio.html?noresponsive=1",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "verifiedAt": "2026-12-08",
-      "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
       "capacityEvidence": "https://www.campingaltomira.com/alojamientos.html",
+      "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -102,8 +102,8 @@
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/alojamientos.html",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "verifiedAt": "2026-12-08",
       "description": "Bungalows Espadán de seis plazas. Estancia de siete noches o más, durante todo el año, no acumulable con otras promociones. Consulta disponibilidad y acreditación al reservar.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -119,9 +119,9 @@
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "verifiedAt": "2026-12-08",
-      "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
       "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
+      "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -137,9 +137,9 @@
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "verifiedAt": "2026-12-08",
-      "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
       "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
+      "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -154,10 +154,10 @@
       "region": "Aragón",
       "source": "Camping Peña Montañesa",
       "url": "https://www.penamontanesa.com/ofertas/familias-monoparentales-numerosas/",
-      "expiresAt": "2026-12-31T22:59:59Z",
-      "verifiedAt": "2026-12-08",
-      "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
       "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
+      "expiresAt": "2026-12-31T22:59:59Z",
+      "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -173,8 +173,8 @@
       "source": "Iberia · condiciones oficiales",
       "url": "https://agencias.iberia.com/es-es/informacion-viaje/viajeros/familias-externa-numerosas/",
       "reviewBy": "2027-02-08T22:59:59Z",
-      "verifiedAt": "2026-12-08",
       "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas.",
+      "verifiedAt": "2026-12-08",
       "category": "vuelo",
       "familyDiscount": true,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -190,10 +190,10 @@
       "region": "Euskadi",
       "association": "Hirukide",
       "url": "https://hirukide.com/actividades/vales-ahorro-eroski-club-2026/",
-      "description": "Los vales de la campaña pueden canjearse en establecimientos de Euskadi, con las tarjetas EROSKI Club y Hirukide. Consulta cada cupón y sus condiciones.",
       "expiresAt": "2027-01-31T22:59:59Z",
+      "description": "Los vales de la campaña pueden canjearse en establecimientos de Euskadi, con las tarjetas EROSKI Club y Hirukide. Consulta cada cupón y sus condiciones.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T08:46:38Z"
+      "lastSeen": "2026-12-09T08:52:38Z"
     },
     {
       "id": "hirukide-euskadi-lowcost",
@@ -206,7 +206,7 @@
       "reviewBy": "2026-12-31T22:59:59Z",
       "description": "La guía 2026 publica 3 céntimos por litro con la tarjeta correspondiente. Incluye estaciones de Berriz, Gordexola y Ortuella; solicita las instrucciones a Hirukide.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T08:46:38Z"
+      "lastSeen": "2026-12-09T08:52:38Z"
     },
     {
       "id": "hirukide-ocio-cine-ballonti-2026",
@@ -216,10 +216,10 @@
       "region": "Euskadi",
       "association": "Hirukide",
       "url": "https://hirukide.com/navidad26#cine",
-      "description": "Cine familiar del 19 de diciembre en Portugalete. Tres euros por persona, máximo 15 por familia; inscripción hasta el 16 de diciembre, sujeta a plazas.",
       "expiresAt": "2026-12-16T22:59:59Z",
+      "description": "Cine familiar del 19 de diciembre en Portugalete. Tres euros por persona, máximo 15 por familia; inscripción hasta el 16 de diciembre, sujeta a plazas.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T08:46:38Z"
+      "lastSeen": "2026-12-09T08:52:38Z"
     },
     {
       "id": "hirukide-krunch",
@@ -232,7 +232,7 @@
       "reviewBy": "2026-12-31T22:59:59Z",
       "description": "La guía autonómica 2026 lista un 10 % salvo productos que ya estén en oferta. Comprueba las condiciones en el local antes del pedido.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T08:46:38Z"
+      "lastSeen": "2026-12-09T08:52:38Z"
     }
   ],
   "events": [
