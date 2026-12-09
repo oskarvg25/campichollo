@@ -109,6 +109,52 @@
       "familyDiscount": true,
       "reviewBy": "2027-02-08T22:59:59Z",
       "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas."
+    },
+    {
+      "id": "hirukide-stel-roda-2026",
+      "title": "10 % con Hirukide en Camping Stel Roda de Berà",
+      "camping": "Camping Stel · Roda de Berà",
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=15",
+      "capacity": 5,
+      "capacityEvidence": "https://www.stelrodadebera.com/es/bungalow-stel-6-ac/",
+      "description": "Convenio de la guía Hirukide 2026 para socios: no aplica en agosto y solo cubre un alojamiento. Hay un bungalow apto para cinco. Consulta disponibilidad y confirma la aplicación del convenio.",
+      "source": "Hirukide",
+      "reviewBy": "2026-12-31T22:59:59Z",
+      "category": "camping",
+      "familyDiscount": true,
+      "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "hirukide-zumaia-2026",
+      "title": "10 % con Hirukide en bungalows de Zumaia",
+      "camping": "Camping Zumaia",
+      "region": "Euskadi",
+      "province": "Gipuzkoa",
+      "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=16",
+      "capacity": 5,
+      "capacityEvidence": "https://www.campingzumaia.com/bungalows/id5-basusta.html",
+      "description": "La guía 2026 anuncia el descuento para socios de Hirukide en bungalows y parcelas. El bungalow Basusta admite cinco. Confirma la vigencia del convenio y las fechas con el camping.",
+      "source": "Hirukide",
+      "reviewBy": "2026-12-31T22:59:59Z",
+      "category": "camping",
+      "familyDiscount": true,
+      "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "renfe-familias-numerosas",
+      "title": "20 % o 50 % para familias numerosas",
+      "camping": "Renfe",
+      "region": "España",
+      "province": "Toda España",
+      "url": "https://www.renfe.com/es/es/viajar/prepara-tu-viaje/descuentos/familia-numerosa",
+      "description": "Bonificación por título de familia numerosa: 20 % para categoría general y 50 % para especial. Renfe excluye el AVE internacional España–Francia. No es un precio observado ni confirma plazas.",
+      "source": "Renfe",
+      "reviewBy": "2027-01-09T22:59:59Z",
+      "category": "otros",
+      "familyDiscount": true,
+      "verifiedAt": "2026-12-09"
     }
   ],
   "partners": [

@@ -1,0 +1,41 @@
+name: Buscar novedades de ofertas
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/radar.yml]
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ofertas-camping
+  cancel-in-progress: false
+jobs:
+  buscar:
+    if: github.ref_name == github.event.repository.default_branch && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Probar el lector RSS
+        run: python3 -m unittest discover -s agent -p 'test_radar.py'
+      - name: Consultar fuentes públicas
+        run: python3 agent/radar.py --new-file /tmp/campichollo-alerts.json
+      - name: Guardar solo si hubo cambios
+        run: |
+          git add data/discoveries.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar radar de publicaciones"
+          git push
+      - name: Avisar solo si se detectó una oferta nueva para tus filtros
+        if: github.event_name == 'schedule'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_SECOND_CHAT: ${{ secrets.TELEGRAM_SECOND_CHAT }}
+        run: python3 agent/radar_notify.py /tmp/campichollo-alerts.json

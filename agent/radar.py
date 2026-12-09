@@ -1,0 +1,160 @@
+"""Radar de canales RSS publicados; guarda enlaces, no precios ni contenidos."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+import hashlib
+from html import unescape
+import json
+from pathlib import Path
+import re
+import unicodedata
+from urllib.error import HTTPError
+from urllib.parse import urlsplit, urlunsplit
+from urllib.request import build_opener, Request
+import xml.etree.ElementTree as ET
+from update import NoRedirect, https, iso, utc, write
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCES = {
+    "hirukide": ("Hirukide", "https://hirukide.com/feed/"),
+    "fanucova": ("FANUCOVA", "https://www.fanucova.org/feed/"),
+    "turismo-asturias": ("Turismo Asturias", "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss"),
+}
+LIMIT = 1024 * 1024
+AGE = timedelta(days=45)
+PRUNE = timedelta(days=180)
+DEAL = re.compile(r"\b(?:ofertas?|promociones?|descuentos?|ventajas? exclusivas?|convenios?|vales? (?:de|descuento)|hirubonos?|hirudendas?|precio (?:especial|reducido))\b")
+
+CONCRETE = re.compile(r"(?:[1-9]\d?(?:[,.]\d+)?\s*%\s*(?:de\s*)?(?:dto|descuento)|descuento\s+(?:de\s+)?(?:hasta\s+)?[1-9]\d?\s*%|[1-9]\d*\s*(?:€|euros?)\s+(?:(?:adicionales|extra)\s+)?(?:en|de)\s+(?:vales?|descuentos?)|\bvales?\s+(?:por valor )?de\s+[1-9]\d*\s*(?:€|euros?))")
+CAMPING = re.compile(r"\b(?:camping|campings|bungalows?|glamping|autocaravanas?|mobile homes?|mobil homes?)\b")
+TOPICS = re.compile(r"\b(?:hoteles?|vuelos?|avion|viajes?|escapadas?|ocio|esqui|cine|circo|restaurantes?|compras?|alimentacion|gasolineras?|carburantes?|eroski|tren|entradas?)\b")
+LIMITED_OR_CLOSED = re.compile(r"\b(?:agotad[oa]s?|caducad[oa]s?|finalizad[oa]s?|ampliacion (?:de |del )?plazo|ganador(?:es|as)?|sorteos?|cuatro hijos|4 hijos|cuatro hijas|4 hijas)\b")
+
+
+def normalized(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).casefold()
+
+
+def clean(s):
+    return " ".join(unescape(re.sub(r"<[^>]*>", " ", s or "")).split())
+
+
+def fetch(url, validators):
+    headers = {"User-Agent": "Campichollo RSS/1.1 (+https://github.com/oskarvg25/campichollo)", "Accept": "application/rss+xml, application/xml, text/xml"}
+    for key in ("ETag", "Last-Modified"):
+        if validators.get(key):
+            headers["If-" + ("None-Match" if key == "ETag" else "Modified-Since")] = validators[key]
+    try:
+        with build_opener(NoRedirect()).open(Request(url, headers=headers), timeout=12) as res:
+            payload = res.read(LIMIT + 1)
+            if len(payload) > LIMIT:
+                raise ValueError("RSS demasiado grande")
+            return payload, {k: res.headers[k][:180] for k in ("ETag", "Last-Modified") if res.headers.get(k)}
+    except HTTPError as exc:
+        if exc.code == 304:
+            return None, validators
+        raise
+
+
+def parse(payload, source, now):
+    label, feed_url = source
+    if re.search(rb"<!\s*(?:DOCTYPE|ENTITY)\b", payload, flags=re.I):
+        raise ValueError("Declaración XML no admitida")
+    root = ET.fromstring(payload)
+    channel = root.find("channel") if root.tag == "rss" else None
+    if channel is None:
+        raise ValueError("Canal RSS inválido")
+    seen = []
+    for item in channel.findall("item")[:100]:
+        published = item.findtext("pubDate")
+        link = item.findtext("link", "").strip()
+        title = clean(item.findtext("title"))
+        if not title or not published or not https(link):
+            continue
+        p = urlsplit(link)
+        if p.hostname != urlsplit(feed_url).hostname:
+            continue
+        try:
+            date = parsedate_to_datetime(published).astimezone(timezone.utc)
+        except (ValueError, TypeError, OverflowError):
+            continue
+        if not now - AGE <= date <= now + timedelta(hours=12):
+            continue
+        # Solo detecta indicios. Nunca infiere precio, vigencia o capacidad.
+        cue = normalized(title + " " + clean(item.findtext("description"))[:450])
+        if not DEAL.search(cue):
+            continue
+        url = urlunsplit((p.scheme, p.netloc, p.path, p.query, ""))
+        stable_id = hashlib.sha256(url.encode()).hexdigest()[:20]
+        seen.append((stable_id, {"id": stable_id, "source": label, "title": title[:240], "url": url,
+                                 "publishedAt": iso(date), "status": "pendiente_de_verificar",
+                                 "signal": alert_signal(cue, label)}))
+    return dict(seen)
+
+
+def alert_signal(cue, label):
+    if not CONCRETE.search(cue) or not TOPICS.search(cue) or CAMPING.search(cue) or LIMITED_OR_CLOSED.search(cue):
+        return None
+    category = "hotel" if re.search(r"\bhoteles?\b", cue) else "vuelo" if re.search(r"\b(?:vuelos?|avion)\b", cue) else "otros"
+    region = "Asturias" if label == "Turismo Asturias" else ""
+    province = region
+    for term, dest in (("bizkaia", ("Euskadi", "Bizkaia")), ("gipuzkoa", ("Euskadi", "Gipuzkoa")),
+                       ("tarragona", ("Cataluña", "Tarragona")), ("salou", ("Cataluña", "Tarragona")),
+                       ("castellon", ("Comunitat Valenciana", "Castellón"))):
+        if re.search(r"\b"+term+r"\b", cue):
+            region, province = dest
+            break
+    return {"category": category, "region": region, "province": province,
+            "familyDiscount": bool(re.search(r"\bfamilias? numerosas?\b", cue) or
+                label in ("Hirukide", "FANUCOVA") and re.search(r"\bsoci[oa]s?\b", cue))}
+
+
+def scan(path, now, fetcher=fetch, new_file=None):
+    path = Path(path)
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    state = old.get("sources", {})
+    archive = {x["id"]: x for x in old.get("discoveries", []) if utc(x["detectedAt"]) >= now - PRUNE}
+
+    def checked(item):
+        key, source = item
+        prev = state.get(key, {})
+        try:
+            payload, validators = fetcher(source[1], prev.get("validators", {}))
+            rows = parse(payload, source, now) if payload is not None else {}
+            return key, {"name": source[0], "url": source[1], "status": "ok", "validators": validators}, rows
+        except (OSError, ValueError, ET.ParseError) as error:
+            reason = f"HTTP {error.code}" if isinstance(error, HTTPError) else type(error).__name__
+            return key, {**prev, "name": source[0], "url": source[1], "status": "error", "reason": reason}, {}
+
+    new_state = {}
+    new = []
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        for key, details, rows in pool.map(checked, SOURCES.items()):
+            new_state[key] = details
+            print(f"{details['name']}: {details['status']} {details.get('reason', '')}".rstrip())
+            for key, row in rows.items():
+                fresh = key not in archive
+                created = {**row, "detectedAt": iso(now) if fresh else archive[key]["detectedAt"]}
+                archive[key] = created
+                if fresh and row["signal"] and utc(row["publishedAt"]) >= now - timedelta(hours=48):
+                    new.append(created)
+    rev = {"version": 1, "sources": new_state, "discoveries": sorted(archive.values(), key=lambda d: (d["detectedAt"], d["id"]), reverse=True)}
+    if rev != old:
+        write(path, rev)
+    if new_file:
+        write(new_file, {"discoveries": new})
+    print(f"Señales nuevas de descuento: {len(new)}. Historial: {len(archive)}.")
+    return rev
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, default=ROOT / "data/discoveries.json")
+    parser.add_argument("--new-file", type=Path)
+    args = parser.parse_args()
+    scan(args.out, datetime.now(timezone.utc), new_file=args.new_file)
+
+
+if __name__ == "__main__":
+    main()

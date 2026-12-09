@@ -2,7 +2,7 @@ name: Actualizar ofertas de camping
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/ofertas.yml]
+    paths: [.github/workflows/ofertas.yml, agent/curated.json]
   schedule:
     - cron: '23 6 * * *'
       timezone: Europe/Madrid

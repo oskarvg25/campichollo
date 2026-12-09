@@ -41,3 +41,12 @@ Para claves de acceso: no se incluyen en el repositorio ni en la APK. Se permite
 - Comandos reproducibles: `python3 -m unittest discover -s agent -p 'test_*.py'` y `python3 agent/update.py --data-dir /tmp/prueba-campings`. Puedes añadir `--no-directory` para aislar las pruebas de la red.
 - `data/offers.json` tiene catálogo, comercios asociados, novedades y resumen. `data/history.json` exporta los últimos datos conocidos de cada oferta, todas las alertas generadas y los resúmenes de ejecución. `data/history.sqlite3` guarda cada observación de proveedores con sus datos completos, primera/última comprobación, ofertas expiradas, eventos y resultados diarios. No contiene correo, favoritos, claves, ni preferencias del teléfono.
 - Si falla una API, se conservan las últimas fichas observadas de esa fuente y se marca el fallo en el informe. No se reutiliza el precio como si se hubiera observado ese día. Si expira la ficha, se retira de ofertas aunque no haya conexión al proveedor. No se contacta a comercios para activar fuentes.
+
+## Radar de publicaciones cada diez minutos
+
+- **Hirukide y FANUCOVA**: sus webs anuncian un canal RSS público. El radar solo consulta esos canales, no copia su contenido completo ni entra a zonas de socios.
+- **Turismo Asturias**: consulta el canal oficial RSS de Ofertas. Los anuncios antiguos o genéricos no se presentan como ofertas actuales.
+- **FEFN**: su web de ofertas y el Club se mantienen como [consulta manual](https://familiasnumerosas.org/ofertas-y-beneficios/). La URL de RSS probada devolvió la portada HTML, no un canal. No se automatizan consultas privadas ni se presume permiso por ser una página pública.
+- **Campings y transportes**: Euskadi Open Data sigue como directorio, no como tarifa. Los convenios y descuentos publicados de Stel, Zumaia y Renfe se añaden con enlaces oficiales. No se extrae su inventario de reservas ni se asume disponibilidad para una fecha.
+- El radar identifica publicaciones posibles y guarda título, fuente, enlace y fechas en `data/discoveries.json`. Es un archivo aparte del catálogo de ofertas comprobadas. No guarda precios deducidos ni hace comparaciones de precios de reservas.
+- Las alertas de Telegram son solo para entradas RSS recientes con un descuento concreto, que encajen con los filtros y que no requieran confirmar plazas de camping. Un camping no pasa al catálogo de ofertas sin evidencia de al menos cinco plazas por alojamiento. Los informes programados a las 06:23 y las 12:00 son independientes de estas alertas.

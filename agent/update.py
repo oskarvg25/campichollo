@@ -183,7 +183,7 @@ def update(data_dir, curated, providers, now, fetcher=fetch_json, use_directory=
     at=iso(now)
     if not isinstance(providers,list) or len(providers)>8:
         raise ValueError("Se permiten hasta ocho fuentes")
-    groups={"curated":(unique_rows([{**o,"verifiedAt":curated["verifiedAt"]} for o in curated["offers"]]),unique_rows(curated.get("partners",[]),partner=True))}
+    groups={"curated":(unique_rows([{"verifiedAt":curated["verifiedAt"],**o} for o in curated["offers"]]),unique_rows(curated.get("partners",[]),partner=True))}
     errors=[]; conf=0; official=None
     for src in providers:
         pid=src.get("id")
