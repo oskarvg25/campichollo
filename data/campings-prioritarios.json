@@ -1,0 +1,3423 @@
+{
+  "version": 1,
+  "sources": {
+    "Cataluña": {
+      "source": "https://analisi.transparenciacatalunya.cat/Turisme/Establiments-d-allotjament-tur-stic-inscrits-al-Re/t2h3-cgys",
+      "status": "ok"
+    },
+    "Navarra": {
+      "source": "https://datos.gob.es/es/catalogo/a15002917-campamentos-de-turismo-campings-en-activo-del-registro-de-turismo-de-navarra1",
+      "status": "ok"
+    },
+    "Comunitat Valenciana": {
+      "source": "https://datos.gob.es/es/catalogo/a10002983-datos-de-turismo-sobre-campings-en-la-comunitat-valenciana",
+      "status": "ok"
+    },
+    "Euskadi": {
+      "source": "https://opendata.euskadi.eus/catalogo/-/campings-de-euskadi/",
+      "status": "ok"
+    }
+  },
+  "campingsByRegion": {
+    "Cataluña": [
+      {
+        "registrationId": "KTE-000126",
+        "name": "Ametlla",
+        "municipality": "Ametlla de Mar, l'",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000107",
+        "name": "CREIXELL MEDITERRANEAN CAMPING  FAMILY RESORT",
+        "municipality": "Creixell",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000104",
+        "name": "Caledonia",
+        "municipality": "Tarragona",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000092",
+        "name": "Gavina",
+        "municipality": "Creixell",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000026",
+        "name": "La Torre del Sol",
+        "municipality": "Mont-roig del Camp",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000021",
+        "name": "Las Palmeras",
+        "municipality": "Tarragona",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000130",
+        "name": "Montblanc Park",
+        "municipality": "Montblanc",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KTE-000049",
+        "name": "Nàutic",
+        "municipality": "Ametlla de Mar, l'",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000084",
+        "name": "Park Platja Barà",
+        "municipality": "Roda de Berà",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000041",
+        "name": "Playa Montroig",
+        "municipality": "Mont-roig del Camp",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000114",
+        "name": "Prades",
+        "municipality": "Prades",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000090",
+        "name": "Sanguli Salou Camping  Resort",
+        "municipality": "Salou",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000119",
+        "name": "Serra de Prades",
+        "municipality": "Vilanova de Prades",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000093",
+        "name": "Sirena Dorada",
+        "municipality": "Creixell",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000103",
+        "name": "Stel",
+        "municipality": "Roda de Berà",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000024",
+        "name": "Tamarit Beach Resort",
+        "municipality": "Tarragona",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000006",
+        "name": "Torre de la Móra",
+        "municipality": "Tarragona",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000111",
+        "name": "Vendrell Platja",
+        "municipality": "Vendrell, el",
+        "province": "Tarragona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KT-000019",
+        "name": "ALANNIA COSTA DORADA",
+        "municipality": "Vandellòs i l'Hospitalet de l'Infant",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000117",
+        "name": "ALANNIA ELS PRATS",
+        "municipality": "Mont-roig del Camp",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000020",
+        "name": "Alfacs",
+        "municipality": "Alcanar",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000070",
+        "name": "Arc de Barà",
+        "municipality": "Roda de Berà",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000129",
+        "name": "CAMPING POBOLEDA",
+        "municipality": "Poboleda",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000072",
+        "name": "Cases d'Alcanar",
+        "municipality": "Alcanar",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000136",
+        "name": "Càmping Alberg Municipal Tivissa",
+        "municipality": "Tivissa",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000025",
+        "name": "Càmping Clarà",
+        "municipality": "Torredembarra",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000123",
+        "name": "Càmping Montsant Park",
+        "municipality": "Ulldemolins",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000054",
+        "name": "CàmpingBungalows Estanyet",
+        "municipality": "Alcanar",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000067",
+        "name": "Don Quijote",
+        "municipality": "Altafulla",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000127",
+        "name": "El Templo del Sol",
+        "municipality": "Vandellòs i l'Hospitalet de l'Infant",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000121",
+        "name": "Els Ports",
+        "municipality": "Arnes",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000131",
+        "name": "Eucaliptus",
+        "municipality": "Amposta",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000018",
+        "name": "Francàs",
+        "municipality": "Vendrell, el",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000101",
+        "name": "Joan",
+        "municipality": "Cambrils",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000065",
+        "name": "L'Alba",
+        "municipality": "Creixell",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000112",
+        "name": "L'Aube",
+        "municipality": "Deltebre",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000031",
+        "name": "La Noria",
+        "municipality": "Torredembarra",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000085",
+        "name": "La Pineda",
+        "municipality": "Vila-seca",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000040",
+        "name": "La Plana",
+        "municipality": "Creixell",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000079",
+        "name": "La Siesta",
+        "municipality": "Salou",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000106",
+        "name": "Miramar",
+        "municipality": "Mont-roig del Camp",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000094",
+        "name": "Miramar-Playa",
+        "municipality": "Torredembarra",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000080",
+        "name": "Oasis Mar",
+        "municipality": "Mont-roig del Camp",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000077",
+        "name": "Playa Cambrils-Don Camilo",
+        "municipality": "Cambrils",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000066",
+        "name": "Playa y Fiesta",
+        "municipality": "Mont-roig del Camp",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000135",
+        "name": "Relax Sol",
+        "municipality": "Torredembarra",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000098",
+        "name": "Santa Eulàlia",
+        "municipality": "Altafulla",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000115",
+        "name": "TAIGA Delta de l'Ebre",
+        "municipality": "Ampolla, l'",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KTE-000137",
+        "name": "Terra Alta",
+        "municipality": "Bot",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000027",
+        "name": "Trillas Platja Tamarit",
+        "municipality": "Tarragona",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000133",
+        "name": "Vinyols Camp",
+        "municipality": "Vinyols i els Arcs",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KT-000091",
+        "name": "Àmfora d'Arcs",
+        "municipality": "Vinyols i els Arcs",
+        "province": "Tarragona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000133",
+        "name": "Berga Resort",
+        "municipality": "Berga",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KB-000231",
+        "name": "CAMPING DEL MAR",
+        "municipality": "Malgrat de Mar",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KB-000073",
+        "name": "CAMPING LA VERNEDA",
+        "municipality": "Sant Cebrià de Vallalta",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KCC-000143",
+        "name": "Càmping Campalans",
+        "municipality": "Borredà",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KB-000049",
+        "name": "El Vedado",
+        "municipality": "Vallromanes",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KB-000068",
+        "name": "Globo",
+        "municipality": "Canet de Mar",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KB-000070",
+        "name": "La Rueda",
+        "municipality": "Cubelles",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KCC-000151",
+        "name": "La Vall",
+        "municipality": "Taradell",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KCC-000125",
+        "name": "Repòs del Pedraforca",
+        "municipality": "Saldes",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KCC-000170",
+        "name": "Riera  Merlès",
+        "municipality": "Borredà",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KB-000018",
+        "name": "Tres Estrellas",
+        "municipality": "Gavà",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KB-000114",
+        "name": "Vilanova Park",
+        "municipality": "Vilanova i la Geltrú",
+        "province": "Barcelona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000138",
+        "name": "Basecamps Cerdanya",
+        "municipality": "Fontanals de Cerdanya",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000026",
+        "name": "Begur",
+        "municipality": "Begur",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000157",
+        "name": "Besalú",
+        "municipality": "Besalú",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000031",
+        "name": "CAMPING 3 ESTRELLAS COSTA BRAVA",
+        "municipality": "Vall-llobrega",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000102",
+        "name": "CAMPING CAN MARTÍ",
+        "municipality": "Tossa de Mar",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000020",
+        "name": "CAMPING EL DELFIN VERDE",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000097",
+        "name": "CAMPING LA BALLENA ALEGRE COSTA BRAVA",
+        "municipality": "Sant Pere Pescador",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000050",
+        "name": "CAMPING SANTA ELENA",
+        "municipality": "Lloret de Mar",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000112",
+        "name": "CAMPING ÀMFORA",
+        "municipality": "Sant Pere Pescador",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000056",
+        "name": "Cala Gogó",
+        "municipality": "Calonge i Sant Antoni",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000063",
+        "name": "Cala Llevadó",
+        "municipality": "Tossa de Mar",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000086",
+        "name": "Castell Montgrí",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000105",
+        "name": "Conca de Ter",
+        "municipality": "Vilallonga de Ter",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000065",
+        "name": "CÀMPING CYPSELA RESORT",
+        "municipality": "Pals",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000062",
+        "name": "Càmping Cala Pola",
+        "municipality": "Tossa de Mar",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000007",
+        "name": "Càmping Calella de Palafrugell",
+        "municipality": "Palafrugell",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000042",
+        "name": "Càmping Rubina Resort",
+        "municipality": "Castelló d'Empúries",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000098",
+        "name": "Els Roures",
+        "municipality": "Sant Pau de Segúries",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000108",
+        "name": "Eurocàmping",
+        "municipality": "Calonge i Sant Antoni",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000116",
+        "name": "Illa Mateua Càmping Resort",
+        "municipality": "Escala, l'",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000037",
+        "name": "Internacional de Calonge",
+        "municipality": "Calonge i Sant Antoni",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000054",
+        "name": "Interpals",
+        "municipality": "Pals",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000001",
+        "name": "Kim's",
+        "municipality": "Palafrugell",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000110",
+        "name": "King's",
+        "municipality": "Palamós",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000068",
+        "name": "LA LAGUNA",
+        "municipality": "Castelló d'Empúries",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000450",
+        "name": "Las Dunas",
+        "municipality": "Sant Pere Pescador",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000088",
+        "name": "Las Palmeras",
+        "municipality": "Sant Pere Pescador",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000072",
+        "name": "Les Medes",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000085",
+        "name": "Mas Nou",
+        "municipality": "Castelló d'Empúries",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000111",
+        "name": "Mas Patoxas",
+        "municipality": "Pals",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000142",
+        "name": "Mas Sant Josep",
+        "municipality": "Santa Cristina d'Aro",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000093",
+        "name": "Nàutic Almatà",
+        "municipality": "Castelló d'Empúries",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000106",
+        "name": "PLAYA BRAVA",
+        "municipality": "Pals",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000036",
+        "name": "Palamós",
+        "municipality": "Palamós",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000100",
+        "name": "Pirineus",
+        "municipality": "Guils de Cerdanya",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000076",
+        "name": "Relax-Ge",
+        "municipality": "Mont-ras",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000087",
+        "name": "Relax-Nat",
+        "municipality": "Mont-ras",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000027",
+        "name": "Riembau",
+        "municipality": "Castell d'Aro, Platja d'Aro i s'Agaró",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000048",
+        "name": "Salatà",
+        "municipality": "Roses",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000005",
+        "name": "Sant Pol",
+        "municipality": "Sant Feliu de Guíxols",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000024",
+        "name": "Sense especificar",
+        "municipality": "Begur",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000119",
+        "name": "Stel",
+        "municipality": "Puigcerdà",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000130",
+        "name": "TAIGA Bassegoda Park",
+        "municipality": "Albanyà",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000023",
+        "name": "Tossa",
+        "municipality": "Tossa de Mar",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000107",
+        "name": "Treumal",
+        "municipality": "Calonge i Sant Antoni",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000044",
+        "name": "Turismar",
+        "municipality": "Tossa de Mar",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000144",
+        "name": "Vall de Camprodon",
+        "municipality": "Camprodon",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000032",
+        "name": "Valldaro",
+        "municipality": "Castell d'Aro, Platja d'Aro i s'Agaró",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000038",
+        "name": "Wecamp Cala Montgó",
+        "municipality": "Escala, l'",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KG-000057",
+        "name": "wecamp L'Escala Punta Milà",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KCC-000043",
+        "name": "El Solsonès",
+        "municipality": "Solsona",
+        "province": "Lleida",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KL-000032",
+        "name": "Solana del Segre",
+        "municipality": "Bellver de Cerdanya",
+        "province": "Lleida",
+        "stars": 4,
+        "officialCategory": "4 estrelles"
+      },
+      {
+        "registrationId": "KB-000172",
+        "name": "Aidamar",
+        "municipality": "Malgrat de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000110",
+        "name": "Bastareny",
+        "municipality": "Bagà",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000128",
+        "name": "Blau Mar",
+        "municipality": "Malgrat de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000038",
+        "name": "Bon Repós",
+        "municipality": "Santa Susanna",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000084",
+        "name": "Botànic Bona Vista-Kim",
+        "municipality": "Calella",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000059",
+        "name": "CAMPING BARCELONA S.L.",
+        "municipality": "Mataró",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000025",
+        "name": "CAMPING BELLSOL",
+        "municipality": "Pineda de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000045",
+        "name": "CAMPING GARROFER",
+        "municipality": "Sitges",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000087",
+        "name": "Caballo de Mar",
+        "municipality": "Pineda de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000042",
+        "name": "Camping Oasis",
+        "municipality": "Santa Susanna",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000173",
+        "name": "CÀMPING EL BERGUEDÀ",
+        "municipality": "Guardiola de Berguedà",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000156",
+        "name": "CÀMPING GIRONELLA",
+        "municipality": "Gironella",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000089",
+        "name": "El Camell",
+        "municipality": "Pineda de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000104",
+        "name": "El Carlitos",
+        "municipality": "Arenys de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000063",
+        "name": "El Far",
+        "municipality": "Calella",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000169",
+        "name": "El Pasqualet",
+        "municipality": "Caldes de Montbui",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000147",
+        "name": "El Pont",
+        "municipality": "Vilanova de Sau",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000053",
+        "name": "El Racó de Mar",
+        "municipality": "Vilanova i la Geltrú",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000124",
+        "name": "Enmar",
+        "municipality": "Pineda de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000183",
+        "name": "Estrella de Mar",
+        "municipality": "Castelldefels",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000123",
+        "name": "Font Freda",
+        "municipality": "Castellar del Riu",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000095",
+        "name": "Kanguro",
+        "municipality": "Sant Pol de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000157",
+        "name": "L'Espelt",
+        "municipality": "Pobla de Lillet, la",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000165",
+        "name": "L'Illa",
+        "municipality": "Sant Quirze Safaja",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000082",
+        "name": "La Maresma",
+        "municipality": "Sant Pol de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000103",
+        "name": "La Tordera",
+        "municipality": "Malgrat de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000102",
+        "name": "Les Nacions",
+        "municipality": "Malgrat de Mar",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000122",
+        "name": "Les Piscines",
+        "municipality": "Montseny",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000153",
+        "name": "Lluçanès",
+        "municipality": "Olost",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000229",
+        "name": "OLLER DEL MAS",
+        "municipality": "Manresa",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000111",
+        "name": "Platja Vilanova",
+        "municipality": "Vilanova i la Geltrú",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000182",
+        "name": "Puigcercós",
+        "municipality": "Borredà",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000176",
+        "name": "Puigsagordi",
+        "municipality": "Centelles",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000056",
+        "name": "Roca Grossa",
+        "municipality": "Calella",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000140",
+        "name": "Rupit",
+        "municipality": "Rupit i Pruit",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KB-000048",
+        "name": "Sitges",
+        "municipality": "Sitges",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000181",
+        "name": "\\\\\\\"El Pedra\\\\\\\"",
+        "municipality": "Saldes",
+        "province": "Barcelona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000016",
+        "name": "ALANNIA EL PINAR",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000158",
+        "name": "Abadesses",
+        "municipality": "Sant Joan de les Abadesses",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000030",
+        "name": "Bella Terra",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000019",
+        "name": "Bellver",
+        "municipality": "Isòvol",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000091",
+        "name": "Benelux",
+        "municipality": "Palamós",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000155",
+        "name": "Blanc d'Eivissa",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000012",
+        "name": "Blanes",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000078",
+        "name": "CAMPING AQUARIUS",
+        "municipality": "Sant Pere Pescador",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000136",
+        "name": "CAMPING CAN FOSSES",
+        "municipality": "Planoles",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000015",
+        "name": "CAMPING ESTARTIT",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000159",
+        "name": "CAMPING L'ALBERA",
+        "municipality": "Capmany",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000039",
+        "name": "CAMPING LA GAVIOTA",
+        "municipality": "Sant Pere Pescador",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000011",
+        "name": "CAMPING S'ABANELL",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000034",
+        "name": "CAMPING SÈNIA RIU",
+        "municipality": "Sant Pere Pescador",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000003",
+        "name": "CAMPING VALL D'OR COSTA BRAVA",
+        "municipality": "Castell d'Aro, Platja d'Aro i s'Agaró",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000017",
+        "name": "Camping La Masia",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000094",
+        "name": "Camping La Vall d'Hostoles",
+        "municipality": "Sant Feliu de Pallerols",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000052",
+        "name": "Camping Lloret Blau",
+        "municipality": "Lloret de Mar",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000008",
+        "name": "Canyelles",
+        "municipality": "Lloret de Mar",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000103",
+        "name": "Castell Mar",
+        "municipality": "Castelló d'Empúries",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000082",
+        "name": "Cavall de Mar",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000010",
+        "name": "Costa Brava",
+        "municipality": "Calonge i Sant Antoni",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000077",
+        "name": "El Llac",
+        "municipality": "Porqueres",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000064",
+        "name": "El Molino",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000147",
+        "name": "El Pirinenc",
+        "municipality": "Campdevànol",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000148",
+        "name": "Els Solans",
+        "municipality": "Camprodon",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000101",
+        "name": "Empordà",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000081",
+        "name": "Esponellà",
+        "municipality": "Esponellà",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-001250",
+        "name": "Joncar Mar",
+        "municipality": "Roses",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000002",
+        "name": "L'Arola",
+        "municipality": "Port de la Selva, el",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000281",
+        "name": "L'Escala",
+        "municipality": "Escala, l'",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000070",
+        "name": "L'OMBRA",
+        "municipality": "Llançà",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000127",
+        "name": "La Fageda",
+        "municipality": "Olot",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000073",
+        "name": "La Sirena",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000123",
+        "name": "La Soleia d'Oix",
+        "municipality": "Montagut i Oix",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000125",
+        "name": "Lava",
+        "municipality": "Santa Pau",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000021",
+        "name": "Les Mimoses",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000124",
+        "name": "Les Preses Natura",
+        "municipality": "Preses, les",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000090",
+        "name": "Maite",
+        "municipality": "Escala, l'",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000161",
+        "name": "Maçanet de Cabrenys",
+        "municipality": "Maçanet de Cabrenys",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000059",
+        "name": "Moby-Dick",
+        "municipality": "Palafrugell",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000133",
+        "name": "Montagut",
+        "municipality": "Montagut i Oix",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000066",
+        "name": "Neptuno",
+        "municipality": "Pals",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000096",
+        "name": "Port de la Selva",
+        "municipality": "Port de la Selva, el",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000013",
+        "name": "Port de la Vall",
+        "municipality": "Port de la Selva, el",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000051",
+        "name": "RIELLS",
+        "municipality": "Escala, l'",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000067",
+        "name": "Ridaura",
+        "municipality": "Llagostera",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000080",
+        "name": "Rifort",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000163",
+        "name": "Ripollès",
+        "municipality": "Ripoll",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000028",
+        "name": "Roca",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000092",
+        "name": "Rodas",
+        "municipality": "Roses",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000104",
+        "name": "Sa Cova",
+        "municipality": "Castell d'Aro, Platja d'Aro i s'Agaró",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000040",
+        "name": "Sant Miquel",
+        "municipality": "Colera",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000071",
+        "name": "Solmar",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000041",
+        "name": "Tamariu",
+        "municipality": "Palafrugell",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000114",
+        "name": "Ter",
+        "municipality": "Torroella de Montgrí",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000134",
+        "name": "Tucan",
+        "municipality": "Lloret de Mar",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000132",
+        "name": "Vall de Bianya",
+        "municipality": "Vall de Bianya, la",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000154",
+        "name": "Vall de Ribes",
+        "municipality": "Ribes de Freser",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000089",
+        "name": "Vell Empordà",
+        "municipality": "Garriguella",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000145",
+        "name": "Vidrà",
+        "municipality": "Vidrà",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000033",
+        "name": "VoraMar",
+        "municipality": "Blanes",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000046",
+        "name": "Wecamp Cadaqués",
+        "municipality": "Cadaqués",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KG-000277",
+        "name": "Wecamp Santa Cristina",
+        "municipality": "Santa Cristina d'Aro",
+        "province": "Girona",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000232",
+        "name": "ALOS",
+        "municipality": "Alòs de Balaguer",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000047",
+        "name": "Aigüestortes Càmping Resort",
+        "municipality": "Esterri d'Àneu",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KVA-000003",
+        "name": "Artigané",
+        "municipality": "Vielha e Mijaran",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KVA-000037",
+        "name": "Bedura-Park",
+        "municipality": "Vilamòs",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000056",
+        "name": "Bordes de Graus",
+        "municipality": "Lladorre",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000019",
+        "name": "CAMPING COLLEGATS",
+        "municipality": "Pobla de Segur, la",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000020",
+        "name": "CAMPING DEL REMEI",
+        "municipality": "Pont de Suert, el",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000222",
+        "name": "CAMPING RIU GELAT",
+        "municipality": "Espot",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000067",
+        "name": "Cadí Vacances",
+        "municipality": "Gósol",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000009",
+        "name": "Can Roig",
+        "municipality": "Pont de Suert, el",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KVA-000066",
+        "name": "Cauarca",
+        "municipality": "Les",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000005",
+        "name": "CÀMPING BETA",
+        "municipality": "Soriguera",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000068",
+        "name": "Càmping Oliana",
+        "municipality": "Oliana",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000060",
+        "name": "Càmping la Noguera",
+        "municipality": "Camarasa",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000011",
+        "name": "De la Mola",
+        "municipality": "Espot",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000023",
+        "name": "Del Cardós",
+        "municipality": "Vall de Cardós",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000051",
+        "name": "El Cortal del Gral",
+        "municipality": "Lles de Cerdanya",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KVA-000040",
+        "name": "Forcanada",
+        "municipality": "Vilamòs",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000028",
+        "name": "Gaset",
+        "municipality": "Talarn",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000018",
+        "name": "Gran Sol",
+        "municipality": "Montferrer i Castellbó",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000069",
+        "name": "L'Orri del Pallars",
+        "municipality": "Sort",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000050",
+        "name": "LA BORDA DE FARRERO",
+        "municipality": "Sort",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000052",
+        "name": "La Borda del Pubill",
+        "municipality": "Vall de Cardós",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000021",
+        "name": "La Cerdanya",
+        "municipality": "Prullans",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000065",
+        "name": "La Comella",
+        "municipality": "Odèn",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000055",
+        "name": "La Ribera",
+        "municipality": "Clariana de Cardener",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000062",
+        "name": "La Ribera Salada",
+        "municipality": "Bassella",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000070",
+        "name": "La Torre",
+        "municipality": "Espot",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000004",
+        "name": "Les Contioles",
+        "municipality": "Vall de Cardós",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000044",
+        "name": "Montsec",
+        "municipality": "Camarasa",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KCC-000045",
+        "name": "Morunys",
+        "municipality": "Sant Llorenç de Morunys",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000015",
+        "name": "Nou Camping",
+        "municipality": "Guingueta d'Àneu, la",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KVA-000030",
+        "name": "Prado Verde",
+        "municipality": "Vilamòs",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000031",
+        "name": "Racó d'en Pep",
+        "municipality": "Vilanova de la Barca",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000002",
+        "name": "Sense especificar",
+        "municipality": "Pont de Bar, el",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000013",
+        "name": "Senterada",
+        "municipality": "Senterada",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000010",
+        "name": "Sol i Neu",
+        "municipality": "Espot",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000038",
+        "name": "Vall Ferrera",
+        "municipality": "Alins",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000029",
+        "name": "Vall Fosca",
+        "municipality": "Torre de Cabdella, la",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000046",
+        "name": "Vall d'Àger",
+        "municipality": "Àger",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KVA-000041",
+        "name": "Verneda",
+        "municipality": "Vielha e Mijaran",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KL-000064",
+        "name": "Voraparc",
+        "municipality": "Espot",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      },
+      {
+        "registrationId": "KVA-000042",
+        "name": "Yerla",
+        "municipality": "Naut Aran",
+        "province": "Lleida",
+        "stars": 3,
+        "officialCategory": "3 estrelles"
+      }
+    ],
+    "Navarra": [
+      {
+        "registrationId": "UCT00029",
+        "name": "Arbizu Eko Kanpina",
+        "municipality": "Arbizu",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00024",
+        "name": "Aritzaleku",
+        "municipality": "Guesálaz / Gesalatz",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00018",
+        "name": "Baztán",
+        "municipality": "Baztan",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00006",
+        "name": "El Molino",
+        "municipality": "Mendigorria",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00026",
+        "name": "El Real",
+        "municipality": "Puente la Reina / Gares",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00022",
+        "name": "Etxarri",
+        "municipality": "Etxarri Aranatz",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00002",
+        "name": "Ezcaba",
+        "municipality": "Ezcabarte",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00025",
+        "name": "Iratxe",
+        "municipality": "Ayegui / Aiegi",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00030",
+        "name": "Izarpe",
+        "municipality": "Atetz / Atez",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00009",
+        "name": "Lizarra",
+        "municipality": "Estella-Lizarra",
+        "province": "Navarra",
+        "stars": 4,
+        "officialCategory": "4 estrellas"
+      },
+      {
+        "registrationId": "UCT00005",
+        "name": "Aralar",
+        "municipality": "Lekunberri",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00019",
+        "name": "Ariztigain",
+        "municipality": "Sunbilla",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00008",
+        "name": "Asolaze",
+        "municipality": "Isaba / Izaba",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00027",
+        "name": "Bardenas",
+        "municipality": "Villafranca",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00031",
+        "name": "Camping Nature",
+        "municipality": "Cascante",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00017",
+        "name": "Camping de Olite",
+        "municipality": "Olite / Erriberri",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00011",
+        "name": "Cantolagua",
+        "municipality": "Sangüesa / Zangoza",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00016",
+        "name": "Iturbero",
+        "municipality": "Lumbier",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00015",
+        "name": "Murkuzuria",
+        "municipality": "Esparza de Salazar / Espartza Zaraitzu",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00012",
+        "name": "Osate",
+        "municipality": "Ochagavía / Otsagabia",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00013",
+        "name": "Riezu",
+        "municipality": "Valle de Yerri / Deierri",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00014",
+        "name": "Urbasa",
+        "municipality": "Olazti / Olazagutía",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      },
+      {
+        "registrationId": "UCT00007",
+        "name": "Urrobi",
+        "municipality": "Erro",
+        "province": "Navarra",
+        "stars": 3,
+        "officialCategory": "3 estrellas"
+      }
+    ],
+    "Comunitat Valenciana": [
+      {
+        "registrationId": "CV-CAM000088-A",
+        "name": "ALANNIA COSTABLANCA",
+        "municipality": "CREVILLENT",
+        "province": "Alicante/Alacant",
+        "stars": 5,
+        "officialCategory": "CINCO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000077-A",
+        "name": "ALANNIA GUARDAMAR",
+        "municipality": "GUARDAMAR DEL SEGURA",
+        "province": "Alicante/Alacant",
+        "stars": 5,
+        "officialCategory": "CINCO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000084-A",
+        "name": "ALMAFRÁ",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 5,
+        "officialCategory": "CINCO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000061-A",
+        "name": "LA MARINA CAMPING & RESORT",
+        "municipality": "ELX/ELCHE",
+        "province": "Alicante/Alacant",
+        "stars": 5,
+        "officialCategory": "CINCO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000125-A",
+        "name": "LA MEDIA LEGUA",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 5,
+        "officialCategory": "CINCO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000015-CS",
+        "name": "BONTERRA",
+        "municipality": "BENICÀSSIM/BENICASIM",
+        "province": "Castellón/Castelló",
+        "stars": 5,
+        "officialCategory": "CINCO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000066-CS",
+        "name": "BRAVOPLAYA",
+        "municipality": "CABANES",
+        "province": "Castellón/Castelló",
+        "stars": 5,
+        "officialCategory": "CINCO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000066-A",
+        "name": "ARENA BLANCA",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000035-A",
+        "name": "BENISOL",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000085-A",
+        "name": "CALPEMAR",
+        "municipality": "CALP",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000102-A",
+        "name": "LA COLINA",
+        "municipality": "ALFÀS DEL PI, L'",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000064-A",
+        "name": "LAS PALMERAS RESORT",
+        "municipality": "CREVILLENT",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000087-A",
+        "name": "LO MONTE",
+        "municipality": "PILAR DE LA HORADADA",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000098-A",
+        "name": "MAGIC NATURA LODGE RESORT",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000128-A",
+        "name": "MAGIC PIRATES ISLAND RESORT",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000079-A",
+        "name": "MAGIC ROBIN HOOD SPORTS, WATERPARK & MEDIEVAL LODGE",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000029-A",
+        "name": "MORAIRA",
+        "municipality": "TEULADA",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000059-A",
+        "name": "WECAMP JÁVEA",
+        "municipality": "XÀBIA/JÁVEA",
+        "province": "Alicante/Alacant",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000067-CS",
+        "name": "ALTOMIRA",
+        "municipality": "NAVAJAS",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000051-CS",
+        "name": "AZAHAR",
+        "municipality": "BENICÀSSIM/BENICASIM",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000071-CS",
+        "name": "CAMPING MONMAR",
+        "municipality": "MONCOFA",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000077-CS",
+        "name": "CAMPING TORRE LA SAL",
+        "municipality": "CABANES",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000075-CS",
+        "name": "CAMPING TORRE LA SAL MARIA",
+        "municipality": "CABANES",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000053-CS",
+        "name": "COMPLEJO SAN BLAS",
+        "municipality": "SEGORBE",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000048-CS",
+        "name": "DIDOTA",
+        "municipality": "ORPESA/OROPESA DEL MAR",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000050-CS",
+        "name": "EL EDEN",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000064-CS",
+        "name": "LOS NARANJOS",
+        "municipality": "MONCOFA",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000046-CS",
+        "name": "LOS PINOS",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000059-CS",
+        "name": "OASIS",
+        "municipality": "ORPESA/OROPESA DEL MAR",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000056-CS",
+        "name": "RIBAMAR",
+        "municipality": "ALCALÀ DE XIVERT",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000061-CS",
+        "name": "RIBERAMAR",
+        "municipality": "CABANES",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000072-CS",
+        "name": "SPA NATURA RESORT",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000024-CS",
+        "name": "TAURO",
+        "municipality": "BENICÀSSIM/BENICASIM",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000041-CS",
+        "name": "VILLA DE VIVER",
+        "municipality": "VIVER",
+        "province": "Castellón/Castelló",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000034-V",
+        "name": "COELIUS",
+        "municipality": "MIRAMAR",
+        "province": "Valencia/València",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000009-V",
+        "name": "KIKO PARK",
+        "municipality": "OLIVA",
+        "province": "Valencia/València",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000053-V",
+        "name": "KIKO PARK RURAL",
+        "municipality": "VILLARGORDO DEL CABRIEL",
+        "province": "Valencia/València",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000043-V",
+        "name": "LAS JARAS",
+        "municipality": "JARAFUEL",
+        "province": "Valencia/València",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000008-V",
+        "name": "OLE",
+        "municipality": "OLIVA",
+        "province": "Valencia/València",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000003-V",
+        "name": "SANTA MARTA",
+        "municipality": "CULLERA",
+        "province": "Valencia/València",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000050-V",
+        "name": "SIERRA CALDERONA CAMPING INTEGRAL",
+        "municipality": "ESTIVELLA",
+        "province": "Valencia/València",
+        "stars": 4,
+        "officialCategory": "CUATRO ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000100-A",
+        "name": "ALICANTE IMPERIUM",
+        "municipality": "VILA JOIOSA, LA/VILLAJOYOSA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000049-A",
+        "name": "ARMANELLO",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000004-A",
+        "name": "BAHIA DE SANTA POLA",
+        "municipality": "SANTA POLA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000073-A",
+        "name": "BON SOL",
+        "municipality": "CAMPELLO, EL",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000090-A",
+        "name": "CAMPER PARK SAN FULGENCIO",
+        "municipality": "SAN FULGENCIO",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000068-A",
+        "name": "CAP BLANCH",
+        "municipality": "ALTEA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000028-A",
+        "name": "COSTA BLANCA",
+        "municipality": "CAMPELLO, EL",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000080-A",
+        "name": "EL JARDIN",
+        "municipality": "CAMPELLO, EL",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000065-A",
+        "name": "EL NARANJAL",
+        "municipality": "XÀBIA/JÁVEA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000076-A",
+        "name": "EL RACO",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000093-A",
+        "name": "EL TORRES",
+        "municipality": "VILA JOIOSA, LA/VILLAJOYOSA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000072-A",
+        "name": "FLORANTILLES",
+        "municipality": "TORREVIEJA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000031-A",
+        "name": "LA MERCED",
+        "municipality": "CALP",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000086-A",
+        "name": "LA PEDRERA",
+        "municipality": "BIGASTRO",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000071-A",
+        "name": "LA VALL",
+        "municipality": "VALL D'ALCALÀ, LA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000034-A",
+        "name": "LOS LLANOS",
+        "municipality": "DÉNIA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000060-A",
+        "name": "LOS PATOS",
+        "municipality": "DÉNIA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000019-A",
+        "name": "LOS PINOS",
+        "municipality": "DÉNIA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000051-A",
+        "name": "PALM-MAR",
+        "municipality": "GUARDAMAR DEL SEGURA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000083-A",
+        "name": "VALL DE LAGUAR",
+        "municipality": "VALL DE LAGUAR, LA",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000082-A",
+        "name": "VILLAMAR",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000069-A",
+        "name": "VILLASOL",
+        "municipality": "BENIDORM",
+        "province": "Alicante/Alacant",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000026-CS",
+        "name": "ALEGRIA DEL MAR",
+        "municipality": "BENICARLÓ",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000043-CS",
+        "name": "CALA PUNTAL",
+        "municipality": "VINARÒS",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000085-CS",
+        "name": "CAMPING CIUDAD DEL CICLISMO",
+        "municipality": "CERVERA DEL MAESTRE",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000044-CS",
+        "name": "CAMPING MUNICIPAL",
+        "municipality": "ALTURA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000076-CS",
+        "name": "CAMPING ORANGERAIE",
+        "municipality": "CÀLIG",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000088-CS",
+        "name": "CAMPING PEÑISCOLA",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000038-CS",
+        "name": "EL CID",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000029-CS",
+        "name": "FERRER",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000019-CS",
+        "name": "FLORIDA",
+        "municipality": "BENICÀSSIM/BENICASIM",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000010-CS",
+        "name": "GRAN AVENIDA",
+        "municipality": "BENICÀSSIM/BENICASIM",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000058-CS",
+        "name": "HOLACAMP CHILCHES",
+        "municipality": "CHILCHES/XILXES",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000073-CS",
+        "name": "LA TINENÇA-MOLI L'ABAD",
+        "municipality": "POBLA DE BENIFASSÀ, LA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000027-CS",
+        "name": "LA VOLTA",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000068-CS",
+        "name": "LLOSAR",
+        "municipality": "VILAFRANCA/VILLAFRANCA DEL CID",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000063-CS",
+        "name": "LOS CLOTICOS",
+        "municipality": "BEJÍS",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000078-CS",
+        "name": "LOS OLIVOS CAMPING PARK",
+        "municipality": "ALCALÀ DE XIVERT",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000079-CS",
+        "name": "MAESTRAT PARK",
+        "municipality": "SANT JORDI/SAN JORGE",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000028-CS",
+        "name": "PLAYA TROPICANA",
+        "municipality": "ALCALÀ DE XIVERT",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000037-CS",
+        "name": "SOL D'OR",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000014-CS",
+        "name": "TORRENOSTRA",
+        "municipality": "TORREBLANCA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000074-CS",
+        "name": "VINARÒS",
+        "municipality": "VINARÒS",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000031-CS",
+        "name": "VIZMAR",
+        "municipality": "PENÍSCOLA/PEÑÍSCOLA",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000032-CS",
+        "name": "VORAMAR",
+        "municipality": "ORPESA/OROPESA DEL MAR",
+        "province": "Castellón/Castelló",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000071-V",
+        "name": "1RESPIRO",
+        "municipality": "SERRA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000048-V",
+        "name": "ALBUFERA DE ANNA",
+        "municipality": "ANNA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000036-V",
+        "name": "AZUL",
+        "municipality": "OLIVA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000017-V",
+        "name": "BON DIA",
+        "municipality": "OLIVA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000058-V",
+        "name": "CAMPING CAR LA FINCA",
+        "municipality": "TAVERNES DE LA VALLDIGNA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000035-V",
+        "name": "COLL-VERT",
+        "municipality": "VALÈNCIA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000026-V",
+        "name": "DEVESA GARDENS",
+        "municipality": "VALÈNCIA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000010-V",
+        "name": "EUROCAMPING",
+        "municipality": "OLIVA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000046-V",
+        "name": "HECU CAMPING",
+        "municipality": "TUÉJAR",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000040-V",
+        "name": "L' AVENTURA",
+        "municipality": "DAIMÚS",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000027-V",
+        "name": "L'ALQUERIA",
+        "municipality": "GANDIA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000067-V",
+        "name": "LA ESCALADA",
+        "municipality": "GANDIA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000051-V",
+        "name": "LA FALAGUERA",
+        "municipality": "BARX",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000033-V",
+        "name": "LA NARANJA",
+        "municipality": "GANDIA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000049-V",
+        "name": "LA PINADA",
+        "municipality": "ENGUERA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000029-V",
+        "name": "LES BARRAQUETES",
+        "municipality": "SUECA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000052-V",
+        "name": "LOS CARASOLES",
+        "municipality": "ENGUERA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000039-V",
+        "name": "MALVARROSA DE CORINTO",
+        "municipality": "SAGUNT/SAGUNTO",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000044-V",
+        "name": "MARIOLA",
+        "municipality": "BOCAIRENT",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000042-V",
+        "name": "NATURA",
+        "municipality": "RUGAT",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000018-V",
+        "name": "PEPE",
+        "municipality": "OLIVA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000031-V",
+        "name": "PUZOL",
+        "municipality": "PUÇOL",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000012-V",
+        "name": "RIO MAR",
+        "municipality": "OLIVA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000019-V",
+        "name": "SAN PASCUAL",
+        "municipality": "SUECA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000006-V",
+        "name": "SAN VICENTE",
+        "municipality": "XERACO",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000032-V",
+        "name": "VALENCIA",
+        "municipality": "PUÇOL",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      },
+      {
+        "registrationId": "CV-CAM000056-V",
+        "name": "VALENCIA CAMPER PARK",
+        "municipality": "BÉTERA",
+        "province": "Valencia/València",
+        "stars": 3,
+        "officialCategory": "TRES ESTRELLAS"
+      }
+    ],
+    "Euskadi": [
+      {
+        "registrationId": "PVI00002",
+        "name": "ANGOSTO",
+        "municipality": "Valdegovía/Gaubea",
+        "province": "Araba/Álava",
+        "stars": null,
+        "officialCategory": "Primera"
+      },
+      {
+        "registrationId": "PVI00003",
+        "name": "EL ROBLE VERDE",
+        "municipality": "Erriberagoitia/Ribera Alta",
+        "province": "Araba/Álava",
+        "stars": null,
+        "officialCategory": "Primera"
+      },
+      {
+        "registrationId": "PVI00004",
+        "name": "GORBEIA CAMPER PARK",
+        "municipality": "Zigoitia",
+        "province": "Araba/Álava",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PVI00001",
+        "name": "IBAYA",
+        "municipality": "Vitoria-Gasteiz",
+        "province": "Araba/Álava",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PBI00006",
+        "name": "ARRIEN",
+        "municipality": "Gorliz",
+        "province": "Bizkaia",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PBI00010",
+        "name": "BILBAO CARAVANPARK",
+        "municipality": "Bilbao",
+        "province": "Bizkaia",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PBI00003",
+        "name": "ENDAI",
+        "municipality": "Mendexa",
+        "province": "Bizkaia",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PBI00011",
+        "name": "LA ARENA CAMPER PARK",
+        "municipality": "Zierbena",
+        "province": "Bizkaia",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PBI00009",
+        "name": "LANESTOSA CAMPERPARK",
+        "municipality": "Lanestosa",
+        "province": "Bizkaia",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PBI00004",
+        "name": "LEAGI",
+        "municipality": "Mendexa",
+        "province": "Bizkaia",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PBI00001",
+        "name": "PORTUONDO",
+        "municipality": "Mundaka",
+        "province": "Bizkaia",
+        "stars": null,
+        "officialCategory": "Primera"
+      },
+      {
+        "registrationId": "PBI00005",
+        "name": "SOPELANA",
+        "municipality": "Sopela",
+        "province": "Bizkaia",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PSS00009",
+        "name": "AITZETA",
+        "municipality": "Mutriku",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PSS00022",
+        "name": "Area Autocaravanas Igueldo San Sebastian",
+        "municipality": "Donostia / San Sebastián",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PSS00017",
+        "name": "FARO DE HIGUER",
+        "municipality": "Hondarribia",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PSS00012",
+        "name": "GALDONA",
+        "municipality": "Mutriku",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PSS00002",
+        "name": "GRAN CAMPING ZARAUZ",
+        "municipality": "Zarautz",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PSS00020",
+        "name": "IGARA DE SAN SEBASTIAN",
+        "municipality": "Donostia / San Sebastián",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Primera"
+      },
+      {
+        "registrationId": "PSS00015",
+        "name": "ITXASPE",
+        "municipality": "Deba",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Primera"
+      },
+      {
+        "registrationId": "PSS00023",
+        "name": "JAIZKIBEL",
+        "municipality": "Hondarribia",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PSS00001",
+        "name": "OLIDEN",
+        "municipality": "Oiartzun",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PSS00005",
+        "name": "PLAYA DE ORIO",
+        "municipality": "Orio",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Primera"
+      },
+      {
+        "registrationId": "PSS00013",
+        "name": "SANTA ELENA",
+        "municipality": "Mutriku",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PSS00010",
+        "name": "SATURRARAN",
+        "municipality": "Mutriku",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Tercera"
+      },
+      {
+        "registrationId": "PSS00011",
+        "name": "TALAI MENDI",
+        "municipality": "Zarautz",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PSS00006",
+        "name": "WECAMP SAN SEBASTIAN",
+        "municipality": "Donostia / San Sebastián",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Primera"
+      },
+      {
+        "registrationId": "PSS00016",
+        "name": "ZINGIRA",
+        "municipality": "Aia",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Segunda"
+      },
+      {
+        "registrationId": "PSS00021",
+        "name": "ZUMAIA",
+        "municipality": "Zumaia",
+        "province": "Gipuzkoa",
+        "stars": null,
+        "officialCategory": "Primera"
+      }
+    ]
+  }
+}
