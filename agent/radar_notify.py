@@ -13,7 +13,8 @@ def select(rows, filters):
         {**r["signal"], "title": r["title"], "camping": r["source"]}, filters)]
     pref_prov, pref_region = norm(filters["priorityProvince"]), region_key(filters["priorityRegion"])
     return sorted(choices, key=lambda r: (not pref_prov or norm(r["signal"]["province"]) != pref_prov,
-                                           not pref_region or region_key(r["signal"]["region"]) != pref_region))
+                                           not pref_region or region_key(r["signal"]["region"]) != pref_region,
+                                           -r["signal"].get("stars", 0)))
 
 
 def main(path):

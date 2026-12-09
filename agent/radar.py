@@ -18,6 +18,8 @@ from update import NoRedirect, https, iso, utc, write
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = {
     "hirukide": ("Hirukide", "https://hirukide.com/feed/"),
+    "camping-la-pineda": ("Camping La Pineda de Salou", "https://campinglapineda.com/feed/"),
+    "campings-cv": ("Federación de Campings de la Comunitat Valenciana", "https://www.campingscomunidadvalenciana.es/feed/"),
     "fanucova": ("FANUCOVA", "https://www.fanucova.org/feed/"),
     "turismo-asturias": ("Turismo Asturias", "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss"),
 }
@@ -57,7 +59,7 @@ def fetch(url, validators):
         raise
 
 
-def parse(payload, source, now):
+def parse(payload, source, now, camping=None):
     label, feed_url = source
     if re.search(rb"<!\s*(?:DOCTYPE|ENTITY)\b", payload, flags=re.I):
         raise ValueError("Declaración XML no admitida")
@@ -89,9 +91,24 @@ def parse(payload, source, now):
         stable_id = hashlib.sha256(url.encode()).hexdigest()[:20]
         seen.append((stable_id, {"id": stable_id, "source": label, "title": title[:240], "url": url,
                                  "publishedAt": iso(date), "status": "pendiente_de_verificar",
-                                 "signal": alert_signal(cue, label)}))
+                                 "signal": camping_signal(cue, camping) if camping is not None else alert_signal(cue, label)}))
     return dict(seen)
 
+
+def camping_signal(cue, reg):
+    # No se extrapola capacidad de una parcela, del camping entero o de otra unidad.
+    if not reg or reg.get("stars") not in (3,4,5) or LIMITED_OR_CLOSED.search(cue):
+        return None
+    if not (CONCRETE.search(cue) or DEAL.search(cue) and re.search(r"[-−]\s*[1-9]\d?\s*%", cue)):
+        return None
+    if re.search(r"\bsolo (?:en |para )?parcelas?\b|\bexclusiv[oa]s? (?:en |para )?parcelas?\b",cue):
+        return None
+    m = re.search(r"\b(?:bungalo(?:w|s)?s?|mobil homes?|cabanas?)\b[^.!?:;]{0,40}?\b([5-9]|1[0-2])\s+(?:personas?|plazas?)\b", cue)
+    if not m:
+        return None
+    return {"category":"camping", "region":"Cataluña", "province":reg["province"],
+            "capacity":int(m[1]), "stars":reg["stars"],
+            "familyDiscount":bool(re.search(r"\bfamilias? numerosas?\b",cue))}
 
 def alert_signal(cue, label):
     if not CONCRETE.search(cue) or not TOPICS.search(cue) or CAMPING.search(cue) or LIMITED_OR_CLOSED.search(cue):
@@ -114,6 +131,9 @@ def scan(path, now, fetcher=fetch, new_file=None):
     path = Path(path)
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     state = old.get("sources", {})
+    register = path.with_name("campings-prioritarios.json")
+    registry = json.loads(register.read_text(encoding="utf-8")) if register.exists() else {}
+    priority_by_id = {i["registrationId"]:i for i in registry.get("campingsByRegion", {}).get("Cataluña", [])}
     archive = {x["id"]: x for x in old.get("discoveries", []) if utc(x["detectedAt"]) >= now - PRUNE}
 
     def checked(item):
@@ -121,7 +141,8 @@ def scan(path, now, fetcher=fetch, new_file=None):
         prev = state.get(key, {})
         try:
             payload, validators = fetcher(source[1], prev.get("validators", {}))
-            rows = parse(payload, source, now) if payload is not None else {}
+            camp = priority_by_id.get("KT-000085", {}) if key == "camping-la-pineda" else None
+            rows = parse(payload, source, now, camping=camp) if payload is not None else {}
             return key, {"name": source[0], "url": source[1], "status": "ok", "validators": validators}, rows
         except (OSError, ValueError, ET.ParseError) as error:
             reason = f"HTTP {error.code}" if isinstance(error, HTTPError) else type(error).__name__
@@ -129,17 +150,21 @@ def scan(path, now, fetcher=fetch, new_file=None):
 
     new_state = {}
     new = []
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    with ThreadPoolExecutor(max_workers=5) as pool:
         for key, details, rows in pool.map(checked, SOURCES.items()):
             new_state[key] = details
             print(f"{details['name']}: {details['status']} {details.get('reason', '')}".rstrip())
+            camp = priority_by_id.get("KT-000085", {}) if key == "camping-la-pineda" else {}
             for key, row in rows.items():
                 fresh = key not in archive
                 created = {**row, "detectedAt": iso(now) if fresh else archive[key]["detectedAt"]}
+                if camp.get("stars") in (3,4,5):
+                    created.update(stars=camp["stars"], region="Cataluña", province=camp["province"],
+                                   registrationId=camp["registrationId"])
                 archive[key] = created
                 if fresh and row["signal"] and utc(row["publishedAt"]) >= now - timedelta(hours=48):
                     new.append(created)
-    rev = {"version": 1, "sources": new_state, "discoveries": sorted(archive.values(), key=lambda d: (d["detectedAt"], d["id"]), reverse=True)}
+    rev = {"version": 1, "sources": new_state, "discoveries": sorted(archive.values(), key=lambda d: (d.get("stars", 0), d["detectedAt"], d["id"]), reverse=True)}
     if rev != old:
         write(path, rev)
     if new_file:

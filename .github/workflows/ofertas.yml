@@ -46,11 +46,13 @@ jobs:
           ref: ${{ github.event.repository.default_branch }}
       - name: Verificar agente
         run: python3 -m unittest discover -s agent -p 'test_*.py'
+      - name: Actualizar registro oficial de campings prioritarios
+        run: python3 agent/camping_index.py
       - name: Descargar fuentes habilitadas y actualizar datos
         run: python3 agent/update.py
       - name: Guardar catálogo, estadísticas e historial
         run: |
-          git add data/offers.json data/history.json data/history.sqlite3
+          git add data/offers.json data/history.json data/history.sqlite3 data/campings-prioritarios.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

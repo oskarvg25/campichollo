@@ -53,3 +53,13 @@ class RadarTests(unittest.TestCase):
         f["province"] = "Girona"
         self.assertEqual(select([row], f), [])
         self.assertEqual(select([row], None), [])
+
+    def test_camping_alert_requires_explicit_lodging_occupancy_and_stars(self):
+        from radar import camping_signal
+        reg = {"province":"Tarragona","stars":3}
+        self.assertIsNone(camping_signal("20 % de descuento en parcelas para 5 personas", reg))
+        self.assertIsNone(camping_signal("20 % de descuento en bungalows", reg))
+        self.assertIsNone(camping_signal("20 % de descuento en bungalow equipado para 5 plazas", {"province":"Tarragona","stars":None}))
+        self.assertEqual(camping_signal("20 % de descuento en bungalow equipado para 5 plazas", reg),
+                         {"category":"camping","region":"Cataluña","province":"Tarragona",
+                          "capacity":5,"stars":3,"familyDiscount":False})

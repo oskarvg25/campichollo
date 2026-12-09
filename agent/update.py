@@ -77,6 +77,11 @@ def normalize(d, *, partner=False, provider=None):
         out["familyDiscount"] = d.get("familyDiscount", False)
         if "capacityEvidence" in out and not https(out["capacityEvidence"]):
             raise ValueError("Evidencia de capacidad no válida")
+        if "stars" in d:
+            if (category != "camping" or type(d["stars"]) is not int or d["stars"] not in (3,4,5)
+                    or not https(d.get("starsEvidence")) or not valid_id(d.get("registrationId"))):
+                raise ValueError("Estrellas sin identificación o evidencia oficial")
+            out.update(stars=d["stars"], starsEvidence=d["starsEvidence"], registrationId=d["registrationId"])
         for key in ("travelStart", "travelEnd"):
             if key in d:
                 raw_date = d[key]
@@ -289,7 +294,7 @@ def update(data_dir, curated, providers, now, fetcher=fetch_json, use_directory=
         archive=[{**json.loads(r["item"]),"firstSeen":r["first_seen"],"lastSeen":r["last_seen"],"active":bool(r["active"])}
                  for r in db.execute("SELECT * FROM offers ORDER BY first_seen DESC,id")]
         active=[{k:v for k,v in x.items() if k!="active"} for x in archive if x["active"]]
-        active.sort(key=lambda x:(x["province"]!="Bizkaia",x["region"]!="Euskadi",x["province"],x["camping"],x["id"]))
+        active.sort(key=lambda x:(x["province"]!="Bizkaia",x["region"]!="Euskadi",-(x.get("stars") or 0),x["province"],x["camping"],x["id"]))
         partner_history=[{**json.loads(r["item"]),"firstSeen":r["first_seen"],"lastSeen":r["last_seen"],"active":bool(r["active"])}
                          for r in db.execute("SELECT * FROM partner_directory ORDER BY first_seen DESC,id")]
         partners=[{k:v for k,v in x.items() if k!="active"} for x in partner_history if x["active"]]
