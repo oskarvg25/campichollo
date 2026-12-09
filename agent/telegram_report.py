@@ -43,19 +43,29 @@ def send(token, chat_id, message):
 
 
 def pair(token, code):
+    code = code.strip()
     if len(code) < 20 or not re.fullmatch(r"[a-zA-Z0-9_-]+", code):
-        raise ReportError("Usa un código privado aleatorio de al menos 20 caracteres.")
+        raise ReportError("TELEGRAM_PAIRING_CODE debe tener al menos 20 caracteres válidos.")
     updates = api(token, "getUpdates", {"limit": 100, "allowed_updates": ["message"]})
-    target = "/enlazar " + code
     matches = set()
+    commands = 0
     for item in updates:
         msg = item.get("message", {})
         chat = msg.get("chat", {})
-        value = msg.get("text", "")
-        if chat.get("type") == "private" and hmac.compare_digest(value.encode(), target.encode()):
+        if chat.get("type") != "private":
+            continue
+        parts = msg.get("text", "").strip().split()
+        if not parts or parts[0].lower().split("@", 1)[0] != "/enlazar":
+            continue
+        commands += 1
+        if len(parts) == 2 and hmac.compare_digest(parts[1].encode(), code.encode()):
             matches.add(str(chat["id"]))
-    if len(matches) != 1:
-        raise ReportError("No hay un único chat privado con ese código. Envía /enlazar al bot y vuelve a ejecutar.")
+    if not commands:
+        raise ReportError("El bot de TELEGRAM_BOT_TOKEN no tiene comandos /enlazar pendientes en chats privados.")
+    if not matches:
+        raise ReportError("El bot recibió /enlazar, pero ningún código coincide con TELEGRAM_PAIRING_CODE.")
+    if len(matches) > 1:
+        raise ReportError("Varios chats usaron el mismo código; genera otro privado.")
     chat_id = matches.pop()
     send(token, chat_id, f"Campichollo: guarda {chat_id} como TELEGRAM_CHAT_ID en GitHub. Borra TELEGRAM_PAIRING_CODE y ejecuta el informe para probarlo.")
 
