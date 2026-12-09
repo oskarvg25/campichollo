@@ -9,6 +9,24 @@
         "Last-Modified": "Wed, 02 Dec 2026 11:48:56 GMT"
       }
     },
+    "camping-la-pineda": {
+      "name": "Camping La Pineda de Salou",
+      "url": "https://campinglapineda.com/feed/",
+      "status": "ok",
+      "validators": {
+        "ETag": "\"255e0691d44477c2112b9061a92c0a0d\"",
+        "Last-Modified": "Tue, 08 Dec 2026 10:47:51 GMT"
+      }
+    },
+    "campings-cv": {
+      "name": "Federación de Campings de la Comunitat Valenciana",
+      "url": "https://www.campingscomunidadvalenciana.es/feed/",
+      "status": "ok",
+      "validators": {
+        "ETag": "\"0d27f9d32d1a3df630a3e2f760467a56\"",
+        "Last-Modified": "Tue, 01 Dec 2026 12:15:47 GMT"
+      }
+    },
     "fanucova": {
       "name": "FANUCOVA",
       "url": "https://www.fanucova.org/feed/",
@@ -26,6 +44,46 @@
     }
   },
   "discoveries": [
+    {
+      "id": "7fc2665d7dc0d29c58e5",
+      "source": "Camping La Pineda de Salou",
+      "title": "-25% tarifa niños hasta 12 años en primavera 2027, parcelas del camping +1 h. kart Berg x 1euro",
+      "url": "https://campinglapineda.com/reduccion-hasta-25-en-tarifa-parcela-camping-tiendas-campers-autocaravanas-ninas-menores-de-13-anos/",
+      "publishedAt": "2026-12-02T17:31:19Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-09T09:28:47Z"
+    },
+    {
+      "id": "70991e732448c1fa40f7",
+      "source": "Camping La Pineda de Salou",
+      "title": "Tarifa 2027 Seniors +60 años, en parcela camping y bungalow en Tarragona, playa La Pineda-Vila-seca",
+      "url": "https://campinglapineda.com/tarifa-seniors-camping-tarragona/",
+      "publishedAt": "2026-12-01T18:11:24Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-09T09:28:47Z"
+    },
+    {
+      "id": "4544332f1c2fbcf6c01c",
+      "source": "Camping La Pineda de Salou",
+      "title": "Descuentos Early Booking 2027 en reservas anticipadas para estancias en parcelas, mobil homes & bungalows",
+      "url": "https://campinglapineda.com/descuentos-early-booking-2027-para-reservas-anticipadas-de-parcelas-camping-mobil-homes-en-tarragona/",
+      "publishedAt": "2026-12-06T06:10:17Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-09T09:28:47Z"
+    },
+    {
+      "id": "1f5328b5d807153fd4d8",
+      "source": "Camping La Pineda de Salou",
+      "title": "Descuento en parcela para titulares Familia Numerosa España o tarjeta Pincamp/Acsi",
+      "url": "https://campinglapineda.com/descuento-pincamp-y-familia-numerosa-o-acsi-en-parcela-premium/",
+      "publishedAt": "2026-11-10T11:38:59Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-09T09:28:47Z"
+    },
     {
       "id": "d8912240b0b8a8f9f051",
       "source": "Hirukide",
