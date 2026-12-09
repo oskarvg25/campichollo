@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T09:21:36Z",
+  "generatedAt": "2026-12-09T09:23:21Z",
   "reports": {
     "totalDiscovered": 11,
     "observations": 11,
-    "runs": 6,
+    "runs": 7,
     "activeOffers": 10,
     "byProvince": [
       {
@@ -33,10 +33,10 @@
       }
     ],
     "lastRun": {
-      "at": "2026-12-09T09:21:36Z",
+      "at": "2026-12-09T09:23:21Z",
       "status": "verified_catalog_only",
       "activeOffers": 10,
-      "newOffers": 3,
+      "newOffers": 0,
       "priceDrops": 0,
       "providersConfigured": 0,
       "providerErrors": []
@@ -59,7 +59,7 @@
           "count": 16
         }
       ],
-      "fetchedAt": "2026-12-09T09:21:36Z"
+      "fetchedAt": "2026-12-09T09:23:21Z"
     }
   },
   "offers": [
@@ -71,10 +71,10 @@
       "region": "Cataluña",
       "source": "Hirukide",
       "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=15",
-      "description": "Convenio de la guía Hirukide 2026 para socios: no aplica en agosto y solo cubre un alojamiento. Hay un bungalow apto para cinco. Consulta disponibilidad y confirma la aplicación del convenio.",
       "verifiedAt": "2026-12-09",
-      "reviewBy": "2026-12-31T22:59:59Z",
+      "description": "Convenio de la guía Hirukide 2026 para socios: no aplica en agosto y solo cubre un alojamiento. Hay un bungalow apto para cinco. Consulta disponibilidad y confirma la aplicación del convenio.",
       "capacityEvidence": "https://www.stelrodadebera.com/es/bungalow-stel-6-ac/",
+      "reviewBy": "2026-12-31T22:59:59Z",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -90,10 +90,10 @@
       "region": "Euskadi",
       "source": "Hirukide",
       "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=16",
-      "description": "La guía 2026 anuncia el descuento para socios de Hirukide en bungalows y parcelas. El bungalow Basusta admite cinco. Confirma la vigencia del convenio y las fechas con el camping.",
       "verifiedAt": "2026-12-09",
-      "reviewBy": "2026-12-31T22:59:59Z",
+      "description": "La guía 2026 anuncia el descuento para socios de Hirukide en bungalows y parcelas. El bungalow Basusta admite cinco. Confirma la vigencia del convenio y las fechas con el camping.",
       "capacityEvidence": "https://www.campingzumaia.com/bungalows/id5-basusta.html",
+      "reviewBy": "2026-12-31T22:59:59Z",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -109,8 +109,8 @@
       "region": "España",
       "source": "Renfe",
       "url": "https://www.renfe.com/es/es/viajar/prepara-tu-viaje/descuentos/familia-numerosa",
-      "description": "Bonificación por título de familia numerosa: 20 % para categoría general y 50 % para especial. Renfe excluye el AVE internacional España–Francia. No es un precio observado ni confirma plazas.",
       "verifiedAt": "2026-12-09",
+      "description": "Bonificación por título de familia numerosa: 20 % para categoría general y 50 % para especial. Renfe excluye el AVE internacional España–Francia. No es un precio observado ni confirma plazas.",
       "reviewBy": "2027-01-09T22:59:59Z",
       "category": "otros",
       "familyDiscount": true,
@@ -126,10 +126,10 @@
       "region": "Comunitat Valenciana",
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/inicio.html?noresponsive=1",
-      "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
       "verifiedAt": "2026-12-08",
-      "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
       "capacityEvidence": "https://www.campingaltomira.com/alojamientos.html",
+      "reviewBy": "2027-01-08T22:59:59Z",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -145,8 +145,8 @@
       "region": "Comunitat Valenciana",
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/alojamientos.html",
-      "description": "Bungalows Espadán de seis plazas. Estancia de siete noches o más, durante todo el año, no acumulable con otras promociones. Consulta disponibilidad y acreditación al reservar.",
       "verifiedAt": "2026-12-08",
+      "description": "Bungalows Espadán de seis plazas. Estancia de siete noches o más, durante todo el año, no acumulable con otras promociones. Consulta disponibilidad y acreditación al reservar.",
       "reviewBy": "2027-01-08T22:59:59Z",
       "category": "camping",
       "capacity": 6,
@@ -163,10 +163,10 @@
       "region": "Castilla-La Mancha",
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
-      "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
       "verifiedAt": "2026-12-08",
-      "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
       "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
+      "reviewBy": "2027-01-08T22:59:59Z",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -182,10 +182,10 @@
       "region": "Castilla-La Mancha",
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
-      "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
       "verifiedAt": "2026-12-08",
-      "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
       "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
+      "reviewBy": "2027-01-08T22:59:59Z",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -201,8 +201,8 @@
       "region": "España",
       "source": "Iberia · condiciones oficiales",
       "url": "https://agencias.iberia.com/es-es/informacion-viaje/viajeros/familias-externa-numerosas/",
-      "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas.",
       "verifiedAt": "2026-12-08",
+      "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas.",
       "reviewBy": "2027-02-08T22:59:59Z",
       "category": "vuelo",
       "familyDiscount": true,
@@ -218,9 +218,9 @@
       "region": "Euskadi",
       "source": "Hirukide · Guía 2026 / Turismo Euskadi",
       "url": "https://hirukide.com/wp-content/uploads/2026/01/guia-dtos2026-v2-paraweb.pdf#page=16",
-      "expiresAt": "2026-10-31T22:59:59Z",
-      "description": "Acuerdo publicado en la guía 2026: 10 % en temporada baja con al menos dos noches. Cerró la temporada el 31 de octubre; no se ha verificado el acuerdo de 2027.",
       "verifiedAt": "2026-12-08",
+      "description": "Acuerdo publicado en la guía 2026: 10 % en temporada baja con al menos dos noches. Cerró la temporada el 31 de octubre; no se ha verificado el acuerdo de 2027.",
+      "expiresAt": "2026-10-31T22:59:59Z",
       "capacityEvidence": "https://www.euskadi.eus/es/alojamientos/camping-leagi/web01-ejeduki/es/",
       "category": "camping",
       "capacity": 6,
@@ -237,9 +237,9 @@
       "region": "Euskadi",
       "source": "Paradores",
       "url": "https://paradores.es/es/reservas/ofertas/788/338",
-      "expiresAt": "2027-12-29T22:59:59Z",
-      "description": "Oferta limitada. Este parador es una excepción a la media pensión: exige alojamiento y desayuno, con un mínimo de dos noches. No confirma ocupación de cinco personas en una habitación.",
       "verifiedAt": "2026-12-08",
+      "description": "Oferta limitada. Este parador es una excepción a la media pensión: exige alojamiento y desayuno, con un mínimo de dos noches. No confirma ocupación de cinco personas en una habitación.",
+      "expiresAt": "2027-12-29T22:59:59Z",
       "category": "hotel",
       "familyDiscount": false,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -254,9 +254,9 @@
       "region": "Aragón",
       "source": "Camping Peña Montañesa",
       "url": "https://www.penamontanesa.com/ofertas/familias-monoparentales-numerosas/",
-      "expiresAt": "2026-12-31T22:59:59Z",
-      "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
       "verifiedAt": "2026-12-08",
+      "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
+      "expiresAt": "2026-12-31T22:59:59Z",
       "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
       "category": "camping",
       "capacity": 5,
@@ -278,7 +278,7 @@
       "expiresAt": "2027-01-31T22:59:59Z",
       "description": "Los vales de la campaña pueden canjearse en establecimientos de Euskadi, con las tarjetas EROSKI Club y Hirukide. Consulta cada cupón y sus condiciones.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T09:21:36Z",
+      "lastSeen": "2026-12-09T09:23:21Z",
       "active": true
     },
     {
@@ -289,10 +289,10 @@
       "region": "Euskadi",
       "association": "Hirukide",
       "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=97",
-      "reviewBy": "2026-12-31T22:59:59Z",
       "description": "La guía 2026 publica 3 céntimos por litro con la tarjeta correspondiente. Incluye estaciones de Berriz, Gordexola y Ortuella; solicita las instrucciones a Hirukide.",
+      "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T09:21:36Z",
+      "lastSeen": "2026-12-09T09:23:21Z",
       "active": true
     },
     {
@@ -303,10 +303,10 @@
       "region": "Euskadi",
       "association": "Hirukide",
       "url": "https://hirukide.com/wp-content/uploads/2026/01/guia-dtos2026-v3-paraweb.pdf#page=37",
-      "reviewBy": "2026-12-31T22:59:59Z",
       "description": "La guía autonómica 2026 lista un 10 % salvo productos que ya estén en oferta. Comprueba las condiciones en el local antes del pedido.",
+      "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T09:21:36Z",
+      "lastSeen": "2026-12-09T09:23:21Z",
       "active": true
     },
     {
@@ -320,7 +320,7 @@
       "expiresAt": "2026-12-16T22:59:59Z",
       "description": "Cine familiar del 19 de diciembre en Portugalete. Tres euros por persona, máximo 15 por familia; inscripción hasta el 16 de diciembre, sujeta a plazas.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-09T09:21:36Z",
+      "lastSeen": "2026-12-09T09:23:21Z",
       "active": true
     }
   ],
@@ -427,6 +427,15 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-09T09:23:21Z",
+      "status": "verified_catalog_only",
+      "activeOffers": 10,
+      "newOffers": 0,
+      "priceDrops": 0,
+      "providersConfigured": 0,
+      "providerErrors": []
+    },
     {
       "at": "2026-12-09T09:21:36Z",
       "status": "verified_catalog_only",
