@@ -1,0 +1,68 @@
+name: Actualizar ofertas de camping
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/ofertas.yml]
+  schedule:
+    - cron: '23 6 * * *'
+      timezone: Europe/Madrid
+  workflow_dispatch:
+    inputs:
+      enlazar_telegram:
+        description: Enlazar Telegram por primera vez (sin actualizar el catálogo)
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: ofertas-camping
+  cancel-in-progress: false
+jobs:
+  enlazar:
+    if: github.event_name == 'workflow_dispatch' && inputs.enlazar_telegram && github.ref_name == github.event.repository.default_branch
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirmar el chat privado
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_PAIRING_CODE: ${{ secrets.TELEGRAM_PAIRING_CODE }}
+        run: python3 agent/telegram_report.py --pair
+  actualizar:
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name != 'workflow_dispatch' || !inputs.enlazar_telegram)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Verificar agente
+        run: python3 -m unittest discover -s agent -p 'test_*.py'
+      - name: Descargar fuentes habilitadas y actualizar datos
+        run: python3 agent/update.py
+      - name: Guardar catálogo, estadísticas e historial
+        run: |
+          git add data/offers.json data/history.json data/history.sqlite3
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar ofertas e historial"
+          git push
+      - name: Enviar informe diario a Telegram
+        if: ${{ !cancelled() && github.event_name != 'push' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_STATUS: ${{ job.status }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] && [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Telegram todavía no está vinculado; no se envió el informe."
+          elif [ "$RUN_STATUS" = success ]; then
+            python3 agent/telegram_report.py
+          else
+            python3 agent/telegram_report.py --failed
+          fi

@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+android/
+ios/
+dist/
+*.apk
+*.aab
+*.jks
+*.keystore
+.env*
+!.env.example
+__pycache__/
+*.pyc
+data/*-wal
+data/*-shm

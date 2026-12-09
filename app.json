@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Campichollo",
+    "slug": "campichollo",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.campichollo.app",
+      "versionCode": 2,
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./app-assets/adaptive-foreground.png",
+        "backgroundColor": "#124539"
+      }
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-background-task"
+    ],
+    "icon": "./app-assets/icon.png"
+  }
+}

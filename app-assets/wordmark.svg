@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="420" viewBox="0 0 1480 420"><g transform="translate(35 45) scale(.315)">
+<defs><linearGradient id="forest" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#155b44"/><stop offset="1" stop-color="#09291f"/></linearGradient></defs>
+<rect width="1024" height="1024" rx="217" fill="url(#forest)"/>
+<circle cx="727" cy="298" r="135" fill="#ffb965"/>
+<path d="M92 648 313 389 467 545 613 346 934 686v125H92z" fill="#247355"/>
+<path d="M98 694Q372 603 563 692t360 0v148H98z" fill="#144c3c"/>
+<g fill="#e1efd5"><path d="M240 474 168 596h44l-61 87h182l-58-87h37z"/><path d="M774 516 717 608h29l-49 72h149l-49-72h30z"/></g>
+<path d="M364 621 511 489 662 622v142H364z" fill="#fff1d8"/>
+<path d="m333 623 177-167 184 167" fill="none" stroke="#fff1d8" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M476 655h67v110h-67z" fill="#195c46"/>
+<path d="M379 797h278" stroke="#5da881" stroke-linecap="round" stroke-width="15"/>
+<path d="M650 324h111l64 65-77 78-110-7-47-51 26-61z" fill="#ffd47f" stroke="#11392a" stroke-width="14" stroke-linejoin="round"/>
+<path d="m666 422 81-71" stroke="#194c3b" stroke-width="14" stroke-linecap="round"/><circle cx="673" cy="369" r="12" fill="none" stroke="#194c3b" stroke-width="10"/><circle cx="741" cy="410" r="12" fill="none" stroke="#194c3b" stroke-width="10"/>
+</g><text x="400" y="215" font-family="DejaVu Sans,sans-serif" font-size="136" font-weight="700" letter-spacing="-8" fill="#164b3b">Campi<tspan fill="#ad582d">chollo</tspan></text><text x="410" y="294" font-family="DejaVu Sans,sans-serif" font-size="36" letter-spacing="3.1" fill="#547263">CAMPINGS Y ESCAPADAS</text></svg>

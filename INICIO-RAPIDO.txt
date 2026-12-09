@@ -1,0 +1,43 @@
+CAMPICHOLLO · Guía rápida
+========================
+
+INSTALAR EN ANDROID
+1. Descarga Campichollo.apk y ábrela en la app Archivos.
+2. Si Android lo pide, permite «Instalar aplicaciones desconocidas»
+   para Archivos. Después de instalar, puedes volver a desactivarlo.
+3. Abre Campichollo. Verás el catálogo inicial sin crear una cuenta.
+4. Si el catálogo aún no está publicado, podrás ver y guardar las
+   fichas de partida, pero no recibir actualizaciones.
+
+ACTUALIZACIÓN DIARIA GRATIS (desde un ordenador)
+1. Descomprime Campichollo_proyecto.zip. Instala GitHub Desktop:
+   https://desktop.github.com/
+2. Inicia sesión en GitHub Desktop y pulsa File > New repository.
+   Pon campichollo como nombre y pulsa Create repository.
+3. Abre la carpeta del nuevo repositorio. Copia dentro el contenido
+   descomprimido, incluida la carpeta oculta .github.
+4. Escribe «Versión inicial», pulsa Commit y luego Publish repository.
+   Desmarca Keep this code private para que la app pueda leer el JSON.
+5. En la web del repositorio, abre Actions > Actualizar ofertas de
+   camping > Run workflow. Cuando aparezca en verde, la primera ejecución
+   habrá terminado. El agente está programado cada día a las 06:23,
+   hora de Madrid; GitHub puede retrasar o pausar ejecuciones.
+6. Abre data/offers.json en el repo y pulsa Raw. Copia esa dirección.
+   En Campichollo, Ajustes > Dirección HTTPS > Guardar y sincronizar.
+7. Si quieres alertas, actívalas en Ajustes y acepta el permiso de Android.
+   Solo avisa por novedades o bajadas de al menos un 10 %; Android puede
+   retrasar las comprobaciones en segundo plano.
+
+SI TODAVÍA NO TIENES LA APK
+Tras publicar, abre Actions > Compilar APK Android > Run workflow.
+Cuando termine en verde, abre la ejecución y baja el archivo
+Campichollo-Android en Artifacts. Descomprímelo y abre Campichollo.apk.
+No necesitas Expo Go ni contratar EAS para esta vía.
+
+IMPORTANTE
+Las promociones y comercios iniciales se verificaron en sus condiciones
+publicadas; no son cotizaciones ni reservas. La fuente abierta del
+Gobierno Vasco aporta un directorio de campings, no tarifas. Para vigilar
+precios automáticamente debes añadir un proveedor que permita consulta
+y publicación de su catálogo. No hay un proveedor comercial activo.
+Consulta README.md y docs/SOURCES.md para ver fuentes y límites.
