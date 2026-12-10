@@ -32,3 +32,7 @@ Consulta [las fuentes, condiciones y límites](docs/SOURCES.md). Un beneficio ge
 ## Informe diario privado
 
 Consulta [cómo enlazar Telegram](docs/TELEGRAM.md).
+
+## Directorio estatal de fuentes de viajes
+
+[Guía del directorio automático](docs/FUENTES-VIAJES.md) · [Catálogo público JSON](data/fuentes-viajes.json).

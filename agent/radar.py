@@ -14,15 +14,11 @@ from urllib.parse import urlsplit, urlunsplit
 from urllib.request import build_opener, Request
 import xml.etree.ElementTree as ET
 from update import NoRedirect, https, iso, utc, write
+from travel_sources import FEEDS
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCES = {
-    "hirukide": ("Hirukide", "https://hirukide.com/feed/"),
-    "camping-la-pineda": ("Camping La Pineda de Salou", "https://campinglapineda.com/feed/"),
-    "campings-cv": ("Federación de Campings de la Comunitat Valenciana", "https://www.campingscomunidadvalenciana.es/feed/"),
-    "fanucova": ("FANUCOVA", "https://www.fanucova.org/feed/"),
-    "turismo-asturias": ("Turismo Asturias", "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss"),
-}
+
+SOURCES = {k: (name, url) for k, (name, url, _) in FEEDS.items()}
 LIMIT = 1024 * 1024
 AGE = timedelta(days=45)
 PRUNE = timedelta(days=180)
