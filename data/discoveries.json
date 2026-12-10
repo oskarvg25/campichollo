@@ -39,8 +39,9 @@
     "turismo-asturias": {
       "name": "Turismo Asturias",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
-      "status": "ok",
-      "validators": {}
+      "status": "error",
+      "validators": {},
+      "reason": "RemoteDisconnected"
     }
   },
   "discoveries": [
