@@ -2,6 +2,8 @@ import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {AppState,ActivityIndicator,Alert,Image,Linking,Modal,Pressable,RefreshControl,ScrollView,Share,StatusBar,StyleSheet,Switch,Text,TextInput,View} from 'react-native';
 import {SafeAreaProvider,SafeAreaView} from 'react-native-safe-area-context';
 import model from './app-lib/model.cjs';
+import directory from './app-lib/directory.cjs';
+import {readDirectory,refreshDirectory} from './app-lib/directory-state';
 import {enableBackground,readState,refresh,savePrefs,setAlerts,subscribe,toggleFavorite} from './app-lib/state';
 
 const C={ink:'#193831',green:'#124539',leaf:'#2a6755',muted:'#4f675d',paper:'#f4f4e9',white:'#ffffff',line:'#d9e3da',sky:'#e8f1e7',amber:'#f3d9a1',ochre:'#79561e',error:'#8b3e31'};
@@ -14,6 +16,8 @@ const moneyFmt=new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR',ma
 const fmt=(x,short=false)=>Number.isFinite(model.time(x))?(short?shortFmt:dFmt).format(new Date(x)):'Sin fecha';
 const euro=x=>Number.isFinite(x)?moneyFmt.format(x):null;
 const buttonText=(checked)=>checked?'Quitar de guardadas':'Guardar oferta';
+const EMPTY_SOURCES=[];
+const PAGE_SIZE=24;
 const safeOpen=url=>model.https(url)?Linking.openURL(url).catch(()=>Alert.alert('No se pudo abrir','Prueba de nuevo cuando tengas conexión.')):null;
 
 function Button({title,onPress,subtle=false,disabled=false}) {
@@ -144,6 +148,25 @@ function OfferCard({o,saved,toggle,expired}) {
     </View>
   </View>;
 }
+function SourceCard({source}){
+  const [label,details]=directory.ACCESS[source.acceso];
+  return <View style={s.card}>
+    <View style={s.pills}><Pill title={label} amber={source.acceso==='requiere_permiso'}/></View>
+    <Text style={s.cardTitle}>{source.nombre}</Text>
+    <Note>{directory.directoryZone(source)} · {directory.host(source.url)}</Note>
+    <Text style={s.body}>{details}</Text>
+    <View style={s.alignStart}><Button title="Abrir fuente ↗" subtle onPress={()=>safeOpen(source.url)}/></View>
+  </View>;
+}
+function SearchMode({mode,onChange}){
+  return <View style={s.searchMode} accessibilityRole="tablist">
+    {[['offers','Ofertas'],['sources','Dónde buscar']].map(([value,label])=><Pressable
+      key={value} accessibilityRole="tab" accessibilityState={{selected:mode===value}} onPress={()=>onChange(value)}
+      style={[s.segment,mode===value&&s.segmentOn]}>
+      <Text style={[s.segmentLabel,mode===value&&s.segmentLabelOn]}>{label}</Text>
+    </Pressable>)}
+  </View>;
+}
 function PartnerCard({p}){
   return <View style={s.card}>
     <View style={s.pills}><Pill title={p.category}/>{p.association&&<Pill amber title={p.association}/>}</View>
@@ -205,6 +228,15 @@ function Overview(){
   const [loading,setLoading]=useState(false);
   const [problem,setProblem]=useState('');
   const [sourceDraft,setSourceDraft]=useState(null);
+  const [searchMode,setSearchMode]=useState('offers');
+  const [sourceList,setSourceList]=useState(null);
+  const [directoryLoading,setDirectoryLoading]=useState(false);
+  const [directoryProblem,setDirectoryProblem]=useState('');
+  const [sourceCategory,setSourceCategory]=useState(null);
+  const [sourceQuery,setSourceQuery]=useState('');
+  const [onlyIntegrated,setOnlyIntegrated]=useState(false);
+  const [sourcePage,setSourcePage]=useState(1);
+  const lastDirectoryRequest=useRef(0);
   const lastRequest=useRef(0);
   const scroller=useRef(null);
   const sync=async(force=false)=>{
@@ -216,12 +248,24 @@ function Overview(){
     catch {setProblem(local.feed?'No se pudo actualizar. Mostramos la última copia guardada.':'No se pudo descargar el catálogo. Comprueba la conexión o la dirección en Ajustes.');}
     finally{setLoading(false);}
   };
+  const syncDirectory=async(force=false)=>{
+    if(!force&&Date.now()-lastDirectoryRequest.current<5*60*1000)return;
+    lastDirectoryRequest.current=Date.now();
+    setDirectoryLoading(true);setDirectoryProblem('');
+    try {
+      const current=await refreshDirectory();
+      setSourceList(current);
+      if(!current.local)setDirectoryProblem('Se ha actualizado, pero no se pudo guardar una copia sin conexión.');
+    } catch {setDirectoryProblem('No se pudo actualizar. Mostramos la última copia disponible.');}
+    finally{setDirectoryLoading(false);}
+  };
   useEffect(()=>{
     let live=true;
     const un=subscribe(next=>live&&setState(next));
     readState().then(st=>{if(live){setState(st);sync(true);}});
+    readDirectory().then(st=>{if(live){setSourceList(st);syncDirectory();}});
     enableBackground();
-    const app=AppState.addEventListener('change',next=>{if(next==='active'){readState().then(st=>live&&setState(st));sync(false);}});
+    const app=AppState.addEventListener('change',next=>{if(next==='active'){readState().then(st=>live&&setState(st));sync(false);syncDirectory(false);}});
     return ()=>{live=false;un();app.remove();};
   },[]);
   const offers=state?.feed?.offers||[];
@@ -235,7 +279,14 @@ function Overview(){
     .sort((a,b)=>model.priority(a,prefs)-model.priority(b,prefs)||Number(!!b.familyDiscount)-Number(!!a.familyDiscount)||a.camping.localeCompare(b.camping,'es')),[offers,region,province,offerCategory,familyOnly,query,prefs]);
   const selectedPartners=partners.filter(p=>model.isLive(p)&&model.matchZone(p,region,province)&&(!category||model.norm(p.category)===model.norm(category)))
     .sort((a,b)=>model.priority(a,prefs)-model.priority(b,prefs)||a.name.localeCompare(b.name,'es'));
-  const zoneChange=(r,p)=>{setRegion(r);setProvince(p);};
+  const sourceType=sourceCategory??(directory.TYPES.some(([id])=>id===offerCategory)?offerCategory:'');
+  const sources=sourceList?.data?.fuentes||EMPTY_SOURCES;
+  const matchingSources=useMemo(()=>directory.chooseSources(sources,{region,province,category:sourceType,text:sourceQuery,integratedOnly:onlyIntegrated}),
+    [sources,region,province,sourceType,sourceQuery,onlyIntegrated]);
+  const zoneChange=(r,p)=>{setRegion(r);setProvince(p);setSourcePage(1);};
+  const chooseOffer=v=>{setOfferCategory(v);setSourceCategory(null);setSourcePage(1);};
+  const chosenMode=m=>{setSearchMode(m);setSourcePage(1);};
+  const directoryMode=tab==='offers'&&searchMode==='sources';
   const go=t=>{setTab(t);scroller.current?.scrollTo({y:0,animated:false});};
   const showError=e=>Alert.alert('No se guardó',e?.message||'Prueba otra vez.');
   const toggle=o=>toggleFavorite(o).catch(showError);
@@ -248,8 +299,8 @@ function Overview(){
       <Text style={s.tagline}>Escapadas en familia · campings, hoteles y vuelos</Text>
     </View>
     <ScrollView ref={scroller} style={s.scroll} contentContainerStyle={s.layout}
-        keyboardShouldPersistTaps="handled" refreshControl={<RefreshControl colors={[C.green]} refreshing={loading} onRefresh={()=>sync(true)}/>}>
-      {(tab==='offers'||tab==='settings')&&<View style={s.status}>
+        keyboardShouldPersistTaps="handled" refreshControl={<RefreshControl colors={[C.green]} refreshing={directoryMode?directoryLoading:loading} onRefresh={()=>directoryMode?syncDirectory(true):sync(true)}/>}>
+      {((tab==='offers'&&!directoryMode)||tab==='settings')&&<View style={s.status}>
         <Text style={s.statusText}>{state?.feed?'Catálogo: '+fmt(state.feed.generatedAt):'Aún no hay catálogo descargado'}</Text>
         {!!problem&&<Text style={s.warning} accessibilityLiveRegion="polite">{problem}</Text>}
         {state?.feed&&!state.checkedAt&&<Note>Copia inicial incluida en la APK. Vincula tu catálogo en Ajustes para recibir actualizaciones.</Note>}
@@ -258,8 +309,10 @@ function Overview(){
       </View>}
       {tab==='offers'&&<>
         <View style={s.sectionHead}><Text style={s.h1}>Busca una escapada</Text><Note>{prefs.zone?'Primero '+prefs.zone:prefs.zoneRegion?'Primero '+prefs.zoneRegion:'Toda España, sin zona prioritaria'}</Note></View>
+        <SearchMode mode={searchMode} onChange={chosenMode}/>
         <ZonePick region={region} province={province} onChange={zoneChange} items={all}/>
-        <Select label="Tipo de oferta" items={model.OFFER_TYPES} value={offerCategory} onChange={setOfferCategory} all="Todos los tipos"/>
+        {searchMode==='offers'?<>
+        <Select label="Tipo de oferta" items={model.OFFER_TYPES} value={offerCategory} onChange={chooseOffer} all="Todos los tipos"/>
         <TextInput accessibilityLabel="Buscar por alojamiento o localidad" placeholder="Alojamiento, destino o palabra clave" placeholderTextColor={C.muted} style={s.input} value={query} onChangeText={setQuery}/>
         <View style={s.switchRow}><Text style={s.switchLabel}>Solo descuentos para familias numerosas</Text><Switch accessibilityLabel="Solo descuentos para familias numerosas" value={familyOnly} onValueChange={setFamilyOnly} trackColor={{true:'#85ab92'}}/></View>
         <TravelFilters prefs={prefs} onSave={savePrefs}/>
@@ -273,6 +326,26 @@ function Overview(){
                : 'No tenemos ofertas que confirmen las fechas o el número de viajeros que has indicado. Prueba a cambiar o quitar los filtros.'
              : 'No hay ofertas verificadas para estos filtros. En campings solo se incluyen alojamientos de 5 plazas o más.'
            : 'Abre Ajustes, guarda la dirección del catálogo y sincroniza una vez para consultarlo después sin conexión.'}/>}
+        </>:<>
+          <Select label="Qué quieres buscar" items={directory.TYPES} value={sourceType}
+             onChange={v=>{setSourceCategory(v);setSourcePage(1);}} all="Todos los tipos de viaje"/>
+          <TextInput accessibilityLabel="Buscar por nombre, destino o web" placeholder="Nombre, destino o web" placeholderTextColor={C.muted} style={s.input}
+            value={sourceQuery} onChangeText={v=>{setSourceQuery(v);setSourcePage(1);}} maxLength={120}/>
+          <View style={s.switchRow}><Text style={s.switchLabel}>Solo fuentes que consulta el agente</Text>
+            <Switch accessibilityLabel="Solo fuentes que consulta el agente" value={onlyIntegrated}
+              onValueChange={v=>{setOnlyIntegrated(v);setSourcePage(1);}} trackColor={{true:'#85ab92'}}/></View>
+          <View style={s.status}>
+            <Text style={s.statusText}>{sources.length?sources.length+' fuentes en el directorio':'Cargando directorio'}</Text>
+            <Note>{sourceList?.checkedAt?'Última descarga: '+fmt(sourceList.checkedAt):'Copia incluida en la aplicación, disponible sin cobertura.'}</Note>
+            {!!directoryProblem&&<Text style={s.warning} accessibilityLiveRegion="polite">{directoryProblem}</Text>}
+            {directoryLoading&&<Note>Buscando una versión más reciente…</Note>}
+          </View>
+          <Note>Aquí encuentras webs y registros. Fecha, viajeros y presupuesto se comprueban en «Ofertas» cuando la fuente publica datos suficientes. Para abrir las webs necesitas conexión.</Note>
+          {!!sources.length&&<Text style={s.cardTitle}>{matchingSources.length} {matchingSources.length===1?'fuente':'fuentes'} para esta búsqueda</Text>}
+          {matchingSources.slice(0,sourcePage*PAGE_SIZE).map(source=><SourceCard key={source.url} source={source}/>)}
+          {matchingSources.length>sourcePage*PAGE_SIZE&&<Button title="Ver más fuentes" subtle onPress={()=>setSourcePage(p=>p+1)}/>}
+          {!matchingSources.length&&(sources.length?<Empty title="Sin fuentes para estos filtros" body="Amplía la zona, cambia el tipo o desactiva «Solo fuentes que consulta el agente»."/>:<ActivityIndicator color={C.green}/>)}
+        </>}
       </>}
       {tab==='favs'&&<>
         <Text style={s.h1}>Ofertas guardadas</Text>
@@ -290,7 +363,7 @@ function Overview(){
       </>}
       {tab==='reports'&&<>
         <Text style={s.h1}>Informes de ofertas</Text>
-        <Report feed={state?.feed} archive={state?.archive} region={region} province={province} items={all} zoneChange={zoneChange} offerCategory={offerCategory} onCategory={setOfferCategory}/>
+        <Report feed={state?.feed} archive={state?.archive} region={region} province={province} items={all} zoneChange={zoneChange} offerCategory={offerCategory} onCategory={chooseOffer}/>
       </>}
       {tab==='settings'&&<>
         <Text style={s.h1}>Ajustes</Text>
@@ -364,6 +437,9 @@ const s=StyleSheet.create({
   optionSelected:{backgroundColor:C.sky,borderRadius:8},optionText:{fontSize:15,color:C.ink},selectedMark:{color:C.green,fontWeight:'800',fontSize:19},
   stats:{flexDirection:'row',gap:8},stat:{flex:1,backgroundColor:C.sky,borderRadius:14,padding:12},statValue:{fontSize:26,fontWeight:'900',color:C.green},statLabel:{fontSize:12,fontWeight:'600',color:C.ink},
   event:{backgroundColor:C.white,borderRadius:12,padding:10,borderWidth:1,borderColor:C.line,gap:4},eventTitle:{fontSize:14,fontWeight:'700',color:C.ink},
+  searchMode:{flexDirection:'row',borderRadius:13,backgroundColor:C.sky,padding:4,gap:4},
+  segment:{flex:1,borderRadius:10,minHeight:44,alignItems:'center',justifyContent:'center',paddingHorizontal:6},
+  segmentOn:{backgroundColor:C.green},segmentLabel:{fontSize:14,fontWeight:'800',color:C.green},segmentLabelOn:{color:C.white},
   nav:{flexDirection:'row',backgroundColor:C.green,paddingTop:6,paddingHorizontal:5,paddingBottom:4,gap:3},
   navButton:{flex:1,alignItems:'center',justifyContent:'center',minHeight:45,paddingHorizontal:1,borderRadius:11},
   navActive:{backgroundColor:'#d8ebd9'},navIcon:{color:'#d7e9d8',fontSize:19,lineHeight:22},navLabel:{color:'#e4f0e2',fontSize:10,fontWeight:'700'},navActiveText:{color:C.green},

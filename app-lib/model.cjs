@@ -127,4 +127,4 @@ function choices(items,region='') {
   for (const i of items) if ((!region || sameRegion(i.region,region)) && !provinces.some(p=>norm(p)===norm(i.province))) provinces.push(i.province);
   return {regions:regions.sort((a,b)=>a.localeCompare(b,'es')),provinces:provinces.sort((a,b)=>a.localeCompare(b,'es'))};
 }
-module.exports={KEY,DEFAULT,TRIP_DEFAULT,OFFER_TYPES,offerType,offerTypeLabel,goodOffer,parseFeed,parseHistory,selectAlerts,priority,matchZone,choices,https,isLive,norm,time,uniqueById,tripPrefs,anyTripFilter,validateTripInput,totalQuote,matchTrip};
+module.exports={KEY,DEFAULT,TRIP_DEFAULT,OFFER_TYPES,offerType,offerTypeLabel,goodOffer,parseFeed,parseHistory,selectAlerts,priority,matchZone,sameRegion,ZONES,choices,https,isLive,norm,time,uniqueById,tripPrefs,anyTripFilter,validateTripInput,totalQuote,matchTrip};

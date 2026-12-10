@@ -7,7 +7,7 @@ import m from './model.cjs';
 
 const TASK = 'camping-daily-catalog-v1';
 const CHANNEL = 'ofertas-camping';
-export const START_URL = process.env.EXPO_PUBLIC_OFFERS_URL || '';
+export const START_URL = process.env.EXPO_PUBLIC_OFFERS_URL || 'https://raw.githubusercontent.com/oskarvg25/campichollo/main/data/offers.json';
 const STARTER = m.parseFeed(require('../data/offers.json'));
 const STARTER_HISTORY = m.parseHistory(require('../data/history.json'));
 const BLANK = { prefs: { ...m.DEFAULT, url: START_URL }, feed:STARTER, archive:STARTER_HISTORY, syncedUrl:'', favs:[], seen:[], checkedAt:null };

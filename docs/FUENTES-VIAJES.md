@@ -49,3 +49,11 @@ Edita `data/fuentes-viajes-base.tsv` para incorporar páginas manuales. Un mante
 puede ejecutar `python3 agent/travel_sources.py actualizar` o usar **Run workflow**
 en la pestaña **Actions**. Para una fuente nueva que permita automatización, primero se
 verifica su API, canal o licencia, límites y coste; después se añade el adaptador y se prueba.
+
+## Desde Campichollo para Android
+
+En **Ofertas → Dónde buscar** puedes filtrar el directorio por comunidad, provincia,
+tipo de viaje, nombre y fuentes integradas. Vuelve a **Ofertas** para comparar la selección
+con las fechas, número de viajeros y presupuesto guardados. La lista se actualiza al abrir
+la app cuando hay conexión; sin cobertura puedes consultar la copia incluida o la última
+descarga. Al pulsar una fuente, se abre su web en el navegador.
