@@ -1,7 +1,9 @@
 {
   "catalogoEstatal": {
     "estado": "ok",
+    "paginaHistoricaDesde": 25,
     "paginas": 25,
+    "proximaPagina": 45,
     "topeAlcanzado": true
   },
   "fuentes": [
@@ -359,6 +361,25 @@
       "zonas": []
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d5ad6ab1c5115ed6f08e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Actualidad sobre Turismo de Vigo",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Pontevedra"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l01360577-actualidad-sobre-turismo-de-vigo",
+      "zonas": [
+        "Galicia"
+      ]
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "vuelo"
@@ -428,6 +449,23 @@
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6a69eabd7761da98c9e5",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Agencias de viaje en Extremadura",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a11002926-agencias-de-viaje-en-extremadura",
+      "zonas": [
+        "Extremadura"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "707a849bf29887b62c6a",
       "integrado": false,
       "licencia": null,
@@ -450,6 +488,21 @@
       "precioEnDirecto": false,
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a05003638-agencias-de-viaje-on-line-inscritas-en-el-registro-general-turistico-de-canarias",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "aeec9d86945aa831f819",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Agencias de Viajes",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-agencias-de-viajes",
       "zonas": []
     },
     {
@@ -501,6 +554,22 @@
       "zonas": [
         "Euskadi"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e0078392d36609fd1d8d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Agenda de la ciudad de Cartagena",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01300161-agenda-turistica-de-la-ciudad-de-cartagena",
+      "zonas": []
     },
     {
       "acceso": "metadatos_api",
@@ -649,6 +718,25 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "94ec646e10b0bec51604",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Alojamientos (Puntos de Interés Turístico)",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Pontevedra"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l01360577-alojamientos-puntos-de-interes-turistico",
+      "zonas": [
+        "Galicia"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "rural",
         "viaje"
       ],
@@ -662,6 +750,23 @@
       "url": "https://datos.gob.es/es/catalogo/a08002880-alojamientos-de-turismo-rural-de-castilla-la-mancha",
       "zonas": [
         "Castilla-La Mancha"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "20fa068881cf386dbbde",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Alojamientos hoteleros en Extremadura",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a11002926-alojamientos-hoteleros-en-extremadura",
+      "zonas": [
+        "Extremadura"
       ]
     },
     {
@@ -695,6 +800,42 @@
       "url": "https://datos.gob.es/es/catalogo/a16003011-alojamientos-rurales-de-euskadi",
       "zonas": [
         "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "rural"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6fd3d3694966262cf3cf",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Alojamientos rurales en Extremadura",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a11002926-alojamientos-rurales-en-extremadura",
+      "zonas": [
+        "Extremadura"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "4ef4f60efd14c8a4678a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Alojamientos turísticos",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Asturias"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l01330045-alojamientos-turisticos1",
+      "zonas": [
+        "Asturias"
       ]
     },
     {
@@ -740,6 +881,21 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "326b8e88d8925ce1c3dd",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Alojamientos turísticos de Tenerife",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-alojamientos-turisticos-de-tenerife",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "hotel",
         "rural",
         "viaje"
@@ -755,6 +911,22 @@
       "zonas": [
         "Castilla-La Mancha"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f09d6a6c6d31eb104bd2",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Alojamientos turísticos y agencias de viajes en Tenerife",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-alojamientos-turisticos-y-agencias-de-viajes-en-tenerife",
+      "zonas": []
     },
     {
       "acceso": "metadatos_api",
@@ -808,6 +980,22 @@
       "acceso": "metadatos_api",
       "categorias": [
         "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "40c7001a7e4fb3371d74",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Apartamentos Turísticos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-apartamentos-turisticos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "apartamento",
         "viaje",
         "ocio"
       ],
@@ -820,6 +1008,42 @@
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a15002917-apartamentos-turisticos-en-activo-del-registro-de-turismo-de-navarra1",
       "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bc51ce8d4695b4962ad1",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Apartamentos turísticos en Extremadura",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a11002926-apartamentos-turisticos-en-extremadura",
+      "zonas": [
+        "Extremadura"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "3f492b2809b0caa8f006",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Apartamentos turísticos en la Comunidad Autónoma de Aragón",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-apartamentos-turisticos-en-la-comunidad-autonoma-de-aragon",
+      "zonas": [
+        "Aragón"
+      ]
     },
     {
       "acceso": "metadatos_api",
@@ -975,6 +1199,39 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje",
+        "restaurante",
+        "gasolinera"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f3a5f5bfe5706b934959",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Ayudas e incentivos para empresas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/e05231501-ayudas-e-incentivos-para-empresas",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "gasolinera"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "511888b82e25735b003c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "BADASE (Base de Datos de Series Estadísticas)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/e05231501-badase-base-de-datos-de-series-estadisticas",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "apartamento"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
@@ -1014,6 +1271,42 @@
       "url": "https://www.balearia.com/",
       "zonas": [
         "*"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "15881a022554615ae11a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Banco de Imágenes de Turismo de Aragón Open Data",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-banco-de-imagenes-de-turismo-de-aragon-open-data",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "fc70c3fe8b19c18b9ae2",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Banderas Azules en la provincia de Alicante",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Alicante"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l02000003-banderas-azules-en-la-provincia-de-alicante",
+      "zonas": [
+        "Comunitat Valenciana"
       ]
     },
     {
@@ -1115,6 +1408,36 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d907db4fad60e0bae738",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Boletín de coyuntura turística: Demanda",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-boletin-de-coyuntura-turistica-demanda",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "fa3b0f2612a12459ffac",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Boletín de coyuntura turística: Oferta",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-boletin-de-coyuntura-turistica-oferta",
+      "zonas": []
+    },
+    {
       "acceso": "requiere_permiso",
       "categorias": [
         "hotel",
@@ -1144,6 +1467,36 @@
       "zonas": [
         "*"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "fa070b80bee32ed6f928",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Calendario de promoción del Español como lengua extranjera",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-calendario-de-promocion-del-espanol-como-lengua-extranjera",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "be7210d57c0bd90e907f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Calendario de promoción y comercialización turística",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-calendario-de-promocion-y-comercializacion-turistica",
+      "zonas": []
     },
     {
       "acceso": "manual",
@@ -1247,6 +1600,21 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "camping"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "67e01fee7a6f5eaffc1c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Campings",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-campings",
+      "zonas": []
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "camping"
@@ -1275,6 +1643,23 @@
       "url": "https://datos.gob.es/es/catalogo/a16003011-campings-de-euskadi",
       "zonas": [
         "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "camping"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d7f9de5fc3f51a67dc49",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Campings en Extremadura",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a11002926-campings-en-extremadura",
+      "zonas": [
+        "Extremadura"
       ]
     },
     {
@@ -1325,6 +1710,21 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "rural"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2c4eb9d1fb155e52e440",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Casas Rurales",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-casas-rurales",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "rural",
         "viaje",
         "ocio"
@@ -1337,6 +1737,22 @@
       "precioEnDirecto": false,
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a15002917-casas-rurales-en-activo-del-registro-de-turismo-de-navarra1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "rural",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "79d31f39c11c78dbd1ce",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Casas rurales turísticas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-casas-rurales-turisticas",
       "zonas": []
     },
     {
@@ -1373,6 +1789,53 @@
       "zonas": [
         "Cataluña"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6112d53986d34fd862a8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Censo de actividades turísticas complementarias",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-censo-de-actividades-turisticas-complementarias",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6dfa4be3890fa38c2501",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Censo de viviendas y habitaciones de uso turístico de Donostia / San Sebastián",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01200697-censo-de-viviendas-turisticas",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7338a12c31239d45945f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Centros Turísticos Mallorca",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a04003003-centros-turisticos-mallorca1",
+      "zonas": []
     },
     {
       "acceso": "manual",
@@ -1439,6 +1902,38 @@
       "zonas": [
         "Galicia"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "9fbd7c708e2b9e3b2e82",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Complejos Turísticos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-complejos-turisticos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "9aaf408eb8c5a14d9c16",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Comportamiento del empleo hotelero durante el trimestre anterior y expectativas de los hoteleros en Canarias para los próximos tres meses",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-comportamiento-del-empleo-hotelero-durante-el-trimestre-anterior-y-expectativas-de-los-hoteleros-en-canarias-para-los-proximos-tres-meses",
+      "zonas": []
     },
     {
       "acceso": "metadatos_api",
@@ -1582,6 +2077,36 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a071eb49fad7d150ee46",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Coste medio del greenfee a jugadores de golf residentes en Canarias por número de hoyos jugados e islas de juego. 2008-2011",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-coste-medio-del-greenfee-a-jugadores-de-golf-residentes-en-canarias-por-numero-de-hoyos-jugados-e-islas-de-juego-2008-2011",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e9c05d6ca920eeb24699",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Coste medio del greenfee a los turistas jugadores de golf según número de hoyos jugados por islas de juego. Canarias. 2008-2011",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-coste-medio-del-greenfee-a-los-turistas-jugadores-de-golf-segun-numero-de-hoyos-jugados-por-islas-de-juego-canarias-2008-2011",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "viaje",
         "ocio"
       ],
@@ -1593,6 +2118,22 @@
       "precioEnDirecto": false,
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a15002917-credenciales-de-peregrinos-y-peregrinas-en-el-albergue-de-orreaga-roncesvalles1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "gasolinera"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ab6531ce8e22f9ad79d0",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Cuadro resumen de indicadores",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/e05231501-cuadro-resumen-de-indicadores",
       "zonas": []
     },
     {
@@ -1610,6 +2151,24 @@
       "url": "https://datos.gob.es/es/catalogo/a16003011-cuenta-de-produccion-de-las-ramas-de-actividad-caracteristicas-por-componentes-y-ano-precios-corrientes-miles-de-euros",
       "zonas": [
         "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "697b3be6fffa2f45583b",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Declaraciones de Interés Turístico en Aragón",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-declaraciones-de-interes-turistico-en-aragon",
+      "zonas": [
+        "Aragón"
       ]
     },
     {
@@ -1887,6 +2446,202 @@
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "b764fe46bd4b67401fe4",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años en intervalos de gastos medios para Canarias según NUTS1 de residencia. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-en-intervalos-de-gastos-medios-para-canarias-segun-nuts1-de-residencia-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "1e3b29d4f53a022e1ed3",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años según intervalos del gasto medio en Canarias e intervalos de tiempos de antelación de reserva del viaje. Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-segun-intervalos-del-gasto-medio-en-canarias-e-intervalos-de-tiempos-de-antelacion-de-reserva-del-viaje-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "db4cc8047fb6d5cdab24",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años según intervalos del gasto medio en Canarias e intervalos de tiempos de antelación de reserva del viaje. Islas de Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-segun-intervalos-del-gasto-medio-en-canarias-e-intervalos-de-tiempos-de-antelacion-de-reserva-del-viaje-islas-de-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "cfb9cdfd28a9edd597c6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años según intervalos del gasto medio en Canarias y a quiénes compraron los vuelos. Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-segun-intervalos-del-gasto-medio-en-canarias-y-a-quienes-compraron-los-vuelos-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "c11e13f3d3982b690a36",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años según intervalos del gasto medio en Canarias y a quiénes compraron los vuelos. Islas de Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-segun-intervalos-del-gasto-medio-en-canarias-y-a-quienes-compraron-los-vuelos-islas-de-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "03ca04f348f108d4b02e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años según intervalos del gasto medio en el lugar de residencia e intervalos de tiempos de antelación de reserva del viaje. Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-segun-intervalos-del-gasto-medio-en-el-lugar-de-residencia-e-intervalos-de-tiempos-de-antelacion-de-reserva-del-viaje-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "0244a2870e536dfee5dd",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años según intervalos del gasto medio en el lugar de residencia e intervalos de tiempos de antelación de reserva del viaje. Islas de Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-segun-intervalos-del-gasto-medio-en-el-lugar-de-residencia-e-intervalos-de-tiempos-de-antelacion-de-reserva-del-viaje-islas-de-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "069d51473c555c32496a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años según intervalos del gasto medio en el lugar de residencia y a quiénes compraron los vuelos. Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-segun-intervalos-del-gasto-medio-en-el-lugar-de-residencia-y-a-quienes-compraron-los-vuelos-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f3f2761c0442cb73da7e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas de 16 y más años según intervalos del gasto medio en el lugar de residencia y a quiénes compraron los vuelos. Islas de Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-de-16-y-mas-anos-segun-intervalos-del-gasto-medio-en-el-lugar-de-residencia-y-a-quienes-compraron-los-vuelos-islas-de-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "08a72bce6c4012670c6c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según canales de reserva de los alojamientos. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-canales-de-reserva-de-los-alojamientos-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "919be30e76e18c60fe19",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según canales de venta de los vuelos. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-canales-de-venta-de-los-vuelos-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "059a7e61a307b26f501f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según grupos de edades y sexos. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-grupos-de-edades-y-sexos-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a1bc1c9e8b68b58b2778",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según intervalos de antelación de reserva del viaje. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-intervalos-de-antelacion-de-reserva-del-viaje-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "1e515e4a6b1d39decfc5",
       "integrado": false,
       "licencia": null,
@@ -1894,6 +2649,232 @@
       "precioEnDirecto": false,
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-intervalos-de-noches-pernoctadas-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ffc1b3105cb613fa68ce",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según motivos de la estancia. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-motivos-de-la-estancia-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "006f7584ac8beb49fb78",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según países de residencia. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-paises-de-residencia-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f349841c48ed2461aa0a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según relaciones con la actividad económica o niveles de ingresos. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-relaciones-con-la-actividad-economica-o-niveles-de-ingresos-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f8eed344f2ab89703d97",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según tipos de alojamientos. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-tipos-de-alojamientos-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "133d588ba7ec031c64eb",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según utilización de compañías aéreas de bajo coste. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-utilizacion-de-companias-aereas-de-bajo-coste-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "beac7c89ac12cb121d88",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios para Canarias según valoraciones de la estancia. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-para-canarias-segun-valoraciones-de-la-estancia-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "209d319bfc466bb42984",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según canales de reserva del alojamiento. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-canales-de-reserva-del-alojamiento-islas-de-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6cd8285acb8dfa196857",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según canales de venta de los vuelos. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-canales-de-venta-de-los-vuelos-islas-de-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "81a7aaf4a3c4fb980cb9",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según grupos de edades o sexos. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-grupos-de-edades-o-sexos-islas-de-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "5f0644e9a2bde449550d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según intervalos de noches pernoctadas. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-intervalos-de-noches-pernoctadas-islas-de-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "9be9fda328d85d1d32b0",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según intervalos de tiempos de antelación de reserva del viaje. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-intervalos-de-tiempos-de-antelacion-de-reserva-del-viaje-islas-de-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "858cc775460526e090fd",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según países de residencia. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-paises-de-residencia-islas-de-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f86ccb2cd64871e6d322",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según relaciones con la actividad económica o niveles de ingresos. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-relaciones-con-la-actividad-economica-o-niveles-de-ingresos-islas-de-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "30dd8db0335a5832c8db",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según tipos de alojamiento. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-tipos-de-alojamiento-islas-de-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7b1d195993b215ba8171",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Distribución de turistas en intervalos de gastos medios según utilización de compañías aéreas de bajo coste. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-distribucion-de-turistas-en-intervalos-de-gastos-medios-segun-utilizacion-de-companias-aereas-de-bajo-coste-islas-de-canarias-y-periodos1",
       "zonas": []
     },
     {
@@ -2052,6 +3033,21 @@
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bd2f1a462a777392c0c6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Empresas de Aventura, Deporte y Naturaleza Registradas en Mallorca (Turismo Activo)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a04003003-empreses-turisme-actiu-mallorca",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "a31abfe7105f36e86389",
       "integrado": false,
       "licencia": null,
@@ -2131,6 +3127,21 @@
       "zonas": [
         "Castilla-La Mancha"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "005760289cd76a26f299",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Empresas Intermediación Turística Mallorca",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a04003003-empresas-intermediacion-turistica-mallorca1",
+      "zonas": []
     },
     {
       "acceso": "metadatos_api",
@@ -2711,6 +3722,21 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2d48af734a24dee01df3",
+      "integrado": false,
+      "licencia": "https://datos.madrid.es/bnode/Nbebdfeef311a423e9d523f11b24a1d20",
+      "nombre": "Escuelas de español para extranjeros de la ciudad de Madrid (www.esmadrid.com)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01280796-escuelas-de-espanol-para-extranjeros-de-la-ciudad-de-madrid-www-esmadrid-com1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "ocio"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
@@ -2724,6 +3750,21 @@
       "zonas": [
         "Euskadi"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "410f9cc4399c345cb7ed",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Esquema de conceptos operacionales de estadística de Encuesta sobre el Gasto Turístico de Canarias (ISTAC: CSO_C00028A)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-conceptos-operacionales-de-la-estadistica-de-encuesta-sobre-el-gasto-turistico-de-canarias",
+      "zonas": []
     },
     {
       "acceso": "metadatos_api",
@@ -2790,6 +3831,39 @@
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a05003423-establecimientos-abiertos-plazas-habitaciones-ofertadas-y-tasas-de-ocupacion-de-hoteles-segun-categorias-del-establecimiento-turistico-islas-y-municipios-de-canarias-por-periodos",
       "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "1c068b519b38c1c2b85a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Establecimientos de hostelería y restauración de Tenerife",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-establecimientos-de-hosteleria-y-restauracion-de-tenerife",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "4b24a43e831e3827958e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Establecimientos de restauración en Extremadura",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a11002926-establecimientos-de-restauracion-en-extremadura",
+      "zonas": [
+        "Extremadura"
+      ]
     },
     {
       "acceso": "metadatos_api",
@@ -2875,6 +3949,47 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "1b758228c77780e50095",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Establecimientos turísticos en Asturias",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Asturias"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/a03002951-establecimientos-turisticos-asturias",
+      "zonas": [
+        "Asturias"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "06f0c0a7d45ae7da0c1f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Establecimientos turísticos según tipo de alojamiento",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-establecimientos-turisticos-segun-tipo-de-alojamiento",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "bus"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
@@ -2895,6 +4010,70 @@
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "76b310b20768fdd0d422",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estadística - Turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-estadistica-turismo",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "rural",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f09e304ff138d7e21d27",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estadística de Alojamientos Hoteleros y de Turismo Rural",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-estadistica-de-alojamientos-hoteleros-y-de-turismo-rural",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "camping",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "88d4b10de77459874af5",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estadística de Campamentos de Turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-estadistica-de-campamentos-de-turismo",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2215cdaca612d3760c7d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estadística de Restaurantes",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-estadistica-de-restaurantes",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "f1c1b674dd608a1b5a99",
       "integrado": false,
       "licencia": "http://creativecommons.org/licenses/by/4.0/",
@@ -2907,6 +4086,51 @@
       "zonas": [
         "Comunidad de Madrid"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "8793b2db1639d5ec3adc",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estadísticas de turismo de la isla de Tenerife. Boletines mensuales (2023)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-estadisticas-de-turismo-de-la-isla-de-tenerife-boletines-mensuales-2023",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "1c5e0e56fb4db16742ef",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estadísticas de turismo de la isla de Tenerife. Boletines mensuales (2024)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-estadisticas-de-turismo-de-la-isla-de-tenerife-boletines-mensuales-2024",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "48fee76ce080729dfd2b",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estadísticas de turismo de la isla de Tenerife. Boletines mensuales (2025)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-estadisticas-de-turismo-de-la-isla-de-tenerife-boletines-mensuales-2025",
+      "zonas": []
     },
     {
       "acceso": "metadatos_api",
@@ -3101,6 +4325,67 @@
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bbd41a9dccef24b80d73",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media de los turistas jugadores de golf según países de residencia por islas de juego. Canarias. 2008-2011",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-de-los-turistas-jugadores-de-golf-segun-paises-de-residencia-por-islas-de-juego-canarias-2008-2011",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "0226fb0a5c75a0c0a5a9",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media en establecimientos hoteleros",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-estancia-media-en-establecimientos-hoteleros",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "255d6a0b46b52f1c273e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según canales de reserva de los alojamientos. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-canales-de-reserva-de-los-alojamientos-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "71e53c556168e9e4b136",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según canales de reserva de los alojamientos. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-canales-de-reserva-de-los-alojamientos-islas-de-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "348ca1aa7d63dcea1dfa",
       "integrado": false,
       "licencia": null,
@@ -3128,6 +4413,84 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "4389a07d09eb68ed3f3b",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según canales de venta de los vuelos. Canarias por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-canales-de-venta-de-los-vuelos-canarias-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d0e53a764ca0ac0ee288",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según canales de venta de los vuelos. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-canales-de-venta-de-los-vuelos-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "19d986030f7fe687c005",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según canales de venta de los vuelos. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-canales-de-venta-de-los-vuelos-islas-de-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "51b697bd44ea405403c8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según canales de venta de los vuelos. Islas por periodos. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-canales-de-venta-de-los-vuelos-islas-por-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2967fdc028de6225b1f8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según canales de venta de los vuelos. Municipios turísticos de Canarias por años. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-canales-de-venta-de-los-vuelos-municipios-turisticos-de-canarias-por-anos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "viaje",
         "vuelo"
       ],
@@ -3139,6 +4502,51 @@
       "precioEnDirecto": false,
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-canales-de-venta-de-los-vuelos-principales-municipios-turisticos-de-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "8e6357946cb4fa39a1e2",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según conceptos pagados en origen. Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-conceptos-pagados-en-origen-canarias-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a1548358a5f65ec30b2d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según conceptos pagados en origen. Islas de Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-conceptos-pagados-en-origen-islas-de-canarias-y-periodos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "cd587657f95c59ed478e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media según conceptos pagados en origen. Municipios turísticos de Canarias por años. 2010-2017",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-segun-conceptos-pagados-en-origen-municipios-turisticos-de-canarias-por-anos",
       "zonas": []
     },
     {
@@ -3629,6 +5037,70 @@
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-indice-censal-de-ocupacion-y-pernoctaciones-en-apartamentos-turisticos-por-islas-de-alojamiento-y-periodos",
       "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f002ac2070d22177d4e0",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Estancia media, índice censal de ocupación, plazas hoteleras ofertadas y pernoctaciones en establecimientos hoteleros por islas de alojamiento en Canarias y periodos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-estancia-media-indice-censal-de-ocupacion-plazas-hoteleras-ofertadas-y-pernoctaciones-en-establecimientos-hoteleros-por-islas-de-alojamiento-y-periodos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "5f0ed483cf91669d7720",
+      "integrado": false,
+      "licencia": "https://datos.madrid.es/bnode/N4025a5103e12408ab65ec93bef50a1b7",
+      "nombre": "Estudio de satisfacción de personas usuarias del Servicio de Atención al Turismo Extranjero (SATE)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01280796-estudio-de-satisfaccion-de-personas-usuarias-del-servicio-de-atencion-al-turismo-extranjero-sate1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2f9e3f6a13ff7f8a9d97",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Etapas de los viajes y pernoctaciones de los turistas internacionales",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-etapas-de-los-viajes-y-pernoctaciones-de-los-turistas-internacionales",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "c7308c67843f26f77fb8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Etapas del sendero GR 123 - Bizkaiko Bira",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-etapas-del-sendero-gr-123-bizkaiko-bira",
+      "zonas": [
+        "Euskadi"
+      ]
     },
     {
       "acceso": "manual",
@@ -4259,6 +5731,83 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje",
+        "crucero"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "37ac264d8ec834374ce0",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Gasto de los excursionistas llegados en cruceros turísticos, no incluido en el paquete turístico y realizado en tierra firme, según país de residencia, isla de destino y año",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a04027063-gasto-de-los-excursionistas-llegados-en-cruceros-turisticos-no-incluido-en-el-paquete-turistico-y-realizado-en-tierra-firme-segun-pais-de-residencia-isla-de-destino-y-ano",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "crucero"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f7ff6e593528f54faa77",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Gasto de los excursionistas llegados en cruceros turísticos, no incluido en el paquete turístico y realizado en tierra firme, según partida de gasto, isla de destino y año",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a04027063-gasto-de-los-excursionistas-llegados-en-cruceros-turisticos-no-incluido-en-el-paquete-turistico-y-realizado-en-tierra-firme-segun-partida-de-gasto-isla-de-destino-y-ano",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6b859be33993c09af1f3",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Gasto de los turistas internacionales",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-gasto-de-los-turistas-internacionales",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2f651eb8b4d7ef0f097e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Gasto de los turistas internacionales por país de residencia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-gasto-de-los-turistas-internacionales-por-pais-de-residencia",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "30abdcc8af6608a0f2b8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Gasto de los turistas internacionales por partidas de gasto",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-gasto-de-los-turistas-internacionales-por-partidas-de-gasto",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
@@ -4678,6 +6227,22 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "86b124447f5e1c2d870c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Grado de ocupación de los establecimientos hoteleros por plazas y habitaciones",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-grado-de-ocupacion-de-los-establecimientos-hoteleros-por-plazas-y-habitaciones",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "hotel"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
@@ -4720,6 +6285,38 @@
       "url": "https://www.guiarepsol.com/es/",
       "zonas": [
         "*"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f228b940108847563ab8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Guías de Turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-guias-de-turismo",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f06333646812bce7102d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Guías turísticos en Extremadura",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a11002926-guias-turisticos-en-extremadura",
+      "zonas": [
+        "Extremadura"
       ]
     },
     {
@@ -4810,6 +6407,37 @@
       "zonas": [
         "Canarias"
       ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "3c2ca01f218aa7284846",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Hoteles",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-hoteles",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "apartamento"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "477d8ca74968865ce8ea",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Hoteles Apartamentos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-hoteles-apartamentos",
+      "zonas": []
     },
     {
       "acceso": "metadatos_api",
@@ -5362,6 +6990,72 @@
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "17aee7f5f28cd8162dc7",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Industria turística: Establecimientos por año, rama de actividad y estrato de personal ocupado.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-industria-turistica-establecimientos-por-ano-rama-de-actividad-y-estrato-de-personal-ocupado",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a0b843fe0dac4580f01d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Información del estado de las playas de la Región de Murcia.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-informacion-del-estado-de-las-playas-de-la-region-de-murcia",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "4c644a7e3e6a1dd03699",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Información geográfica de playas de Bizkaia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-informacion-geografica-de-playas",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "c5a64287f7807061019e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Información sobre la gastronomía de Euskadi: platos típicos y productos de la tierra",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-informacion-sobre-la-gastronomia-de-euskadi-platos-tipicos-y-productos-de-la-tierra",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "afa6cabd6961c0c4dd11",
       "integrado": false,
       "licencia": null,
@@ -5401,6 +7095,21 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a81c43e953656b0a09ca",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Itinerarios de la isla de Tenerife",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-itinerarios-de-la-isla-de-tenerife",
+      "zonas": []
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "hotel",
@@ -5435,6 +7144,22 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "47a1dc903af7846f4285",
+      "integrado": false,
+      "licencia": "https://datos.madrid.es/bnode/N1ce02842f334425fbcbf8460dce5fced",
+      "nombre": "Locales de diversión y entretenimiento con perfil turístico de la ciudad de Madrid (www.esmadrid.com)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01280796-locales-de-diversion-y-entretenimiento-con-perfil-turistico-de-la-ciudad-de-madrid-www-esmadrid-com1",
+      "zonas": []
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "viaje",
@@ -5467,6 +7192,25 @@
       "url": "https://www.mallorca.es/",
       "zonas": [
         "Illes Balears"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "076d3740d3e62ec795b8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Marcas de calidad turística",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Asturias"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/a03002951-marcas-calidad-turistica-asturias",
+      "zonas": [
+        "Asturias"
       ]
     },
     {
@@ -6406,6 +8150,231 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ef42bcfa191919dfcdb6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Microdatos de la Encuesta sobre el Gasto Turístico en Canarias. 2025 Segundo trimestre",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a05003423-microdatos-de-la-encuesta-sobre-el-gasto-turistico-en-canarias-2025-segundo-trimestre",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a5377cb540d21b094fb4",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Movimientos del mercado turístico internacional en C. A. de Euskadi (FRONTUR). Tablas estadísticas de excursionistas. 2022",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-movimientos-del-mercado-turistico-internacional-en-c-a-de-euskadi-frontur-tablas-estadisticas-de-excursionistas-2022",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6f12573d86ec096df8e4",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Movimientos del mercado turístico internacional en C. A. de Euskadi (FRONTUR). Tablas estadísticas de turistas. 2022",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-movimientos-del-mercado-turistico-internacional-en-c-a-de-euskadi-frontur-tablas-estadisticas-de-turistas-2022",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "0919f6e3860cbc9f57df",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Movimientos del mercado turístico internacional en C. A. de Euskadi. Tablas estadísticas de excursionistas. 2023",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-movimientos-del-mercado-turistico-internacional-en-c-a-de-euskadi-tablas-estadisticas-de-excursionistas-2023",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d7b675185208db971239",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Movimientos del mercado turístico internacional en C. A. de Euskadi. Tablas estadísticas de turistas. 2023",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-movimientos-del-mercado-turistico-internacional-en-c-a-de-euskadi-tablas-estadisticas-de-turistas-2023",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f4d68bcd5f29a4e605d1",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Movimientos del mercado turístico nacional en C. A. de Euskadi (FAMILITUR). Tablas estadisticas de excursionistas. 2022",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-movimientos-del-mercado-turistico-nacional-en-c-a-de-euskadi-familitur-tablas-estadisticas-de-excursionistas-2022",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "61ed0ee8caff37d88755",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Movimientos del mercado turístico nacional en C. A. de Euskadi (FAMILITUR). Tablas estadisticas de perfil turistas. 2022",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-movimientos-del-mercado-turistico-nacional-en-c-a-de-euskadi-familitur-tablas-estadisticas-de-perfil-turistas-2022",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d31077d67b6bbbb12983",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Movimientos del mercado turístico nacional en C. A. de Euskadi (FAMILITUR). Tablas estadisticas de turistas. 2022",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-movimientos-del-mercado-turistico-nacional-en-c-a-de-euskadi-familitur-tablas-estadisticas-de-turistas-2022",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e0d5c2f8ef8c9c6cd002",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Municipios costeros",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Alicante"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l02000003-municipios-costeros",
+      "zonas": [
+        "Comunitat Valenciana"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "5a5cdfed811d4c381dd2",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Municipios turísticos de la provincia de Alicante",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Alicante"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l02000003-municipios-turisticos-de-la-provincia-de-alicante",
+      "zonas": [
+        "Comunitat Valenciana"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d8e9f306b1180492e8f9",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Museos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-museos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ad5ba4ee06a33baf9635",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Museos",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Barcelona"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l02000008-museos",
+      "zonas": [
+        "Cataluña"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2f23992d97457662b190",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Museos en Extremadura",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a11002926-museos-en-extremadura",
+      "zonas": [
+        "Extremadura"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "ocio"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
@@ -6418,6 +8387,42 @@
       "url": "https://datos.gob.es/es/catalogo/a08002880-museos-gestionados-por-la-junta-de-comunidades-de-castilla-la-mancha",
       "zonas": [
         "Castilla-La Mancha"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "fa5d00fed5c17c3614ad",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Museos y centros de interpretación de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-museos-y-centros-de-interpretacion-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a5f86a4d33eb91072b92",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Museos: agenda de actividades",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Barcelona"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l02000008-museos-agenda-de-actividades",
+      "zonas": [
+        "Cataluña"
       ]
     },
     {
@@ -6451,6 +8456,23 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ad709f5a17b41a5d235e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Noticias de interés turístico",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-noticias-de-interes-turistico1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "hotel",
         "camping",
         "rural",
@@ -6473,6 +8495,23 @@
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "796334dbf24ff3367ce6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de agencias de viaje: casas centrales según modalidad. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-agencias-de-viaje-casas-centrales-segun-modalidad-aragon-y-provincias",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "486d71531f542583b8c8",
       "integrado": false,
       "licencia": null,
@@ -6480,6 +8519,174 @@
       "precioEnDirecto": false,
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-agencias-de-viaje-casas-centrales-y-sucursales-aragon-y-provincias",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e52a89dba205b7daf297",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de alojamiento turístico. Alojamiento al aire libre según modalidad. Hasta 2011. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-alojamiento-turistico-alojamiento-al-aire-libre-segun-modalidad-hasta-2011-aragon-y-provincias1",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7cd15f5334542b0820f5",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de alojamiento turístico. Alojamiento en campings según categoría. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-alojamiento-turistico-alojamiento-en-campings-segun-categoria-aragon-y-provincias",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ed75b6b83c324381ae1f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de alojamiento turístico. Alojamiento en casas rurales según categoría. Desde 2020. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-alojamiento-turistico-alojamiento-en-casas-rurales-segun-categoria-desde-2020-aragon-y-provincias1",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "fc384dea5eb2ba03ed17",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de alojamiento turístico. Alojamiento en casas rurales según categoría. Hasta 2019. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-alojamiento-turistico-alojamiento-en-casas-rurales-segun-categoria-hasta-2019-aragon-y-provincias1",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f42a6b9c38c369d505d8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de alojamiento turístico. Alojamiento en Hoteles, Paradores y Hospederías según categoría. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-alojamiento-turistico-alojamiento-en-hoteles-paradores-y-hospederias-segun-categoria-aragon-y-provincias",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6c0d17e3fc4818d3dad1",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de alojamiento turístico. Alojamiento en viviendas de uso turístico. Desde 2016. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-alojamiento-turistico-alojamiento-en-viviendas-de-uso-turistico-desde-2016-aragon-y-provincias1",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "538ea4ba203d30c46b5c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de alojamiento turístico. Alojamiento hotelero según modalidad. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-alojamiento-turistico-alojamiento-hotelero-segun-modalidad-aragon-y-provincias",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "01ab12ca415b83ffca91",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de alojamiento turístico. Alojamiento rural según modalidad. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-alojamiento-turistico-alojamiento-rural-segun-modalidad-aragon-y-provincias",
       "zonas": [
         "Aragón"
       ]
@@ -6511,6 +8718,137 @@
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "67604a289c68a7d4b3c7",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de empresas de turismo activo y de aventura. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-empresas-de-turismo-activo-y-de-aventura-aragon-y-provincias",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "0aacdf6629880f90d3de",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de servicios de comidas y bebidas. Bares. Hasta 2011. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-servicios-de-comidas-y-bebidas-bares-hasta-2011-aragon-y-provincias1",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ecb4ade3e2b1780ac473",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de servicios de comidas y bebidas. Restaurantes y cafeterías. Desde 2012. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-servicios-de-comidas-y-bebidas-restaurantes-y-cafeterias-desde-2012-aragon-y-provincias1",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2815c8a8c48fac530d71",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oferta de servicios de comidas y bebidas. Restaurantes, cafeterías y bares. Hasta 2011. Aragón y provincias.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-oferta-de-servicios-de-comidas-y-bebidas-restaurantes-cafeterias-y-bares-hasta-2011-aragon-y-provincias1",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "854c1bc1db5fab3b53cb",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oficinas de información turística",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-oficinas-de-informacion-turistica1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "fff4bcf562dca0d856fe",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oficinas de Información Turística de Tenerife",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-oficinas-de-informacion-turistica-de-tenerife",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d972869f4b76922c4975",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oficinas de Turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-oficinas-de-turismo",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "94db267d244685fca654",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oficinas de Turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01462508-oficinas-de-turismo",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "079e4f54d1ec2d9d4bd3",
       "integrado": false,
       "licencia": null,
@@ -6520,6 +8858,23 @@
       "url": "https://datos.gob.es/es/catalogo/a08002880-oficinas-de-turismo-de-castilla-la-mancha",
       "zonas": [
         "Castilla-La Mancha"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "411fd89f4b68a2d497e3",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Oficinas de Turismo de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-oficinas-de-turismo-de-euskadi",
+      "zonas": [
+        "Euskadi"
       ]
     },
     {
@@ -6551,6 +8906,25 @@
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a05003423-operaciones-de-despegue-en-los-aeropuertos-de-las-islas-de-canarias-segun-servicios-y-aeropuertos-de-origen-destino-canarias-por-periodos-de-referencia",
       "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "367d69ac6d8ce4a8d144",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Otros índices de precios en Asturias",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Asturias"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/a03002951-otros-indices",
+      "zonas": [
+        "Asturias"
+      ]
     },
     {
       "acceso": "manual",
@@ -6607,6 +8981,276 @@
       "url": "https://www.parquewarner.com/",
       "zonas": [
         "Comunidad de Madrid"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "8f0818a142ba17cb5684",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Parques de atracciones y temáticos de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-parques-de-atracciones-y-tematicos-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "526b43bd98e47607c73d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Participación del turismo en la producción sectorial por tipo de indicador y rama de actividad. Precios corrientes (%).",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-participacion-del-turismo-en-la-produccion-sectorial-por-tipo-de-indicador-y-rama-de-actividad-precios-corrientes",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "faac3ddc39a0da0e19b7",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Participación del turismo en la producción sectorial por tipo de indicador y rama de actividad. Precios corrientes (miles de euros).",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-participacion-del-turismo-en-la-produccion-sectorial-por-tipo-de-indicador-y-rama-de-actividad-precios-corrientes-miles-de-euros",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "9aff4068733090ed0a6d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Pasarelas de playas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01462508-pasarelas-de-playas",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6e2cd277ba2bce7b03a8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Patrimonio y recursos culturales de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-patrimonio-y-recursos-culturales-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "5630f5cd74e4ad70392c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Percepción de la sociedad vasca sobre el turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-percepcion-de-la-sociedad-vasca-sobre-el-turismo",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "c4bd463502577721ac25",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Percepción de la sociedad vasca sobre el turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-percepcion-de-la-sociedad-vasca-sobre-el-turismo1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "aa81d2c318500d90b4f3",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Percepción de la sociedad vasca sobre el turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-percepcion-de-la-sociedad-vasca-sobre-el-turismo2",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "4f9a1626c9ff83616fba",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Perfil de la industria turística. Tablas estadísticas. 2024",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-perfil-de-la-industria-turistica-tablas-estadisticas-2024",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "de2b93689817009fdb56",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Perfil de la industria turistica. Variabilidad. 2024",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-perfil-de-la-industria-turistica-variabilidad-2024",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7a3e1ebb56a8bb754e5b",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Pernoctaciones de los viajeros en establecimientos hoteleros por categorías",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-pernoctaciones-de-los-viajeros-en-establecimientos-hoteleros-por-categorias",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e47c92a00274f70f2924",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Pernoctaciones de los viajeros en establecimientos hoteleros por país de residencia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-pernoctaciones-de-los-viajeros-en-establecimientos-hoteleros-por-pais-de-residencia",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "rural"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2a34c75834fd539c6a9e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Pernoctaciones en alojamientos rurales de la C.A. de Euskadi por mes y año según comunidad autónoma de procedencia.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-pernoctaciones-en-alojamientos-rurales-de-la-c-a-de-euskadi-por-mes-y-ano-segun-comunidad-autonoma-de-procedencia",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f7fdf9a67fdb6d9ba195",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Pernoctaciones en apartamentos turísticos de la C.A. de Euskadi por mes y año según comunidad autónoma de procedencia.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-pernoctaciones-en-apartamentos-turisticos-de-la-c-a-de-euskadi-por-mes-y-ano-segun-comunidad-autonoma-de-procedencia",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7b5333ecb4229a77b567",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Pernoctaciones en establecimientos hoteleros de la C.A. de Euskadi por mes y año según comunidad autónoma de procedencia.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-pernoctaciones-en-establecimientos-hoteleros-de-la-c-a-de-euskadi-por-mes-y-ano-segun-comunidad-autonoma-de-procedencia1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "8376bcea8ed07f28865f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Pernoctaciones en establecimientos hoteleros de la C.A. de Euskadi por mes y año según pais de procedencia.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-pernoctaciones-en-establecimientos-hoteleros-de-la-c-a-de-euskadi-por-mes-y-ano-segun-pais-de-procedencia1",
+      "zonas": [
+        "Euskadi"
       ]
     },
     {
@@ -7252,6 +9896,58 @@
       "zonas": []
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "4b88722f2059fcde8731",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Personal empleado en apartamentos turísticos de la C.A. de Euskadi por mes y año según territorio histórico.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-personal-empleado-en-apartamentos-turisticos-de-la-c-a-de-euskadi-por-mes-y-ano-segun-territorio-historico",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "3c465bd486da60a80ef0",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Personal empleado en establecimientos hoteleros de la C.A. de Euskadi por mes y año segun territorio histórico.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-personal-empleado-en-establecimientos-hoteleros-de-la-c-a-de-euskadi-por-mes-y-ano-segun-territorio-historico1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bb73bbc4bb03efb9dc14",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "PIB generado por el turismo en proporción al PIB total, por territorio histórico. Indicadores de la Agenda 2030. C.A. de Euskadi.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-pib-generado-por-el-turismo-en-proporcion-al-pib-total-por-territorio-historico-indicadores-de-la-agenda-2030-c-a-de-euskadi1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "camping"
@@ -7263,6 +9959,539 @@
       "url": "https://www.pitchup.com/es/",
       "zonas": [
         "*"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "127a24de85dc3f2fbe75",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Plan Territorial Especial de Ordenación Turística de Tenerife (2005)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-plan-territorial-especial-de-ordenacion-turistica-de-tenerife-2005",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7eefa3e2c65788e352c1",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Platos típicos de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-platos-tipicos-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "53b0402319a2b43a22bc",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-playas",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "76f0f0334982042982bf",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas con bandera azul en las Rias Baixas",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Pontevedra"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/la0006111-https-ide-depo-gal-documents-620101-620337-praias-con-bandeira-azul-00499a0f-4457-4882-9f1a-e2e12c2b2a42",
+      "zonas": [
+        "Galicia"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6cab69b0439e38e0e11a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2a9c227ee3da5a912ea5",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Bakio",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-bakio",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "69bf9278d02564610e08",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Barrika",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-barrika",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2015020caa11c6a1adce",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Bermeo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-bermeo",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2fcbececae44e4e2fba7",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Busturia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-busturia",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "5f545084b29d682013e6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Ea",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-ea",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d2a69b378f0cd2e322be",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Gautegiz Arteaga",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-gautegiz-arteaga",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a88d56d068c81431ae23",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Getxo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-getxo",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7a122ee333df1a75666f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Gorliz",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-gorliz",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e267a64c17d1dbd3d137",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Ibarrangelu",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-ibarrangelu",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f65bb6400a1a386d3cbe",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Ispaster",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-ispaster",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bf36de341aa36d7da1ca",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Lekeitio",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-lekeitio",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "acf8b8cf5c9ca79d1c97",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Lemoiz",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-lemoiz",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "36005b263c2143ad09d5",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Mendexa",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-mendexa",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "638a6eddb500352f5acb",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Mundaka",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-mundaka",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "55ab97cace3ad027902e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Muskiz",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-muskiz",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "aefcef398b86b9b2520d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Ondarroa",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-ondarroa",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "62cfdbb2a553fb950287",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Plentzia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-plentzia",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "8173d670cb8593915e3b",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Sopela",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-sopela",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ece8f5ccd2a358f98af4",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Sukarrieta",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-sukarrieta",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "cddb8d68832e0e997d66",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Bizkaia - Zierbena",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-playas-zierbena",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f7e18e4b6bcc83c3a031",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-playas-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "effc699609cba3a6c797",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Playas en Asturias",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Asturias"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/a03002951-playas-asturias",
+      "zonas": [
+        "Asturias"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e66c2504d8d23d29aa2f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Plazas de alojamientos turísticos en Tenerife",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-plazas-de-alojamientos-turisticos-en-tenerife",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e1a8dfe39cee40fa01d7",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Plazas en viviendas de uso turístico (desde 2016)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-plazas-en-viviendas-de-uso-turistico-desde-2016",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "75c56396d85bf6feb9a1",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Plazas ofertadas en establecimientos turísticos receptores (*) de la C.A. de Euskadi por mes y año según territorio histórico.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-plazas-ofertadas-en-establecimientos-turisticos-receptores-de-la-c-a-de-euskadi-por-mes-y-ano-segun-territorio-historico",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e1543c2d79f6be2a321c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Plazas turísticas según tipo de alojamiento",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-plazas-turisticas-segun-tipo-de-alojamiento",
+      "zonas": [
+        "Aragón"
       ]
     },
     {
@@ -7358,6 +10587,38 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "dc5ac6c4f6b2a62da452",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Principales variables turísticas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-principales-variables-turisticas1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "133109c94b17f6e3ef41",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Productos de la tierra",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-productos-de-la-tierra",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "viaje",
         "ocio"
       ],
@@ -7374,6 +10635,72 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f33524a6af4a82ee4030",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Pueblos de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-pueblos-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "5c6e7e2356c066477446",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Puntos de información turística pertenecientes a Turismo Rías Baixas",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Pontevedra"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/la0006111-ide-depo-gal-documents-620101-620337-oficinas-de-turismos-rias-baixas-d2599ae1-5761-4eda-9e48-31b942af4848",
+      "zonas": [
+        "Galicia"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "438a9e007f96eaf2bdf0",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Puntos de interés de la isla de Tenerife",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l03380011-puntos-de-interes-de-la-isla-de-tenerife",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "046ca899bde4777c0371",
+      "integrado": false,
+      "licencia": "https://datos.madrid.es/bnode/N89fec8cb012a4668803dca9a885a05db",
+      "nombre": "Puntos de interés turístico de la ciudad de Madrid. Qué visitar en Madrid (www.esmadrid.com)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01280796-puntos-de-interes-turistico-de-la-ciudad-de-madrid-que-visitar-en-madrid-www-esmadrid-com1",
+      "zonas": []
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "ocio"
@@ -7385,6 +10712,91 @@
       "url": "https://www.puydufou.com/espana/es/",
       "zonas": [
         "Castilla-La Mancha"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "65c4f966075c96f6a42e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Recursos de ocio en Euskadi: parques de atracción, aquariums, casinos, etc.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-recursos-de-ocio-en-euskadi-parques-de-atraccion-aquariums-casinos-etc",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "vuelo"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "c5fa6de2527d898e4ecd",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Recursos de transporte y movilidad de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-recursos-de-transporte-y-movilidad-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "135d3cd988de7830cf30",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Recursos deportivos de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-recursos-deportivos-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bc943ce09fefdfa4f456",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Recursos Turísticos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01462508-recursos-turisticos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2ee319b1637dbf0cfb4b",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Recursos turísticos de que dispone Euskadi para los negocios",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-recursos-turisticos-de-que-dispone-euskadi-para-los-negocios",
+      "zonas": [
+        "Euskadi"
       ]
     },
     {
@@ -7406,6 +10818,298 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "c4a9e077578d420dce5f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de actividades de turismo activo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-establecimientos-de-turismo-activo1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "dcef46166a68f7d12310",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de agencias de viajes",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-agencias-de-viajes",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7d0388e54d0ee5ccc212",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de albergues turísticos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-albergues-turisticos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e8a971261369efd9cfe6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de alojamientos hoteleros",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-alojamientos-hoteleros1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "c030fdd83c3a46ab4979",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de apartamentos turísticos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-apartamentos-turisticos1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ca51f9e3fd8026952e2a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de bares",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-bares1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "8cb470681e16f5a21fe7",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de cafeterías",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-cafeterias1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "camping",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "057123db8fed21668d6f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de campings",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-campings1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "119bc38fe8d9ca409d55",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de centrales de reserva",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-centrales-de-reserva",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "eb11b5bc4f0bde8a4472",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de empresas que ofrecen otras actividades turísticas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-empresas-que-ofrecen-otras-actividades-turisticas1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e1f7384c9bacf1501db8",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de Establecimientos de Restauración y Entretenimiento de Mallorca: Restaurantes, Bares, Discotecas y Salas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a04003003-empreses-restauracio-entreteniment-mallorca",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "rural",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "fac5af75853eba8dfe27",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de establecimientos de turismo rural",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-establecimientos-de-turismo-rural1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "28583e970225480e4de6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de fiestas de interés turístico de Castilla y León",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-fiestas-de-interes-turistico-de-castilla-y-leon1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "172a820ac241cc6496ec",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de guías de turismo de Castilla y León",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-guias-de-turismo",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "b1f69d71f1ac614103b0",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de Guías de Turismo habilitados en otra Comunidad Autónoma o Estado miembro de la Unión Europea, establecidos en Castilla y León",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-guias-de-turismo-habilitados-en-otra-comunidad-autonoma-o-estado-miembro-de-la-union-europea-establecidos-en-castilla-y-leon",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "b4370586e0be5691770e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de restaurantes",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-restaurantes1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "244d535042c8467cd2cf",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de salones de banquetes",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-salones-de-banquetes",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "cf67d0d7f824c7ca340e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro de viviendas de uso turístico",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-de-viviendas-de-uso-turistico1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bf668550035a2f26ed32",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Registro turístico completo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-registro-turistico-completo",
+      "zonas": []
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "tren"
@@ -7417,6 +11121,26 @@
       "url": "https://www.renfe.com/es/",
       "zonas": [
         "*"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio",
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "38c94134c021cb3b9e1f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Restaurantes",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Zaragoza"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l01502973-restaurantes",
+      "zonas": [
+        "Aragón"
       ]
     },
     {
@@ -7434,6 +11158,40 @@
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a15002917-restaurantes-inscritos-en-el-registro-de-turismo-de-navarra1",
       "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "4a172444445b50999f32",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Restaurantes, asadores y sidrerías de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-restaurantes-asadores-y-sidrerias-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "restaurante"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "19d2a6976caa7d5dba44",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Restaurantes, asadores, sidrerías, bodegas y bares de pintxos de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-restaurantes-asadores-sidrerias-bodegas-y-bares-de-pintxos-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
     },
     {
       "acceso": "metadatos_api",
@@ -7502,6 +11260,118 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "40cf1b2d0a9b32cbca68",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Ruta del Patrimonio Industrial del Grao",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01462508-ruta-del-patrimonio-industrial-del-grao1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "1f43f29e56ec453af946",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Rutas Accesibles Jardín Turia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01462508-rutas-accesibles-jardin-turia",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ae4ff23e4770d0e5340d",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Rutas Turismo Barrio",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01462508-rutas-turismo-barrio",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "68d9c39065818dc3acfe",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Rutas Turísticas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l01300161-rutas-turisticas",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "93987f370d45869d237c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Rutas turísticas por el caso urbano",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-rutas-turisticas-por-el-caso-urbano",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "5f8562be6f44fcf69b38",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Rutas turísticas por la naturaleza",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-rutas-turisticas-por-la-naturaleza",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "849ed939eb78ca1ce880",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Rutas y paseos de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-rutas-y-paseos-de-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "vuelo"
@@ -7513,6 +11383,38 @@
       "url": "https://www.ryanair.com/es/es",
       "zonas": [
         "*"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "1df504c519136b0545e2",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Salas de exposiciones",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-salas-de-exposiciones1",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "847e56fffce32cc96c4a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Saldo de los flujos turísticos de la C.A. de Euskadi con el resto del mundo por componente y año. Valor absoluto (miles de euros) y porcentaje sobre el PIB p.m. Precios corrientes.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-saldo-de-los-flujos-turisticos-de-la-c-a-de-euskadi-con-el-resto-del-mundo-por-componente-y-ano-valor-absoluto-miles-de-euros-y-porcentaje-sobre-el-pib-p-m-precios-corrientes",
+      "zonas": [
+        "Euskadi"
       ]
     },
     {
@@ -7574,6 +11476,23 @@
       "url": "https://www.sandaya.es/",
       "zonas": [
         "*"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "39fb60de3f51fb99def5",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Senderos PR de Bizkaia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/l02000048-senderos-pr",
+      "zonas": [
+        "Euskadi"
       ]
     },
     {
@@ -7668,6 +11587,55 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bc871b67c36a8eac2253",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Tablas estadísticas IBILTUR-MICE Destino turístico 2019.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-tablas-estadisticas-ibiltur-mice-destino-turistico-2019",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "2718d0efcdf7b6f9298a",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Tablas estadísticas IBILTUR-OCIO 2004-2017.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-tablas-estadisticas-ibiltur-ocio-2004-20171",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "7cb10a53820e00a3cb37",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Talleres de cultura y ocio en Museos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-talleres-de-cultura-y-ocio-en-museos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "apartamento",
         "viaje"
       ],
@@ -7696,6 +11664,91 @@
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a05003423-tarifa-media-diaria-ingresos-y-empleos-en-hoteles-segun-categorias-del-establecimiento-turistico-islas-y-municipios-de-canarias-por-periodos",
       "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ad650f806f7ec1161b64",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Tarifa media mensual (ADR) e ingresos diarios por habitación disponible (RevPAR) en los establecimientos hoteleros de la C.A. de Euskadi por territorio histórico y categoría.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-tarifa-media-mensual-adr-e-ingresos-diarios-por-habitacion-disponible-revpar-en-los-establecimientos-hoteleros-de-la-c-a-de-euskadi-por-territorio-historico-y-categoria",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "d210d420e4505b974549",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Tarifa media mensual (ADR) e ingresos diarios por habitación disponible (RevPAR) en los establecimientos hoteleros de la C.A. de Euskadi por territorio histórico y categoría.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-tarifa-media-mensual-adr-e-ingresos-diarios-por-habitacion-disponible-revpar-en-los-establecimientos-hoteleros-de-la-c-a-de-euskadi-por-territorio-historico-y-categoria1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "1f37ecac5c6177791c6f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Tarifa media mensual (ADR) e ingresos diarios por habitación disponible (RevPAR) en los establecimientos hoteleros de la C.A. de Euskadi por territorio histórico y zona geográfica.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-tarifa-media-mensual-adr-e-ingresos-diarios-por-habitacion-disponible-revpar-en-los-establecimientos-hoteleros-de-la-c-a-de-euskadi-por-territorio-historico-y-zona-geografica",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "838354b943e3905f2204",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Tarifa media mensual (ADR) e ingresos diarios por habitación disponible (RevPAR) en los establecimientos hoteleros de la C.A. de Euskadi por territorio histórico y zona geográfica.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-tarifa-media-mensual-adr-e-ingresos-diarios-por-habitacion-disponible-revpar-en-los-establecimientos-hoteleros-de-la-c-a-de-euskadi-por-territorio-historico-y-zona-geografica1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "3c06677a5483e17de093",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Tasa de crecimiento del PIB generado por el turismo por territorio histórico. Indicadores de la Agenda 2030. C.A. de Euskadi.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-tasa-de-crecimiento-del-pib-generado-por-el-turismo-por-territorio-historico-indicadores-de-la-agenda-2030-c-a-de-euskadi1",
+      "zonas": [
+        "Euskadi"
+      ]
     },
     {
       "acceso": "metadatos_api",
@@ -7775,6 +11828,23 @@
       "url": "https://terresdelebre.travel/",
       "zonas": [
         "Cataluña"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "11e807298a9dbdf18cb6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Territorios históricos de Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-territorios-historicos-de-euskadi",
+      "zonas": [
+        "Euskadi"
       ]
     },
     {
@@ -8148,6 +12218,24 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a82450dfa47a462dcc34",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Turismo de salud en Euskadi: talaso, spas y balnearios.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-turismo-de-salud-en-euskadi-talaso-spas-y-balnearios",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "viaje",
@@ -8255,6 +12343,25 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "bbe454781022ec3bafde",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Turismo Urbano (Puntos de Interés Turístico)",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Pontevedra"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l01360577-turismo-urbano-puntos-de-interes-turistico",
+      "zonas": [
+        "Galicia"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "viaje",
         "ocio"
       ],
@@ -8268,6 +12375,26 @@
       "url": "https://datos.gob.es/es/catalogo/a08002880-turismo-y-patrimonio-historico-y-cultural-en-castilla-la-mancha",
       "zonas": [
         "Castilla-La Mancha"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje",
+        "ocio"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "8b83285d7a4a41c412f3",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Turismo: agenda de actividades",
+      "precioEnDirecto": false,
+      "provincias": [
+        "Barcelona"
+      ],
+      "url": "https://datos.gob.es/es/catalogo/l02000008-turismo-agenda-de-actividades",
+      "zonas": [
+        "Cataluña"
       ]
     },
     {
@@ -11469,6 +15596,38 @@
     {
       "acceso": "metadatos_api",
       "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "f129a206bf5a54a51407",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajeros entrados en establecimientos hoteleros por categorías",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-viajeros-entrados-en-establecimientos-hoteleros-por-categorias",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "954b3550bb73e4839b76",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajeros entrados en establecimientos hoteleros por país de residencia",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-viajeros-entrados-en-establecimientos-hoteleros-por-pais-de-residencia",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
         "viaje"
       ],
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
@@ -11479,6 +15638,73 @@
       "precioEnDirecto": false,
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a05003423-viajeros-segun-tipos-de-viajeros-lugares-de-residencia-y-motivos-principales-del-viaje-la-gomera-por-meses",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6822e0a6f816469646df",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajeros, pernoctaciones, grado de ocupación y estancia media en albergues",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-viajeros-pernoctaciones-grado-de-ocupacion-y-estancia-media-en-albergues",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "rural",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "0fbeca0c5a9936e2f869",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajeros, pernoctaciones, grado de ocupación y estancia media en alojamientos rurales",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-viajeros-pernoctaciones-grado-de-ocupacion-y-estancia-media-en-alojamientos-rurales",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "0254a8f9119a912ef243",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajeros, pernoctaciones, grado de ocupación y estancia media en apartamentos turísticos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-viajeros-pernoctaciones-grado-de-ocupacion-y-estancia-media-en-apartamentos-turisticos",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "3c62ad975d4884382796",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajeros, pernoctaciones, grado de ocupación y estancia media en campings turísticos",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a13002908-viajeros-pernoctaciones-grado-de-ocupacion-y-estancia-media-en-campings-turisticos",
       "zonas": []
     },
     {
@@ -11499,6 +15725,40 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "55121e07fb2c23eccd4c",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajes del mercado español a la C. A. de Euskadi. Tablas estadísticas de excursionistas 2023",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-viajes-del-mercado-espanol-a-la-c-a-de-euskadi-tablas-estadisticas-de-excursionistas-2023",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "4bdb6747b47372a346bf",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajes del mercado español a la C. A. de Euskadi. Tablas estadísticas de perfil turistas 2023",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-viajes-del-mercado-espanol-a-la-c-a-de-euskadi-tablas-estadisticas-de-perfil-turistas-2023",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "viaje",
@@ -11513,6 +15773,74 @@
       "url": "https://www.viajeselcorteingles.es/",
       "zonas": [
         "*"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "ea6f60e1adae8502dc0e",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajes, pernoctaciones, duración del viaje (días) y gasto (euros) de turistas del estado con destino la C.A. de Euskadi por origen según tipo de alojamiento.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-viajes-pernoctaciones-duracion-del-viaje-y-gasto-realizado-euros-por-turistas-del-estado-con-destino-la-c-a-de-euskadi-por-origen-segun-tipo-de-alojamiento",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "dc4eba913404aae08ce6",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajes, pernoctaciones, duración del viaje (días) y gasto realizado (euros) por turistas procedentes del extranjero con destino la C.A. de Euskadi por mes según tipo de alojamiento.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-viajes-pernoctaciones-duracion-del-viaje-y-gasto-realizado-euros-por-turistas-procedentes-del-extranjero-con-destino-la-c-a-de-euskadi-por-mes-segun-tipo-de-alojamiento1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6dbab59b480b80dcb752",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajes, pernoctaciones, duración media del viaje (días) y gasto (euros) de turistas del estado con destino en la C.A. de Euskadi por mes según tipo de alojamiento.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-viajes-pernoctaciones-duracion-del-viaje-y-gasto-realizado-euros-por-turistas-del-estado-con-destino-la-c-a-de-euskadi-por-mes-segun-tipo-de-alojamiento1",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "e711e233771b4c1cc244",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viajes, pernoctaciones, duración media del viaje (días) y gasto (euros) de turistas del estado con destino en la C.A. de Euskadi por origen.",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-viajes-pernoctaciones-duracion-del-viaje-y-gasto-realizado-euros-por-turistas-del-estado-con-destino-la-c-a-de-euskadi-por-origen",
+      "zonas": [
+        "Euskadi"
       ]
     },
     {
@@ -11583,6 +15911,105 @@
       ]
     },
     {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "a0825442f74c64d8f5ba",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Visitantes a centros gestionados por la Fundación Siglo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-visitantes-a-centros-gestionados-por-la-fundacion-siglo",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "08c0c7c0422db1c76b91",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Visitantes de las Oficinas Regionales de Turismo",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a07002862-visitantes-de-las-oficinas-regionales-de-turismo",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "9fb31ef13ba586fe4b5f",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Visitas turísticas concertadas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-visitas-turisticas-concertadas",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "6131fba1de8065c860ae",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Visitas turísticas guiadas gratuitas",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a14002961-visitas-turisticas-guiadas-gratuitas",
+      "zonas": []
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "hotel",
+        "camping",
+        "rural",
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "72bac0ca304c9db85eb5",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viviendas de uso turístico (desde 2016)",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a02002834-viviendas-de-uso-turistico-desde-2016",
+      "zonas": [
+        "Aragón"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "apartamento",
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "0771cfcd96f3a223c797",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Viviendas y habitaciones de vivienda particular para uso turístico en Euskadi",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-viviendas-y-habitaciones-de-vivienda-particular-para-uso-turistico-en-euskadi",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
       "acceso": "manual",
       "categorias": [
         "vuelo"
@@ -11645,7 +16072,7 @@
     "api_no_conectada": 1,
     "datos_abiertos": 4,
     "manual": 118,
-    "metadatos_api": 608,
+    "metadatos_api": 876,
     "requiere_permiso": 1,
     "rss": 5
   },
