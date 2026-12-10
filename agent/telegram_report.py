@@ -6,6 +6,8 @@ import math
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 import unicodedata
 from datetime import date, datetime
@@ -24,14 +26,29 @@ def api(token, method, data):
         f"https://api.telegram.org/bot{token}/{method}",
         data=json.dumps(data).encode(), headers={"Content-Type": "application/json"},
     )
-    try:
-        with urllib.request.urlopen(req, timeout=15) as response:
-            result = json.load(response)
-    except Exception:
-        raise ReportError("Telegram no confirmó el envío o la consulta. Revisa el bot y su configuración.") from None
-    if not result.get("ok"):
-        raise ReportError("Telegram rechazó la operación.")
-    return result["result"]
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=15) as response:
+                result = json.load(response)
+        except urllib.error.HTTPError as error:
+            # 429 is an explicit refusal. Timeouts and 5xx are ambiguous:
+            # a send may already have reached the chat, so do not repeat it.
+            if error.code == 429 and attempt == 0:
+                try:
+                    details = json.load(error)
+                    delay = details["parameters"]["retry_after"]
+                except (ValueError, KeyError, TypeError, OSError):
+                    delay = None
+                if type(delay) is int and 0 <= delay <= 30:
+                    print("Telegram pidió esperar; se reintentará esta operación una vez.")
+                    time.sleep(delay + 1)
+                    continue
+            raise ReportError("Telegram rechazó la operación.") from None
+        except Exception:
+            raise ReportError("Telegram no confirmó el envío o la consulta. Revisa el bot y su configuración.") from None
+        if not result.get("ok"):
+            raise ReportError("Telegram rechazó la operación.")
+        return result["result"]
 
 
 def send(token, chat_id, message):
