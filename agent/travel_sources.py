@@ -165,10 +165,10 @@ def read_api(page):
     return result
 
 
-def discover(fetch=read_api, pause=time.sleep):
+def discover(fetch=read_api, pause=time.sleep, *, start_page=0, limit=LIMIT):
     data = {}
     finished = False
-    for p in range(LIMIT):
+    for p in range(start_page,start_page+limit):
         response = fetch(p)
         if p == 0 and not response["items"]:
             raise ValueError("La API devolvió un catálogo vacío.")
@@ -180,9 +180,10 @@ def discover(fetch=read_api, pause=time.sleep):
             finished = True
             break
         pause(0.7)
-    if not data:
+    if start_page == 0 and not data:
         raise ValueError("Sin metadatos turísticos válidos.")
-    return data, {"estado":"ok", "paginas":p+1, "topeAlcanzado":not finished}
+    return data, {"estado":"ok", "paginas":p-start_page+1,
+                  "topeAlcanzado":not finished, "proximaPagina":None if finished else p+1}
 
 
 def seed():
@@ -229,11 +230,24 @@ def write(path,value):
 
 
 def refresh(path=CATALOG, fetch=read_api, pause=time.sleep):
-    found, result = discover(fetch,pause)
-    if result["topeAlcanzado"]:
-        # En una enumeración truncada no inferimos que se hayan retirado las últimas fichas.
-        previous = {v["url"]:v for v in load(path).get("fuentes",[]) if v["acceso"]=="metadatos_api"}
-        found = {**previous, **found}
+    old = load(path)
+    state = old.get("catalogoEstatal",{})
+    previous = {v["url"]:v for v in old.get("fuentes",[]) if v["acceso"]=="metadatos_api"}
+    if previous:
+        cursor = state.get("proximaPagina")
+        if type(cursor) is not int or cursor < 5:
+            cursor = max(5,state.get("paginas",5)) if "proximaPagina" not in state else 5
+        recent, head = discover(fetch,pause,limit=5)
+        if head["topeAlcanzado"]:
+            pause(0.7)
+            older, tail = discover(fetch,pause,start_page=cursor,limit=LIMIT-5)
+        else:
+            older, tail = {}, {"paginas":0,"topeAlcanzado":False,"proximaPagina":None}
+        found = {**previous, **recent, **older}
+        result = {**tail,"estado":"ok","paginas":head["paginas"]+tail["paginas"],
+                  "paginaHistoricaDesde":cursor if tail["paginas"] else None}
+    else:
+        found, result = discover(fetch,pause)
     entries = {**found, **seed()}
     payload = {"version":1,"catalogoEstatal":result,"fuentes":sorted(entries.values(),
         key=lambda v: (not v["integrado"],norm(v["nombre"]),v["url"])),

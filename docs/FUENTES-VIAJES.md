@@ -18,8 +18,10 @@ Los portales oficiales de las 17 comunidades autónomas, Ceuta y Melilla figuran
 | `api_no_conectada` | Hay documentación de API, pero no se ha conectado ni contratado; ejemplo: Amadeus. |
 
 El flujo de GitHub está programado a las **03:31 UTC cada día**, independientemente
-del teléfono. Consulta hasta 25 páginas de 50 registros por ejecución y conserva
-el último catálogo ante errores. Respeta las categorías geográficas que publique
+del teléfono. Consulta hasta 25 páginas de 50 registros por ejecución. En cada
+actualización revisa las primeras páginas y continúa explorando las siguientes por
+bloques, para ampliar el directorio sin recorrer todo el catálogo cada día. En caso
+de error conserva el último catálogo publicado. Respeta las categorías geográficas que publique
 cada fuente, deduplica URLs y no visita enlaces externos que extrae de los metadatos.
 Si cambia el contenido, GitHub guarda el JSON en el repositorio. No envía Telegram
 ni altera el horario de los informes de ofertas. Utiliza el ejecutor gratuito de Actions

@@ -44,6 +44,19 @@ class TravelSourcesTests(unittest.TestCase):
                 refresh(path,fail)
             self.assertEqual(path.read_bytes(),before)
 
+    def test_followup_expands_beyond_initial_block(self):
+        with tempfile.TemporaryDirectory() as d:
+            path=Path(d)/"catalogo.json"
+            refresh(path,lambda p:{"items":[record(f"a{p}-ejemplo")],"next":True},lambda _:None)
+            called=[]
+            def next_pages(p):
+                called.append(p)
+                return {"items":[record(f"a{p}-ejemplo")],"next":p<28}
+            result=refresh(path,next_pages,lambda _:None)
+            self.assertEqual(called,[0,1,2,3,4,25,26,27,28])
+            self.assertEqual(result["recuento"]["metadatos_api"],29)
+            self.assertIsNone(result["catalogoEstatal"]["proximaPagina"])
+
     def test_curated_coverage_automation_and_blocking(self):
         entries=seed()
         self.assertGreaterEqual(len({s["zonas"][0] for s in entries.values()}-{"*"}),19)
