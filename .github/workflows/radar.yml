@@ -20,18 +20,37 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
       - name: Probar el lector RSS
         run: python3 -m unittest discover -s agent -p 'test_radar.py'
       - name: Consultar fuentes públicas
         run: python3 agent/radar.py --new-file /tmp/campichollo-alerts.json
       - name: Guardar solo si hubo cambios
+        shell: bash
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           git add data/discoveries.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Actualizar radar de publicaciones"
-          git push
+          # La app u otro flujo pueden publicar mientras el radar lee las fuentes.
+          # Reaplicar únicamente el commit del radar, sin sobreescribir cambios remotos.
+          for intento in 1 2 3; do
+            git fetch --no-tags origin "$DEFAULT_BRANCH"
+            if ! git rebase FETCH_HEAD; then
+              git rebase --abort || true
+              echo "::error::Otro proceso modificó el historial del radar a la vez. No se sobrescribió nada."
+              exit 1
+            fi
+            if git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+              exit 0
+            fi
+            if [ "$intento" -lt 3 ]; then sleep "$intento"; fi
+          done
+          echo "::error::No se pudo publicar el radar tras tres intentos."
+          exit 1
       - name: Avisar solo si se detectó una oferta nueva para tus filtros
         if: github.event_name == 'schedule'
         env:
