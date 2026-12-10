@@ -23,8 +23,8 @@
       "url": "https://www.campingscomunidadvalenciana.es/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"0d27f9d32d1a3df630a3e2f760467a56\"",
-        "Last-Modified": "Tue, 01 Dec 2026 12:15:47 GMT"
+        "ETag": "\"371f7285a79c9d7ef87d53fbc784a06a\"",
+        "Last-Modified": "Wed, 09 Dec 2026 23:07:44 GMT"
       }
     },
     "fanucova": {
@@ -39,8 +39,9 @@
     "turismo-asturias": {
       "name": "Turismo Asturias",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
-      "status": "ok",
-      "validators": {}
+      "status": "error",
+      "validators": {},
+      "reason": "RemoteDisconnected"
     }
   },
   "discoveries": [
