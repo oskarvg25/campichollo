@@ -14,8 +14,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"255e0691d44477c2112b9061a92c0a0d\"",
-        "Last-Modified": "Tue, 08 Dec 2026 10:47:51 GMT"
+        "ETag": "\"e484ed42658a0ddd8d5e8f50e63a4751\"",
+        "Last-Modified": "Thu, 10 Dec 2026 20:43:45 GMT"
       }
     },
     "campings-cv": {
@@ -39,9 +39,8 @@
     "turismo-asturias": {
       "name": "Turismo Asturias",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
-      "status": "error",
-      "validators": {},
-      "reason": "RemoteDisconnected"
+      "status": "ok",
+      "validators": {}
     }
   },
   "discoveries": [
@@ -53,7 +52,11 @@
       "publishedAt": "2026-12-02T17:31:19Z",
       "status": "pendiente_de_verificar",
       "signal": null,
-      "detectedAt": "2026-12-09T09:28:47Z"
+      "detectedAt": "2026-12-09T09:28:47Z",
+      "stars": 3,
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "registrationId": "KT-000085"
     },
     {
       "id": "70991e732448c1fa40f7",
@@ -63,17 +66,11 @@
       "publishedAt": "2026-12-01T18:11:24Z",
       "status": "pendiente_de_verificar",
       "signal": null,
-      "detectedAt": "2026-12-09T09:28:47Z"
-    },
-    {
-      "id": "4544332f1c2fbcf6c01c",
-      "source": "Camping La Pineda de Salou",
-      "title": "Descuentos Early Booking 2027 en reservas anticipadas para estancias en parcelas, mobil homes & bungalows",
-      "url": "https://campinglapineda.com/descuentos-early-booking-2027-para-reservas-anticipadas-de-parcelas-camping-mobil-homes-en-tarragona/",
-      "publishedAt": "2026-12-06T06:10:17Z",
-      "status": "pendiente_de_verificar",
-      "signal": null,
-      "detectedAt": "2026-12-09T09:28:47Z"
+      "detectedAt": "2026-12-09T09:28:47Z",
+      "stars": 3,
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "registrationId": "KT-000085"
     },
     {
       "id": "1f5328b5d807153fd4d8",
@@ -81,6 +78,20 @@
       "title": "Descuento en parcela para titulares Familia Numerosa España o tarjeta Pincamp/Acsi",
       "url": "https://campinglapineda.com/descuento-pincamp-y-familia-numerosa-o-acsi-en-parcela-premium/",
       "publishedAt": "2026-11-10T11:38:59Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-09T09:28:47Z",
+      "stars": 3,
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "registrationId": "KT-000085"
+    },
+    {
+      "id": "4544332f1c2fbcf6c01c",
+      "source": "Camping La Pineda de Salou",
+      "title": "Descuentos Early Booking 2027 en reservas anticipadas para estancias en parcelas, mobil homes & bungalows",
+      "url": "https://campinglapineda.com/descuentos-early-booking-2027-para-reservas-anticipadas-de-parcelas-camping-mobil-homes-en-tarragona/",
+      "publishedAt": "2026-12-06T06:10:17Z",
       "status": "pendiente_de_verificar",
       "signal": null,
       "detectedAt": "2026-12-09T09:28:47Z"
