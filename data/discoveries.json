@@ -14,8 +14,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"c0c2c0ca9faa0d7818fa40f2f5e9476f\"",
-        "Last-Modified": "Fri, 11 Dec 2026 17:47:17 GMT"
+        "ETag": "\"b4ca8c52e0d2114301978805717a3cfd\"",
+        "Last-Modified": "Sat, 12 Dec 2026 13:06:30 GMT"
       }
     },
     "campings-cv": {
@@ -39,9 +39,8 @@
     "turismo-asturias": {
       "name": "Turismo Asturias",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
-      "status": "error",
-      "validators": {},
-      "reason": "TimeoutError"
+      "status": "ok",
+      "validators": {}
     }
   },
   "discoveries": [
