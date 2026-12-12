@@ -4,19 +4,9 @@ on:
     branches: [main]
     paths: [.github/workflows/ofertas.yml, agent/curated.json]
   schedule:
-    - cron: '23 6 * * *'
-      timezone: Europe/Madrid
-    # Evitar la cola de GitHub al inicio de cada hora (hora de Madrid).
-    - cron: '4 12 * * *'
-      timezone: Europe/Madrid
-    # Reserva en UTC: se usa solo la hora que coincide con Madrid.
-    - cron: '43 4,5 * * *'
-    - cron: '24 10,11 * * *'
-    # Segundo intento si GitHub pierde el arranque principal o lo retrasa.
-    - cron: '23 8 * * *'
-      timezone: Europe/Madrid
-    - cron: '24 14 * * *'
-      timezone: Europe/Madrid
+    # Revisar cada media hora en UTC; la franja se calcula en hora peninsular.
+    # Así se recupera una ejecución retrasada sin depender del huso del disparador.
+    - cron: '4,34 * * * *'
   workflow_dispatch:
     inputs:
       enlazar_telegram:
@@ -55,23 +45,14 @@ jobs:
         if: github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
-          HORARIO: ${{ github.event.schedule }}
         shell: bash
         run: |
-          case "$HORARIO" in
-            '23 6 * * *'|'43 4,5 * * *'|'23 8 * * *') franja=06; limite=12 ;;
-            '4 12 * * *'|'24 10,11 * * *'|'24 14 * * *') franja=12; limite=19 ;;
-            *) echo 'Horario desconocido; no se envía.'; exit 0 ;;
-          esac
           read -r hoy hora < <(TZ=Europe/Madrid date '+%F %H')
           if [[ ! "$hora" =~ ^[0-9]{2}$ || ! "$hoy" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
             echo 'No se pudo determinar la fecha y hora locales.' >&2
             exit 1
           fi
-          if (( 10#$hora < 10#$franja || 10#$hora >= limite )); then
-            echo "Fuera de la franja local ($hora h; informe de las $franja, límite $limite). No se envía."
-            exit 0
-          fi
+          printf -v franja '%02d' "$(( (10#$hora / 6) * 6 ))"
           echo "Revisando el informe de las $franja a las $hora h, hora peninsular."
           marca="telegram-intento-$hoy-$franja"
           existe=$(gh api --paginate --method GET "repos/$GITHUB_REPOSITORY/actions/artifacts" -f name="$marca" --jq 'any(.artifacts[]; .expired == false)')
@@ -115,7 +96,7 @@ jobs:
           path: ${{ runner.temp }}/telegram-intento.txt
           if-no-files-found: error
           retention-days: 3
-      - name: Enviar informe diario a Telegram
+      - name: Enviar informe de la franja a Telegram
         if: ${{ !cancelled() && ((github.event_name == 'schedule' && success() && steps.franja.outputs.nombre != '') || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.event.head_commit.message == 'Enviar ahora el listado completo de Campichollo')) }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -123,9 +104,7 @@ jobs:
           TELEGRAM_SECOND_CHAT: ${{ secrets.TELEGRAM_SECOND_CHAT }}
           RUN_STATUS: ${{ job.status }}
         run: |
-          if [ -z "$TELEGRAM_BOT_TOKEN" ] && [ -z "$TELEGRAM_CHAT_ID" ]; then
-            echo "Telegram todavía no está vinculado; no se envió el informe."
-          elif [ "$RUN_STATUS" = success ]; then
+          if [ "$RUN_STATUS" = success ]; then
             python3 agent/telegram_report.py
           else
             python3 agent/telegram_report.py --failed
