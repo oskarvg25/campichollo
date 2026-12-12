@@ -14,8 +14,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"e484ed42658a0ddd8d5e8f50e63a4751\"",
-        "Last-Modified": "Thu, 10 Dec 2026 20:43:45 GMT"
+        "ETag": "\"c0c2c0ca9faa0d7818fa40f2f5e9476f\"",
+        "Last-Modified": "Fri, 11 Dec 2026 17:47:17 GMT"
       }
     },
     "campings-cv": {
@@ -32,15 +32,16 @@
       "url": "https://www.fanucova.org/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"ef52db97d075b3ff64d56ff465817614\"",
-        "Last-Modified": "Fri, 04 Dec 2026 12:48:04 GMT"
+        "ETag": "\"a7d01f7850637d0db30c7524b3e59760\"",
+        "Last-Modified": "Fri, 11 Dec 2026 13:24:58 GMT"
       }
     },
     "turismo-asturias": {
       "name": "Turismo Asturias",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
-      "status": "ok",
-      "validators": {}
+      "status": "error",
+      "validators": {},
+      "reason": "TimeoutError"
     }
   },
   "discoveries": [
@@ -112,6 +113,7 @@
       "url": "https://www.fanucova.org/la-temporada-de-esqui-2026-2027-llega-con-ventajas-exclusivas-para-los-socios-de-nuestras-asociaciones-y-sus-familiares-directos-en-las-estaciones-de-font-romeu-pyrenees-2000-y-saint-lary/",
       "publishedAt": "2026-11-05T13:54:04Z",
       "status": "pendiente_de_verificar",
+      "signal": null,
       "detectedAt": "2026-12-09T09:19:13Z"
     }
   ]
