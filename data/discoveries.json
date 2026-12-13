@@ -14,8 +14,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"b4ca8c52e0d2114301978805717a3cfd\"",
-        "Last-Modified": "Sat, 12 Dec 2026 13:06:30 GMT"
+        "ETag": "\"1bbd259a89a4fde712bedd2f192ce678\"",
+        "Last-Modified": "Sat, 12 Dec 2026 18:03:17 GMT"
       }
     },
     "campings-cv": {
@@ -44,6 +44,20 @@
     }
   },
   "discoveries": [
+    {
+      "id": "65e97e4cbcce1082415b",
+      "source": "Camping La Pineda de Salou",
+      "title": "PortAventura; Pack alojamiento en bungalow o parcela + entradas de 2 días, 2 parques (PA + FL)",
+      "url": "https://campinglapineda.com/oferta-portaventura-oferta-portaventura-pack-alojamiento-entradas/",
+      "publishedAt": "2026-12-01T11:55:58Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-13T05:59:26Z",
+      "stars": 3,
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "registrationId": "KT-000085"
+    },
     {
       "id": "7fc2665d7dc0d29c58e5",
       "source": "Camping La Pineda de Salou",
