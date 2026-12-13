@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T04:00:32Z",
+  "generatedAt": "2026-12-13T18:56:17Z",
   "reports": {
     "totalDiscovered": 14,
     "observations": 15,
-    "runs": 16,
+    "runs": 17,
     "activeOffers": 12,
     "byProvince": [
       {
@@ -37,7 +37,7 @@
       }
     ],
     "lastRun": {
-      "at": "2026-12-13T04:00:32Z",
+      "at": "2026-12-13T18:56:17Z",
       "status": "verified_catalog_only",
       "activeOffers": 12,
       "newOffers": 0,
@@ -63,7 +63,7 @@
           "count": 16
         }
       ],
-      "fetchedAt": "2026-12-13T04:00:32Z"
+      "fetchedAt": "2026-12-13T18:56:17Z"
     }
   },
   "offers": [
@@ -119,10 +119,10 @@
       "region": "Cataluña",
       "source": "Camping La Pineda de Salou",
       "url": "https://campinglapineda.com/descuentos-early-booking-2027-para-reservas-anticipadas-de-parcelas-camping-mobil-homes-en-tarragona/",
-      "expiresAt": "2026-12-11T22:59:59Z",
       "description": "Promoción para reservas web confirmadas antes del 12 de diciembre de 2026. Rebaja del 11 % al 20 % según temporada y duración. Hay bungalows de cinco plazas. No implica un precio total ni garantiza disponibilidad.",
       "verifiedAt": "2026-12-09",
       "capacityEvidence": "https://campinglapineda.com/alojamientos/bungalows/",
+      "expiresAt": "2026-12-11T22:59:59Z",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": false,
@@ -291,10 +291,10 @@
       "region": "Euskadi",
       "source": "Hirukide · Guía 2026 / Turismo Euskadi",
       "url": "https://hirukide.com/wp-content/uploads/2026/01/guia-dtos2026-v2-paraweb.pdf#page=16",
-      "expiresAt": "2026-10-31T22:59:59Z",
       "description": "Acuerdo publicado en la guía 2026: 10 % en temporada baja con al menos dos noches. Cerró la temporada el 31 de octubre; no se ha verificado el acuerdo de 2027.",
       "verifiedAt": "2026-12-08",
       "capacityEvidence": "https://www.euskadi.eus/es/alojamientos/camping-leagi/web01-ejeduki/es/",
+      "expiresAt": "2026-10-31T22:59:59Z",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -310,9 +310,9 @@
       "region": "Euskadi",
       "source": "Paradores",
       "url": "https://paradores.es/es/reservas/ofertas/788/338",
-      "expiresAt": "2027-12-29T22:59:59Z",
       "description": "Oferta limitada. Este parador es una excepción a la media pensión: exige alojamiento y desayuno, con un mínimo de dos noches. No confirma ocupación de cinco personas en una habitación.",
       "verifiedAt": "2026-12-08",
+      "expiresAt": "2027-12-29T22:59:59Z",
       "category": "hotel",
       "familyDiscount": false,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -327,10 +327,10 @@
       "region": "Aragón",
       "source": "Camping Peña Montañesa",
       "url": "https://www.penamontanesa.com/ofertas/familias-monoparentales-numerosas/",
-      "expiresAt": "2026-12-31T22:59:59Z",
       "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
       "verifiedAt": "2026-12-08",
       "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
+      "expiresAt": "2026-12-31T22:59:59Z",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -348,10 +348,10 @@
       "region": "Euskadi",
       "association": "Hirukide",
       "url": "https://hirukide.com/actividades/vales-ahorro-eroski-club-2026/",
-      "expiresAt": "2027-01-31T22:59:59Z",
       "description": "Los vales de la campaña pueden canjearse en establecimientos de Euskadi, con las tarjetas EROSKI Club y Hirukide. Consulta cada cupón y sus condiciones.",
+      "expiresAt": "2027-01-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-13T04:00:32Z",
+      "lastSeen": "2026-12-13T18:56:17Z",
       "active": true
     },
     {
@@ -365,7 +365,7 @@
       "description": "La guía 2026 publica 3 céntimos por litro con la tarjeta correspondiente. Incluye estaciones de Berriz, Gordexola y Ortuella; solicita las instrucciones a Hirukide.",
       "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-13T04:00:32Z",
+      "lastSeen": "2026-12-13T18:56:17Z",
       "active": true
     },
     {
@@ -379,7 +379,7 @@
       "description": "La guía autonómica 2026 lista un 10 % salvo productos que ya estén en oferta. Comprueba las condiciones en el local antes del pedido.",
       "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-13T04:00:32Z",
+      "lastSeen": "2026-12-13T18:56:17Z",
       "active": true
     },
     {
@@ -390,10 +390,10 @@
       "region": "Euskadi",
       "association": "Hirukide",
       "url": "https://hirukide.com/navidad26#cine",
-      "expiresAt": "2026-12-16T22:59:59Z",
       "description": "Cine familiar del 19 de diciembre en Portugalete. Tres euros por persona, máximo 15 por familia; inscripción hasta el 16 de diciembre, sujeta a plazas.",
+      "expiresAt": "2026-12-16T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-13T04:00:32Z",
+      "lastSeen": "2026-12-13T18:56:17Z",
       "active": true
     }
   ],
@@ -530,6 +530,15 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-13T18:56:17Z",
+      "status": "verified_catalog_only",
+      "activeOffers": 12,
+      "newOffers": 0,
+      "priceDrops": 0,
+      "providersConfigured": 0,
+      "providerErrors": []
+    },
     {
       "at": "2026-12-13T04:00:32Z",
       "status": "verified_catalog_only",
