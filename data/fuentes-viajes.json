@@ -1,10 +1,10 @@
 {
   "catalogoEstatal": {
     "estado": "ok",
-    "paginaHistoricaDesde": 85,
-    "paginas": 19,
-    "proximaPagina": null,
-    "topeAlcanzado": false
+    "paginaHistoricaDesde": 5,
+    "paginas": 25,
+    "proximaPagina": 25,
+    "topeAlcanzado": true
   },
   "fuentes": [
     {
