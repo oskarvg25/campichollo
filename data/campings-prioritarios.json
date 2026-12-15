@@ -15,7 +15,8 @@
     },
     "Euskadi": {
       "source": "https://opendata.euskadi.eus/catalogo/-/campings-de-euskadi/",
-      "status": "ok"
+      "status": "error",
+      "type": "URLError"
     }
   },
   "campingsByRegion": {
