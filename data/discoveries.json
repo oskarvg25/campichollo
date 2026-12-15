@@ -6,7 +6,7 @@
       "url": "https://hirukide.com/feed/",
       "status": "ok",
       "validators": {
-        "Last-Modified": "Wed, 02 Dec 2026 11:48:56 GMT"
+        "Last-Modified": "Mon, 14 Dec 2026 13:17:05 GMT"
       }
     },
     "camping-la-pineda": {
@@ -14,8 +14,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"14793c90b4a833068a1de71587940372\"",
-        "Last-Modified": "Mon, 14 Dec 2026 09:37:13 GMT"
+        "ETag": "\"50b8968956e56bc7b654879995f145f7\"",
+        "Last-Modified": "Mon, 14 Dec 2026 18:19:55 GMT"
       }
     },
     "campings-cv": {
@@ -39,8 +39,9 @@
     "turismo-asturias": {
       "name": "Turismo Asturias",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
-      "status": "ok",
-      "validators": {}
+      "status": "error",
+      "validators": {},
+      "reason": "TimeoutError"
     }
   },
   "discoveries": [
@@ -117,6 +118,7 @@
       "url": "https://hirukide.com/mas-vales-de-eroski-club-tambien-para-las-familias-con-4-hijos-as/",
       "publishedAt": "2026-11-27T15:29:41Z",
       "status": "pendiente_de_verificar",
+      "signal": null,
       "detectedAt": "2026-12-09T09:19:44Z"
     },
     {
