@@ -6,7 +6,7 @@
       "url": "https://hirukide.com/feed/",
       "status": "ok",
       "validators": {
-        "Last-Modified": "Tue, 15 Dec 2026 12:29:02 GMT"
+        "Last-Modified": "Wed, 16 Dec 2026 09:35:28 GMT"
       }
     },
     "camping-la-pineda": {
@@ -32,16 +32,15 @@
       "url": "https://www.fanucova.org/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"a7d01f7850637d0db30c7524b3e59760\"",
-        "Last-Modified": "Fri, 11 Dec 2026 13:24:58 GMT"
+        "ETag": "\"aef5f9a988eb646e288297603138e24b\"",
+        "Last-Modified": "Wed, 16 Dec 2026 13:05:58 GMT"
       }
     },
     "turismo-asturias": {
       "name": "Turismo Asturias",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
-      "status": "error",
-      "validators": {},
-      "reason": "TimeoutError"
+      "status": "ok",
+      "validators": {}
     }
   },
   "discoveries": [
