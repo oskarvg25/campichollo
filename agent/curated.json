@@ -215,6 +215,25 @@
       "category": "camping",
       "familyDiscount": false,
       "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "la-pineda-navidad-2027",
+      "title": "Promo de Navidad 2027: hasta el 28 %",
+      "camping": "Camping La Pineda de Salou · Vila-seca",
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "stars": 3,
+      "registrationId": "KT-000085",
+      "starsEvidence": "https://analisi.transparenciacatalunya.cat/Turisme/Establiments-d-allotjament-tur-stic-inscrits-al-Re/t2h3-cgys",
+      "capacity": 5,
+      "url": "https://campinglapineda.com/promo-de-navidad-camping-y-alojamiento-en-tarragona/",
+      "capacityEvidence": "https://campinglapineda.com/alojamientos/bungalows/",
+      "source": "Camping La Pineda de Salou",
+      "expiresAt": "2026-12-25T22:59:59Z",
+      "description": "Reserva web confirmada antes del 26/12/2026, no acumulable. Estancias abril, mayo, junio, septiembre y Semana Santa: 18% (3-4 noches), 23% (5-7), 28% (8, 9 o 14); julio/agosto: 17%, 22% y 28% respectivamente. Hay bungalows de cinco plazas; comprobar edades y disponibilidad. No es una cotización total.",
+      "category": "camping",
+      "familyDiscount": false,
+      "verifiedAt": "2026-12-18"
     }
   ],
   "partners": [

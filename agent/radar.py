@@ -23,7 +23,8 @@ SOURCES = {k: (name, url) for k, (name, url, _) in FEEDS.items()}
 LIMIT = 1024 * 1024
 AGE = timedelta(days=45)
 PRUNE = timedelta(days=180)
-DEAL = re.compile(r"\b(?:ofertas?|promociones?|descuentos?|ventajas? exclusivas?|convenios?|vales? (?:de|descuento)|hirubonos?|hirudendas?|precio (?:especial|reducido))\b")
+PARSER_VERSION = 2
+DEAL = re.compile(r"\b(?:ofertas?|promos?|promociones?|descuentos?|ventajas? exclusivas?|convenios?|vales? (?:de|descuento)|hirubonos?|hirudendas?|precio (?:especial|reducido))\b")
 
 CONCRETE = re.compile(r"(?:[1-9]\d?(?:[,.]\d+)?\s*%\s*(?:de\s*)?(?:dto|descuento)|descuento\s+(?:de\s+)?(?:hasta\s+)?[1-9]\d?\s*%|[1-9]\d*\s*(?:€|euros?)\s+(?:(?:adicionales|extra)\s+)?(?:en|de)\s+(?:vales?|descuentos?)|\bvales?\s+(?:por valor )?de\s+[1-9]\d*\s*(?:€|euros?))")
 CAMPING = re.compile(r"\b(?:camping|campings|bungalows?|glamping|autocaravanas?|mobile homes?|mobil homes?)\b")
@@ -119,7 +120,7 @@ def alert_signal(cue, label):
     if not CONCRETE.search(cue) or not TOPICS.search(cue) or CAMPING.search(cue) or LIMITED_OR_CLOSED.search(cue):
         return None
     category = "hotel" if re.search(r"\bhoteles?\b", cue) else "vuelo" if re.search(r"\b(?:vuelos?|avion)\b", cue) else "otros"
-    region = "Asturias" if label == "Turismo Asturias" else ""
+    region = "Asturias" if label in ("Turismo Asturias", "Turismo Asturias - Escapadas") else ""
     province = region
     for term, dest in (("bizkaia", ("Euskadi", "Bizkaia")), ("gipuzkoa", ("Euskadi", "Gipuzkoa")),
                        ("tarragona", ("Cataluña", "Tarragona")), ("salou", ("Cataluña", "Tarragona")),
@@ -145,13 +146,14 @@ def scan(path, now, fetcher=fetch, new_file=None):
         key, source = item
         prev = state.get(key, {})
         try:
-            payload, validators = fetcher(source[1], prev.get("validators", {}))
+            payload, validators = fetcher(source[1], prev.get("validators", {}) if old.get("parserVersion") == PARSER_VERSION else {})
             camp = priority_by_id.get("KT-000085", {}) if key == "camping-la-pineda" else None
             rows = parse(payload, source, now, camping=camp) if payload is not None else {}
             return key, {"name": source[0], "url": source[1], "status": "ok", "validators": validators}, rows
         except (OSError, ValueError, ET.ParseError) as error:
             reason = f"HTTP {error.code}" if isinstance(error, HTTPError) else type(error).__name__
-            return key, {**prev, "name": source[0], "url": source[1], "status": "error", "reason": reason}, {}
+            return key, {**prev, "name": source[0], "url": source[1], "status": "error", "reason": reason,
+                         "validators": prev.get("validators", {}) if old.get("parserVersion") == PARSER_VERSION else {}}, {}
 
     new_state = {}
     new = []
@@ -169,7 +171,7 @@ def scan(path, now, fetcher=fetch, new_file=None):
                 archive[key] = created
                 if fresh and row["signal"] and utc(row["publishedAt"]) >= now - timedelta(hours=48):
                     new.append(created)
-    rev = {"version": 1, "sources": new_state, "discoveries": sorted(archive.values(), key=lambda d: (d.get("stars", 0), d["detectedAt"], d["id"]), reverse=True)}
+    rev = {"version": 1, "parserVersion": PARSER_VERSION, "sources": new_state, "discoveries": sorted(archive.values(), key=lambda d: (d.get("stars", 0), d["detectedAt"], d["id"]), reverse=True)}
     if rev != old:
         write(path, rev)
     if new_file:
