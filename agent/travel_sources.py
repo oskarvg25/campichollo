@@ -73,6 +73,7 @@ FEEDS = {
     "campings-cv": ("Federación de Campings de la Comunitat Valenciana", "https://www.campingscomunidadvalenciana.es/feed/", "Comunitat Valenciana"),
     "fanucova": ("FANUCOVA", "https://www.fanucova.org/feed/", "Comunitat Valenciana"),
     "turismo-asturias": ("Turismo Asturias", "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss", "Asturias"),
+    "turismo-asturias-escapadas": ("Turismo Asturias - Escapadas", "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/N4BJvXMWXua9/rss", "Asturias"),
 }
 
 
