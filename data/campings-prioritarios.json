@@ -3,7 +3,8 @@
   "sources": {
     "Cataluña": {
       "source": "https://analisi.transparenciacatalunya.cat/Turisme/Establiments-d-allotjament-tur-stic-inscrits-al-Re/t2h3-cgys",
-      "status": "ok"
+      "status": "error",
+      "type": "HTTPError"
     },
     "Navarra": {
       "source": "https://datos.gob.es/es/catalogo/a15002917-campamentos-de-turismo-campings-en-activo-del-registro-de-turismo-de-navarra1",
