@@ -15,8 +15,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"50b8968956e56bc7b654879995f145f7\"",
-        "Last-Modified": "Mon, 14 Dec 2026 18:19:55 GMT"
+        "ETag": "\"d36e9621060443253432f67ce81446d3\"",
+        "Last-Modified": "Fri, 18 Dec 2026 11:00:41 GMT"
       }
     },
     "campings-cv": {
@@ -33,25 +33,40 @@
       "url": "https://www.fanucova.org/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"7994200ba7047f4f73c097e9290e24ee\"",
-        "Last-Modified": "Thu, 17 Dec 2026 16:39:03 GMT"
+        "ETag": "\"722de41e39cc19fdcb375a09471d667f\"",
+        "Last-Modified": "Fri, 18 Dec 2026 12:56:46 GMT"
       }
     },
     "turismo-asturias": {
       "name": "Turismo Asturias",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
-      "status": "ok",
-      "validators": {}
+      "status": "error",
+      "validators": {},
+      "reason": "URLError"
     },
     "turismo-asturias-escapadas": {
       "name": "Turismo Asturias - Escapadas",
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/N4BJvXMWXua9/rss",
       "status": "error",
-      "reason": "TimeoutError",
+      "reason": "URLError",
       "validators": {}
     }
   },
   "discoveries": [
+    {
+      "id": "55f1db2361b210c2bc72",
+      "source": "Camping La Pineda de Salou",
+      "title": "Promo para JOVENES de 20 a 30 años; Acampar o alojarse en La Pineda platja, Costa Dorada, Tarragona",
+      "url": "https://campinglapineda.com/camping-en-tarragona-tarifa-especial-para-jovenes-de-20-a-30-anos/",
+      "publishedAt": "2026-12-10T11:29:26Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-18T15:37:35Z",
+      "stars": 3,
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "registrationId": "KT-000085"
+    },
     {
       "id": "605cca5878a67f38c3f5",
       "source": "Camping La Pineda de Salou",
@@ -109,6 +124,20 @@
       "registrationId": "KT-000085"
     },
     {
+      "id": "4544332f1c2fbcf6c01c",
+      "source": "Camping La Pineda de Salou",
+      "title": "Descuentos Early Booking 2027 en reservas anticipadas para estancias en parcelas, mobil homes & bungalows",
+      "url": "https://campinglapineda.com/descuentos-early-booking-2027-para-reservas-anticipadas-de-parcelas-camping-mobil-homes-en-tarragona/",
+      "publishedAt": "2026-11-06T06:10:17Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-09T09:28:47Z",
+      "stars": 3,
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "registrationId": "KT-000085"
+    },
+    {
       "id": "1f5328b5d807153fd4d8",
       "source": "Camping La Pineda de Salou",
       "title": "Descuento en parcela para titulares Familia Numerosa España o tarjeta Pincamp/Acsi",
@@ -121,16 +150,6 @@
       "region": "Cataluña",
       "province": "Tarragona",
       "registrationId": "KT-000085"
-    },
-    {
-      "id": "4544332f1c2fbcf6c01c",
-      "source": "Camping La Pineda de Salou",
-      "title": "Descuentos Early Booking 2027 en reservas anticipadas para estancias en parcelas, mobil homes & bungalows",
-      "url": "https://campinglapineda.com/descuentos-early-booking-2027-para-reservas-anticipadas-de-parcelas-camping-mobil-homes-en-tarragona/",
-      "publishedAt": "2026-12-06T06:10:17Z",
-      "status": "pendiente_de_verificar",
-      "signal": null,
-      "detectedAt": "2026-12-09T09:28:47Z"
     },
     {
       "id": "d8912240b0b8a8f9f051",
