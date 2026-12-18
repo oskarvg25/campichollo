@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "parserVersion": 2,
   "sources": {
     "hirukide": {
       "name": "Hirukide",
@@ -41,10 +42,31 @@
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
       "status": "error",
       "validators": {},
-      "reason": "ConnectionResetError"
+      "reason": "TimeoutError"
+    },
+    "turismo-asturias-escapadas": {
+      "name": "Turismo Asturias - Escapadas",
+      "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/N4BJvXMWXua9/rss",
+      "status": "error",
+      "reason": "TimeoutError",
+      "validators": {}
     }
   },
   "discoveries": [
+    {
+      "id": "605cca5878a67f38c3f5",
+      "source": "Camping La Pineda de Salou",
+      "title": "Promo de Navidad para reservas anticipadas 2027, hasta -28% en parcelas, mobil homes & bungalows",
+      "url": "https://campinglapineda.com/promo-de-navidad-camping-y-alojamiento-en-tarragona/",
+      "publishedAt": "2026-12-10T17:55:23Z",
+      "status": "pendiente_de_verificar",
+      "signal": null,
+      "detectedAt": "2026-12-18T08:45:02Z",
+      "stars": 3,
+      "region": "Cataluña",
+      "province": "Tarragona",
+      "registrationId": "KT-000085"
+    },
     {
       "id": "65e97e4cbcce1082415b",
       "source": "Camping La Pineda de Salou",
