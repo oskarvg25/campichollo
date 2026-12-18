@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T08:20:49Z",
+  "generatedAt": "2026-12-18T08:46:27Z",
   "reports": {
-    "totalDiscovered": 14,
-    "observations": 15,
-    "runs": 28,
-    "activeOffers": 12,
+    "totalDiscovered": 15,
+    "observations": 16,
+    "runs": 29,
+    "activeOffers": 13,
     "byProvince": [
       {
         "province": "Alicante",
@@ -29,7 +29,7 @@
       },
       {
         "province": "Tarragona",
-        "count": 1
+        "count": 2
       },
       {
         "province": "Toda España",
@@ -37,13 +37,18 @@
       }
     ],
     "lastRun": {
-      "at": "2026-12-18T08:20:49Z",
-      "status": "verified_catalog_only",
-      "activeOffers": 12,
-      "newOffers": 0,
+      "at": "2026-12-18T08:46:27Z",
+      "status": "partial_error",
+      "activeOffers": 13,
+      "newOffers": 1,
       "priceDrops": 0,
       "providersConfigured": 0,
-      "providerErrors": []
+      "providerErrors": [
+        {
+          "id": "opendata-euskadi",
+          "error": "URLError"
+        }
+      ]
     },
     "directory": {
       "source": "Open Data Euskadi · Gobierno Vasco",
@@ -68,6 +73,28 @@
   },
   "offers": [
     {
+      "id": "la-pineda-navidad-2027",
+      "title": "Promo de Navidad 2027: hasta el 28 %",
+      "camping": "Camping La Pineda de Salou · Vila-seca",
+      "province": "Tarragona",
+      "region": "Cataluña",
+      "source": "Camping La Pineda de Salou",
+      "url": "https://campinglapineda.com/promo-de-navidad-camping-y-alojamiento-en-tarragona/",
+      "capacityEvidence": "https://campinglapineda.com/alojamientos/bungalows/",
+      "description": "Reserva web confirmada antes del 26/12/2026, no acumulable. Estancias abril, mayo, junio, septiembre y Semana Santa: 18% (3-4 noches), 23% (5-7), 28% (8, 9 o 14); julio/agosto: 17%, 22% y 28% respectivamente. Hay bungalows de cinco plazas; comprobar edades y disponibilidad. No es una cotización total.",
+      "expiresAt": "2026-12-25T22:59:59Z",
+      "verifiedAt": "2026-12-18",
+      "category": "camping",
+      "capacity": 5,
+      "familyDiscount": false,
+      "stars": 3,
+      "starsEvidence": "https://analisi.transparenciacatalunya.cat/Turisme/Establiments-d-allotjament-tur-stic-inscrits-al-Re/t2h3-cgys",
+      "registrationId": "KT-000085",
+      "firstSeen": "2026-12-18T08:46:27Z",
+      "lastSeen": "2026-12-18T08:46:27Z",
+      "active": true
+    },
+    {
       "id": "alannia-costa-blanca-anticipada-2027",
       "title": "Hasta el 10 % por reserva anticipada · 5 estrellas",
       "camping": "Alannia Costa Blanca · Crevillent",
@@ -75,10 +102,10 @@
       "region": "Comunitat Valenciana",
       "source": "Alannia Resorts",
       "url": "https://promo.alanniaresorts.com/alannia-venta-anticipada",
-      "verifiedAt": "2026-12-09",
       "capacityEvidence": "https://alanniaresorts.com/es/resorts/alannia-costa-blanca/cabanas/",
-      "description": "Hasta el 10 % en cabañas para 4 a 6 noches en periodos seleccionados de 2027. Nueva reserva, plazas limitadas. Hay cabañas de cinco plazas. No es una cotización por fechas.",
       "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "Hasta el 10 % en cabañas para 4 a 6 noches en periodos seleccionados de 2027. Nueva reserva, plazas limitadas. Hay cabañas de cinco plazas. No es una cotización por fechas.",
+      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": false,
@@ -97,10 +124,10 @@
       "region": "Comunitat Valenciana",
       "source": "Alannia Resorts",
       "url": "https://promo.alanniaresorts.com/alannia-venta-anticipada",
-      "verifiedAt": "2026-12-09",
       "capacityEvidence": "https://alanniaresorts.com/es/resorts/alannia-guardamar/cabanas",
-      "description": "Hasta el 10 % en 4 a 6 noches en fechas seleccionadas de 2027. Sujeto a disponibilidad y solo para nuevas reservas. Hay cabañas de cinco plazas. Consulta periodos y el precio total en la web.",
       "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "Hasta el 10 % en 4 a 6 noches en fechas seleccionadas de 2027. Sujeto a disponibilidad y solo para nuevas reservas. Hay cabañas de cinco plazas. Consulta periodos y el precio total en la web.",
+      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": false,
@@ -119,10 +146,10 @@
       "region": "Cataluña",
       "source": "Camping La Pineda de Salou",
       "url": "https://campinglapineda.com/descuentos-early-booking-2027-para-reservas-anticipadas-de-parcelas-camping-mobil-homes-en-tarragona/",
-      "verifiedAt": "2026-12-09",
       "capacityEvidence": "https://campinglapineda.com/alojamientos/bungalows/",
-      "expiresAt": "2026-12-11T22:59:59Z",
       "description": "Promoción para reservas web confirmadas antes del 12 de diciembre de 2026. Rebaja del 11 % al 20 % según temporada y duración. Hay bungalows de cinco plazas. No implica un precio total ni garantiza disponibilidad.",
+      "expiresAt": "2026-12-11T22:59:59Z",
+      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": false,
@@ -141,10 +168,10 @@
       "region": "Cataluña",
       "source": "Hirukide",
       "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=15",
-      "verifiedAt": "2026-12-09",
       "capacityEvidence": "https://www.stelrodadebera.com/es/bungalow-stel-6-ac/",
-      "description": "Convenio de la guía Hirukide 2026 para socios: no aplica en agosto y solo cubre un alojamiento. Hay un bungalow apto para cinco. Consulta disponibilidad y confirma la aplicación del convenio.",
       "reviewBy": "2026-12-31T22:59:59Z",
+      "description": "Convenio de la guía Hirukide 2026 para socios: no aplica en agosto y solo cubre un alojamiento. Hay un bungalow apto para cinco. Consulta disponibilidad y confirma la aplicación del convenio.",
+      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -163,10 +190,10 @@
       "region": "Euskadi",
       "source": "Hirukide",
       "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=16",
-      "verifiedAt": "2026-12-09",
       "capacityEvidence": "https://www.campingzumaia.com/bungalows/id5-basusta.html",
-      "description": "La guía 2026 anuncia el descuento para socios de Hirukide en bungalows y parcelas. El bungalow Basusta admite cinco. Confirma la vigencia del convenio y las fechas con el camping.",
       "reviewBy": "2026-12-31T22:59:59Z",
+      "description": "La guía 2026 anuncia el descuento para socios de Hirukide en bungalows y parcelas. El bungalow Basusta admite cinco. Confirma la vigencia del convenio y las fechas con el camping.",
+      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -182,9 +209,9 @@
       "region": "España",
       "source": "Renfe",
       "url": "https://www.renfe.com/es/es/viajar/prepara-tu-viaje/descuentos/familia-numerosa",
-      "verifiedAt": "2026-12-09",
-      "description": "Bonificación por título de familia numerosa: 20 % para categoría general y 50 % para especial. Renfe excluye el AVE internacional España–Francia. No es un precio observado ni confirma plazas.",
       "reviewBy": "2027-01-09T22:59:59Z",
+      "description": "Bonificación por título de familia numerosa: 20 % para categoría general y 50 % para especial. Renfe excluye el AVE internacional España–Francia. No es un precio observado ni confirma plazas.",
+      "verifiedAt": "2026-12-09",
       "category": "otros",
       "familyDiscount": true,
       "firstSeen": "2026-12-09T09:21:36Z",
@@ -199,10 +226,10 @@
       "region": "Comunitat Valenciana",
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/inicio.html?noresponsive=1",
-      "verifiedAt": "2026-12-08",
       "capacityEvidence": "https://www.campingaltomira.com/alojamientos.html",
-      "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
       "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -218,9 +245,9 @@
       "region": "Comunitat Valenciana",
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/alojamientos.html",
-      "verifiedAt": "2026-12-08",
-      "description": "Bungalows Espadán de seis plazas. Estancia de siete noches o más, durante todo el año, no acumulable con otras promociones. Consulta disponibilidad y acreditación al reservar.",
       "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "Bungalows Espadán de seis plazas. Estancia de siete noches o más, durante todo el año, no acumulable con otras promociones. Consulta disponibilidad y acreditación al reservar.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -236,10 +263,10 @@
       "region": "Castilla-La Mancha",
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
-      "verifiedAt": "2026-12-08",
       "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
-      "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
       "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -255,10 +282,10 @@
       "region": "Castilla-La Mancha",
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
-      "verifiedAt": "2026-12-08",
       "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
-      "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
       "reviewBy": "2027-01-08T22:59:59Z",
+      "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -274,9 +301,9 @@
       "region": "España",
       "source": "Iberia · condiciones oficiales",
       "url": "https://agencias.iberia.com/es-es/informacion-viaje/viajeros/familias-externa-numerosas/",
-      "verifiedAt": "2026-12-08",
-      "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas.",
       "reviewBy": "2027-02-08T22:59:59Z",
+      "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas.",
+      "verifiedAt": "2026-12-08",
       "category": "vuelo",
       "familyDiscount": true,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -291,10 +318,10 @@
       "region": "Euskadi",
       "source": "Hirukide · Guía 2026 / Turismo Euskadi",
       "url": "https://hirukide.com/wp-content/uploads/2026/01/guia-dtos2026-v2-paraweb.pdf#page=16",
-      "verifiedAt": "2026-12-08",
       "capacityEvidence": "https://www.euskadi.eus/es/alojamientos/camping-leagi/web01-ejeduki/es/",
-      "expiresAt": "2026-10-31T22:59:59Z",
       "description": "Acuerdo publicado en la guía 2026: 10 % en temporada baja con al menos dos noches. Cerró la temporada el 31 de octubre; no se ha verificado el acuerdo de 2027.",
+      "expiresAt": "2026-10-31T22:59:59Z",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -310,9 +337,9 @@
       "region": "Euskadi",
       "source": "Paradores",
       "url": "https://paradores.es/es/reservas/ofertas/788/338",
-      "verifiedAt": "2026-12-08",
-      "expiresAt": "2027-12-29T22:59:59Z",
       "description": "Oferta limitada. Este parador es una excepción a la media pensión: exige alojamiento y desayuno, con un mínimo de dos noches. No confirma ocupación de cinco personas en una habitación.",
+      "expiresAt": "2027-12-29T22:59:59Z",
+      "verifiedAt": "2026-12-08",
       "category": "hotel",
       "familyDiscount": false,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -327,10 +354,10 @@
       "region": "Aragón",
       "source": "Camping Peña Montañesa",
       "url": "https://www.penamontanesa.com/ofertas/familias-monoparentales-numerosas/",
-      "verifiedAt": "2026-12-08",
       "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
-      "expiresAt": "2026-12-31T22:59:59Z",
       "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
+      "expiresAt": "2026-12-31T22:59:59Z",
+      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -351,7 +378,7 @@
       "expiresAt": "2027-01-31T22:59:59Z",
       "description": "Los vales de la campaña pueden canjearse en establecimientos de Euskadi, con las tarjetas EROSKI Club y Hirukide. Consulta cada cupón y sus condiciones.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-18T08:20:49Z",
+      "lastSeen": "2026-12-18T08:46:27Z",
       "active": true
     },
     {
@@ -365,7 +392,7 @@
       "description": "La guía 2026 publica 3 céntimos por litro con la tarjeta correspondiente. Incluye estaciones de Berriz, Gordexola y Ortuella; solicita las instrucciones a Hirukide.",
       "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-18T08:20:49Z",
+      "lastSeen": "2026-12-18T08:46:27Z",
       "active": true
     },
     {
@@ -379,7 +406,7 @@
       "description": "La guía autonómica 2026 lista un 10 % salvo productos que ya estén en oferta. Comprueba las condiciones en el local antes del pedido.",
       "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-18T08:20:49Z",
+      "lastSeen": "2026-12-18T08:46:27Z",
       "active": true
     },
     {
@@ -393,11 +420,21 @@
       "expiresAt": "2026-12-16T22:59:59Z",
       "description": "Cine familiar del 19 de diciembre en Portugalete. Tres euros por persona, máximo 15 por familia; inscripción hasta el 16 de diciembre, sujeta a plazas.",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-18T08:20:49Z",
+      "lastSeen": "2026-12-18T08:46:27Z",
       "active": false
     }
   ],
   "events": [
+    {
+      "id": "00b27aa7e8596cb73ea5",
+      "offerId": "la-pineda-navidad-2027",
+      "type": "new",
+      "date": "2026-12-18T08:46:27Z",
+      "province": "Tarragona",
+      "region": "Cataluña",
+      "title": "Promo de Navidad 2027: hasta el 28 %",
+      "category": "camping"
+    },
     {
       "id": "79b43902dfa5adec3712",
       "offerId": "alannia-costa-blanca-anticipada-2027",
@@ -530,6 +567,20 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-18T08:46:27Z",
+      "status": "partial_error",
+      "activeOffers": 13,
+      "newOffers": 1,
+      "priceDrops": 0,
+      "providersConfigured": 0,
+      "providerErrors": [
+        {
+          "id": "opendata-euskadi",
+          "error": "URLError"
+        }
+      ]
+    },
     {
       "at": "2026-12-18T08:20:49Z",
       "status": "verified_catalog_only",
