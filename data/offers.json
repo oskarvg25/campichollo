@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T08:46:27Z",
+  "generatedAt": "2026-12-18T15:10:28Z",
   "reports": {
     "totalDiscovered": 15,
     "observations": 16,
-    "runs": 29,
+    "runs": 30,
     "activeOffers": 13,
     "byProvince": [
       {
@@ -37,18 +37,13 @@
       }
     ],
     "lastRun": {
-      "at": "2026-12-18T08:46:27Z",
-      "status": "partial_error",
+      "at": "2026-12-18T15:10:28Z",
+      "status": "verified_catalog_only",
       "activeOffers": 13,
-      "newOffers": 1,
+      "newOffers": 0,
       "priceDrops": 0,
       "providersConfigured": 0,
-      "providerErrors": [
-        {
-          "id": "opendata-euskadi",
-          "error": "URLError"
-        }
-      ]
+      "providerErrors": []
     },
     "directory": {
       "source": "Open Data Euskadi · Gobierno Vasco",
@@ -68,7 +63,7 @@
           "count": 16
         }
       ],
-      "fetchedAt": "2026-12-18T08:20:49Z"
+      "fetchedAt": "2026-12-18T15:10:28Z"
     }
   },
   "offers": [
@@ -80,10 +75,10 @@
       "region": "Euskadi",
       "source": "Hirukide",
       "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=16",
+      "verifiedAt": "2026-12-09",
+      "description": "La guía 2026 anuncia el descuento para socios de Hirukide en bungalows y parcelas. El bungalow Basusta admite cinco. Confirma la vigencia del convenio y las fechas con el camping.",
       "capacityEvidence": "https://www.campingzumaia.com/bungalows/id5-basusta.html",
       "reviewBy": "2026-12-31T22:59:59Z",
-      "description": "La guía 2026 anuncia el descuento para socios de Hirukide en bungalows y parcelas. El bungalow Basusta admite cinco. Confirma la vigencia del convenio y las fechas con el camping.",
-      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -98,9 +93,9 @@
       "region": "Euskadi",
       "source": "Paradores",
       "url": "https://paradores.es/es/reservas/ofertas/788/338",
-      "description": "Oferta limitada. Este parador es una excepción a la media pensión: exige alojamiento y desayuno, con un mínimo de dos noches. No confirma ocupación de cinco personas en una habitación.",
-      "expiresAt": "2027-12-29T22:59:59Z",
       "verifiedAt": "2026-12-08",
+      "expiresAt": "2027-12-29T22:59:59Z",
+      "description": "Oferta limitada. Este parador es una excepción a la media pensión: exige alojamiento y desayuno, con un mínimo de dos noches. No confirma ocupación de cinco personas en una habitación.",
       "category": "hotel",
       "familyDiscount": false,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -114,10 +109,10 @@
       "region": "Comunitat Valenciana",
       "source": "Alannia Resorts",
       "url": "https://promo.alanniaresorts.com/alannia-venta-anticipada",
+      "verifiedAt": "2026-12-09",
+      "description": "Hasta el 10 % en cabañas para 4 a 6 noches en periodos seleccionados de 2027. Nueva reserva, plazas limitadas. Hay cabañas de cinco plazas. No es una cotización por fechas.",
       "capacityEvidence": "https://alanniaresorts.com/es/resorts/alannia-costa-blanca/cabanas/",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "description": "Hasta el 10 % en cabañas para 4 a 6 noches en periodos seleccionados de 2027. Nueva reserva, plazas limitadas. Hay cabañas de cinco plazas. No es una cotización por fechas.",
-      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": false,
@@ -135,10 +130,10 @@
       "region": "Comunitat Valenciana",
       "source": "Alannia Resorts",
       "url": "https://promo.alanniaresorts.com/alannia-venta-anticipada",
+      "verifiedAt": "2026-12-09",
+      "description": "Hasta el 10 % en 4 a 6 noches en fechas seleccionadas de 2027. Sujeto a disponibilidad y solo para nuevas reservas. Hay cabañas de cinco plazas. Consulta periodos y el precio total en la web.",
       "capacityEvidence": "https://alanniaresorts.com/es/resorts/alannia-guardamar/cabanas",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "description": "Hasta el 10 % en 4 a 6 noches en fechas seleccionadas de 2027. Sujeto a disponibilidad y solo para nuevas reservas. Hay cabañas de cinco plazas. Consulta periodos y el precio total en la web.",
-      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": false,
@@ -156,10 +151,10 @@
       "region": "Cataluña",
       "source": "Hirukide",
       "url": "https://hirukide.com/wp-content/uploads/2026/02/guia-dtos2026-v3-paraweb-ok.pdf#page=15",
+      "verifiedAt": "2026-12-09",
+      "description": "Convenio de la guía Hirukide 2026 para socios: no aplica en agosto y solo cubre un alojamiento. Hay un bungalow apto para cinco. Consulta disponibilidad y confirma la aplicación del convenio.",
       "capacityEvidence": "https://www.stelrodadebera.com/es/bungalow-stel-6-ac/",
       "reviewBy": "2026-12-31T22:59:59Z",
-      "description": "Convenio de la guía Hirukide 2026 para socios: no aplica en agosto y solo cubre un alojamiento. Hay un bungalow apto para cinco. Consulta disponibilidad y confirma la aplicación del convenio.",
-      "verifiedAt": "2026-12-09",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -177,10 +172,10 @@
       "region": "Cataluña",
       "source": "Camping La Pineda de Salou",
       "url": "https://campinglapineda.com/promo-de-navidad-camping-y-alojamiento-en-tarragona/",
-      "capacityEvidence": "https://campinglapineda.com/alojamientos/bungalows/",
-      "description": "Reserva web confirmada antes del 26/12/2026, no acumulable. Estancias abril, mayo, junio, septiembre y Semana Santa: 18% (3-4 noches), 23% (5-7), 28% (8, 9 o 14); julio/agosto: 17%, 22% y 28% respectivamente. Hay bungalows de cinco plazas; comprobar edades y disponibilidad. No es una cotización total.",
-      "expiresAt": "2026-12-25T22:59:59Z",
       "verifiedAt": "2026-12-18",
+      "expiresAt": "2026-12-25T22:59:59Z",
+      "description": "Reserva web confirmada antes del 26/12/2026, no acumulable. Estancias abril, mayo, junio, septiembre y Semana Santa: 18% (3-4 noches), 23% (5-7), 28% (8, 9 o 14); julio/agosto: 17%, 22% y 28% respectivamente. Hay bungalows de cinco plazas; comprobar edades y disponibilidad. No es una cotización total.",
+      "capacityEvidence": "https://campinglapineda.com/alojamientos/bungalows/",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": false,
@@ -198,10 +193,10 @@
       "region": "Comunitat Valenciana",
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/inicio.html?noresponsive=1",
+      "verifiedAt": "2026-12-08",
+      "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
       "capacityEvidence": "https://www.campingaltomira.com/alojamientos.html",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "description": "En bungalows y otros alojamientos, con siete noches como mínimo. La promoción publicada escala según antelación: 6 % desde 60 días, 9 % desde 90 y 12 % desde 120. Los bungalows Espadán admiten hasta seis personas.",
-      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -216,9 +211,9 @@
       "region": "Comunitat Valenciana",
       "source": "Camping Altomira",
       "url": "https://www.campingaltomira.com/alojamientos.html",
-      "reviewBy": "2027-01-08T22:59:59Z",
-      "description": "Bungalows Espadán de seis plazas. Estancia de siete noches o más, durante todo el año, no acumulable con otras promociones. Consulta disponibilidad y acreditación al reservar.",
       "verifiedAt": "2026-12-08",
+      "description": "Bungalows Espadán de seis plazas. Estancia de siete noches o más, durante todo el año, no acumulable con otras promociones. Consulta disponibilidad y acreditación al reservar.",
+      "reviewBy": "2027-01-08T22:59:59Z",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -233,10 +228,10 @@
       "region": "Castilla-La Mancha",
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
+      "verifiedAt": "2026-12-08",
+      "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
       "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "description": "Bungalow Rocigalgo de seis plazas. Reserva online: 3 % con 30–59 días de antelación, 6 % con 60–89, 9 % con 90–119 y 12 % con 120–300. Consulta el precio y disponibilidad directamente.",
-      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": false,
@@ -251,10 +246,10 @@
       "region": "Castilla-La Mancha",
       "source": "Mirador de Cabañeros",
       "url": "https://www.campingcabaneros.com/camping-con-bungalow.html",
+      "verifiedAt": "2026-12-08",
+      "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
       "capacityEvidence": "https://www.campingcabaneros.com/camping-con-bungalow/bungalow-ROCIGALGO.html",
       "reviewBy": "2027-01-08T22:59:59Z",
-      "description": "Bungalow Rocigalgo de seis plazas. Descuento anunciado todo el año si se alojan todos los miembros del título. Se aplica en recepción al acreditarlo. No en reservas mediante turoperador ni acumulable a descuentos de tarjetas o bonos.",
-      "verifiedAt": "2026-12-08",
       "category": "camping",
       "capacity": 6,
       "familyDiscount": true,
@@ -269,10 +264,10 @@
       "region": "Aragón",
       "source": "Camping Peña Montañesa",
       "url": "https://www.penamontanesa.com/ofertas/familias-monoparentales-numerosas/",
-      "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
-      "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
-      "expiresAt": "2026-12-31T22:59:59Z",
       "verifiedAt": "2026-12-08",
+      "expiresAt": "2026-12-31T22:59:59Z",
+      "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
+      "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -287,9 +282,9 @@
       "region": "España",
       "source": "Iberia · condiciones oficiales",
       "url": "https://agencias.iberia.com/es-es/informacion-viaje/viajeros/familias-externa-numerosas/",
-      "reviewBy": "2027-02-08T22:59:59Z",
-      "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas.",
       "verifiedAt": "2026-12-08",
+      "description": "Beneficio publicado del 5 % en categoría general y 10 % en especial, con acreditación vigente. Es una bonificación general, no una tarifa ni una plaza concreta. Consulta el precio según ruta y fechas.",
+      "reviewBy": "2027-02-08T22:59:59Z",
       "category": "vuelo",
       "familyDiscount": true,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -303,9 +298,9 @@
       "region": "España",
       "source": "Renfe",
       "url": "https://www.renfe.com/es/es/viajar/prepara-tu-viaje/descuentos/familia-numerosa",
-      "reviewBy": "2027-01-09T22:59:59Z",
-      "description": "Bonificación por título de familia numerosa: 20 % para categoría general y 50 % para especial. Renfe excluye el AVE internacional España–Francia. No es un precio observado ni confirma plazas.",
       "verifiedAt": "2026-12-09",
+      "description": "Bonificación por título de familia numerosa: 20 % para categoría general y 50 % para especial. Renfe excluye el AVE internacional España–Francia. No es un precio observado ni confirma plazas.",
+      "reviewBy": "2027-01-09T22:59:59Z",
       "category": "otros",
       "familyDiscount": true,
       "firstSeen": "2026-12-09T09:21:36Z",
@@ -321,10 +316,10 @@
       "region": "Euskadi",
       "association": "Hirukide",
       "url": "https://hirukide.com/actividades/vales-ahorro-eroski-club-2026/",
-      "expiresAt": "2027-01-31T22:59:59Z",
       "description": "Los vales de la campaña pueden canjearse en establecimientos de Euskadi, con las tarjetas EROSKI Club y Hirukide. Consulta cada cupón y sus condiciones.",
+      "expiresAt": "2027-01-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-18T08:46:27Z"
+      "lastSeen": "2026-12-18T15:10:28Z"
     },
     {
       "id": "hirukide-euskadi-lowcost",
@@ -337,7 +332,7 @@
       "description": "La guía 2026 publica 3 céntimos por litro con la tarjeta correspondiente. Incluye estaciones de Berriz, Gordexola y Ortuella; solicita las instrucciones a Hirukide.",
       "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-18T08:46:27Z"
+      "lastSeen": "2026-12-18T15:10:28Z"
     },
     {
       "id": "hirukide-krunch",
@@ -350,7 +345,7 @@
       "description": "La guía autonómica 2026 lista un 10 % salvo productos que ya estén en oferta. Comprueba las condiciones en el local antes del pedido.",
       "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-18T08:46:27Z"
+      "lastSeen": "2026-12-18T15:10:28Z"
     }
   ],
   "events": [
