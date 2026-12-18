@@ -1,10 +1,10 @@
 {
   "catalogoEstatal": {
     "estado": "ok",
-    "paginaHistoricaDesde": 65,
-    "paginas": 25,
-    "proximaPagina": 85,
-    "topeAlcanzado": true
+    "paginaHistoricaDesde": 85,
+    "paginas": 19,
+    "proximaPagina": null,
+    "topeAlcanzado": false
   },
   "fuentes": [
     {
@@ -175,6 +175,22 @@
       "url": "https://datos.gob.es/es/catalogo/a15002917-campamentos-de-turismo-campings-en-activo-del-registro-de-turismo-de-navarra1",
       "zonas": [
         "Navarra"
+      ]
+    },
+    {
+      "acceso": "rss",
+      "adaptador": "radar:turismo-asturias-escapadas",
+      "categorias": [
+        "camping"
+      ],
+      "evidencia": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/N4BJvXMWXua9/rss",
+      "id": "afd6e48eceefae181f92",
+      "integrado": true,
+      "nombre": "Turismo Asturias - Escapadas · RSS",
+      "precioEnDirecto": false,
+      "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/N4BJvXMWXua9/rss",
+      "zonas": [
+        "Asturias"
       ]
     },
     {
@@ -58620,7 +58636,7 @@
     "manual": 118,
     "metadatos_api": 2715,
     "requiere_permiso": 1,
-    "rss": 5
+    "rss": 6
   },
   "version": 1
 }
