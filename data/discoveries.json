@@ -41,7 +41,7 @@
       "url": "https://www.turismoasturias.es/rss-ofertas-y-escapadas/-/asset_publisher/JOzDi2yxrsee/rss",
       "status": "error",
       "validators": {},
-      "reason": "TimeoutError"
+      "reason": "ConnectionResetError"
     }
   },
   "discoveries": [
