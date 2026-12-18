@@ -1,0 +1,21 @@
+name: Pruebas del agente Campichollo
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'agent/**'
+      - '.github/workflows/**'
+      - 'data/fuentes-viajes-base.tsv'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Ejecutar pruebas sin publicar datos ni enviar avisos
+        run: python3 -m unittest discover -s agent -p 'test_*.py'
