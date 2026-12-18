@@ -4,9 +4,9 @@ on:
     branches: [main]
     paths: [.github/workflows/ofertas.yml, agent/curated.json]
   schedule:
-    # Revisar cada media hora en UTC; la franja se calcula en hora peninsular.
-    # Así se recupera una ejecución retrasada sin depender del huso del disparador.
-    - cron: '4,34 * * * *'
+    # Buscar cada diez minutos (GitHub puede retrasar o agrupar ejecuciones).
+    # La franja local limita únicamente el informe de Telegram.
+    - cron: '4,14,24,34,44,54 * * * *'
   workflow_dispatch:
     inputs:
       enlazar_telegram:
@@ -40,6 +40,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Verificar agente
+        run: python3 -m unittest discover -s agent -p 'test_*.py'
+      - name: Actualizar registro oficial de campings prioritarios
+        run: python3 agent/camping_index.py
+      - name: Descargar fuentes habilitadas y actualizar datos
+        run: python3 agent/update.py
+      - name: Guardar catálogo, estadísticas e historial
+        run: |
+          git add data/offers.json data/history.json data/history.sqlite3 data/campings-prioritarios.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar ofertas e historial"
+          git push
       - name: Comprobar si ya se intentó el informe de esta franja
         id: franja
         if: github.event_name == 'schedule'
@@ -65,29 +83,6 @@ jobs:
           fi
           echo "nombre=$marca" >> "$GITHUB_OUTPUT"
           printf '%s\n' "$marca" > "$RUNNER_TEMP/telegram-intento.txt"
-      - name: Descargar repositorio
-        if: github.event_name != 'schedule' || steps.franja.outputs.nombre != ''
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.repository.default_branch }}
-      - name: Verificar agente
-        if: github.event_name != 'schedule' || steps.franja.outputs.nombre != ''
-        run: python3 -m unittest discover -s agent -p 'test_*.py'
-      - name: Actualizar registro oficial de campings prioritarios
-        if: github.event_name != 'schedule' || steps.franja.outputs.nombre != ''
-        run: python3 agent/camping_index.py
-      - name: Descargar fuentes habilitadas y actualizar datos
-        if: github.event_name != 'schedule' || steps.franja.outputs.nombre != ''
-        run: python3 agent/update.py
-      - name: Guardar catálogo, estadísticas e historial
-        if: github.event_name != 'schedule' || steps.franja.outputs.nombre != ''
-        run: |
-          git add data/offers.json data/history.json data/history.sqlite3 data/campings-prioritarios.json
-          git diff --cached --quiet && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Actualizar ofertas e historial"
-          git push
       - name: Registrar intento antes de enviar
         if: github.event_name == 'schedule' && steps.franja.outputs.nombre != ''
         uses: actions/upload-artifact@v4

@@ -9,7 +9,8 @@ import json
 from pathlib import Path
 import re
 import unicodedata
-from urllib.error import HTTPError
+import time
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit, urlunsplit
 from urllib.request import build_opener, Request
 import xml.etree.ElementTree as ET
@@ -43,16 +44,24 @@ def fetch(url, validators):
     for key in ("ETag", "Last-Modified"):
         if validators.get(key):
             headers["If-" + ("None-Match" if key == "ETag" else "Modified-Since")] = validators[key]
-    try:
-        with build_opener(NoRedirect()).open(Request(url, headers=headers), timeout=12) as res:
-            payload = res.read(LIMIT + 1)
-            if len(payload) > LIMIT:
-                raise ValueError("RSS demasiado grande")
-            return payload, {k: res.headers[k][:180] for k in ("ETag", "Last-Modified") if res.headers.get(k)}
-    except HTTPError as exc:
-        if exc.code == 304:
-            return None, validators
-        raise
+    # Reintentos acotados solo para fallos transitorios. No repetir 4xx/429
+    # (respetar las restricciones de la fuente), errores XML ni respuestas 304.
+    for attempt in range(3):
+        try:
+            with build_opener(NoRedirect()).open(Request(url, headers=headers), timeout=12) as res:
+                payload = res.read(LIMIT + 1)
+                if len(payload) > LIMIT:
+                    raise ValueError("RSS demasiado grande")
+                return payload, {k: res.headers[k][:180] for k in ("ETag", "Last-Modified") if res.headers.get(k)}
+        except HTTPError as exc:
+            if exc.code == 304:
+                return None, validators
+            if exc.code not in (500, 502, 503, 504) or attempt == 2:
+                raise
+        except (URLError, TimeoutError, ConnectionError):
+            if attempt == 2:
+                raise
+        time.sleep(2 ** attempt)
 
 
 def parse(payload, source, now, camping=None):
