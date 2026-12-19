@@ -15,8 +15,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"c2255032f9818f2afb1927c9a2217989\"",
-        "Last-Modified": "Fri, 18 Dec 2026 20:36:41 GMT"
+        "ETag": "\"36e355b1bc9b0dd22b26df329831946a\"",
+        "Last-Modified": "Sat, 19 Dec 2026 10:21:07 GMT"
       }
     },
     "campings-cv": {
@@ -56,7 +56,7 @@
     {
       "id": "55f1db2361b210c2bc72",
       "source": "Camping La Pineda de Salou",
-      "title": "Promo para JOVENES de 20 a 30 años; Acampar o alojarse en La Pineda platja, Costa Dorada, Tarragona",
+      "title": "Promo para JOVENES de 20 a 30 años; Acampar o mobil home equipado en La Pineda platja, Costa Dorada, Tarragona",
       "url": "https://campinglapineda.com/camping-en-tarragona-tarifa-especial-para-jovenes-de-20-a-30-anos/",
       "publishedAt": "2026-12-10T11:29:26Z",
       "status": "pendiente_de_verificar",
