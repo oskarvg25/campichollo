@@ -1,9 +1,9 @@
 {
   "catalogoEstatal": {
     "estado": "ok",
-    "paginaHistoricaDesde": 5,
+    "paginaHistoricaDesde": 25,
     "paginas": 25,
-    "proximaPagina": 25,
+    "proximaPagina": 45,
     "topeAlcanzado": true
   },
   "fuentes": [
@@ -7451,7 +7451,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "2d48af734a24dee01df3",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N195473adae7241738f9761e4c2abe3be",
+      "licencia": "https://datos.madrid.es/bnode/N8a4813e303da4525ad9d28034af17bd9",
       "nombre": "Escuelas de español para extranjeros de la ciudad de Madrid (www.esmadrid.com)",
       "precioEnDirecto": false,
       "provincias": [],
@@ -14336,7 +14336,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "5f0ed483cf91669d7720",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N791ec5c7183d4956988a2ef161b20e7b",
+      "licencia": "https://datos.madrid.es/bnode/N3498bbd43b924f778a44ebdb2b7011f6",
       "nombre": "Estudio de satisfacción de personas usuarias del Servicio de Atención al Turismo Extranjero (SATE)",
       "precioEnDirecto": false,
       "provincias": [],
@@ -26105,7 +26105,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "47a1dc903af7846f4285",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/Nb4a2f5c7cdab4de18bd5250c52b87363",
+      "licencia": "https://datos.madrid.es/bnode/Nee4d56c905d040178c732d197cde052a",
       "nombre": "Locales de diversión y entretenimiento con perfil turístico de la ciudad de Madrid (www.esmadrid.com)",
       "precioEnDirecto": false,
       "provincias": [],
@@ -41412,7 +41412,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "046ca899bde4777c0371",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N88a3a2d034034fec81b0a95e1cf4b971",
+      "licencia": "https://datos.madrid.es/bnode/N38d8216e61dc484cbe90506b789b419b",
       "nombre": "Puntos de interés turístico de la ciudad de Madrid. Qué visitar en Madrid (www.esmadrid.com)",
       "precioEnDirecto": false,
       "provincias": [],
