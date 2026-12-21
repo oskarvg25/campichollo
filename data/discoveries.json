@@ -7,7 +7,7 @@
       "url": "https://hirukide.com/feed/",
       "status": "ok",
       "validators": {
-        "Last-Modified": "Mon, 21 Dec 2026 08:24:08 GMT"
+        "Last-Modified": "Mon, 21 Dec 2026 13:09:05 GMT"
       }
     },
     "camping-la-pineda": {
@@ -15,8 +15,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"36e355b1bc9b0dd22b26df329831946a\"",
-        "Last-Modified": "Sat, 19 Dec 2026 10:21:07 GMT"
+        "ETag": "\"451dc4448948f18af3c37d47501cc8b5\"",
+        "Last-Modified": "Mon, 21 Dec 2026 19:25:31 GMT"
       }
     },
     "campings-cv": {
@@ -58,7 +58,7 @@
       "source": "Camping La Pineda de Salou",
       "title": "Promo para JOVENES de 20 a 30 años; Acampar o mobil home equipado en La Pineda platja, Costa Dorada, Tarragona",
       "url": "https://campinglapineda.com/camping-en-tarragona-tarifa-especial-para-jovenes-de-20-a-30-anos/",
-      "publishedAt": "2026-12-10T11:29:26Z",
+      "publishedAt": "2026-12-12T11:29:26Z",
       "status": "pendiente_de_verificar",
       "signal": null,
       "detectedAt": "2026-12-18T15:37:35Z",
@@ -72,7 +72,7 @@
       "source": "Camping La Pineda de Salou",
       "title": "Promo de Navidad para reservas anticipadas 2027, hasta -28% en parcelas, mobil homes & bungalows",
       "url": "https://campinglapineda.com/promo-de-navidad-camping-y-alojamiento-en-tarragona/",
-      "publishedAt": "2026-12-10T17:55:23Z",
+      "publishedAt": "2026-12-16T17:55:23Z",
       "status": "pendiente_de_verificar",
       "signal": null,
       "detectedAt": "2026-12-18T08:45:02Z",
