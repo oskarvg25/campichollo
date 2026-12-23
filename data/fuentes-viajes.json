@@ -1,10 +1,10 @@
 {
   "catalogoEstatal": {
     "estado": "ok",
-    "paginaHistoricaDesde": 65,
-    "paginas": 25,
-    "proximaPagina": 85,
-    "topeAlcanzado": true
+    "paginaHistoricaDesde": 85,
+    "paginas": 19,
+    "proximaPagina": null,
+    "topeAlcanzado": false
   },
   "fuentes": [
     {
@@ -1074,7 +1074,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "6497eaf45151e169f26f",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N5f30da25b4ed48a89bdcf6301b2d14f6",
+      "licencia": "https://datos.madrid.es/bnode/Neb1a1044c2214bcbbc746aaaeb1bc39f",
       "nombre": "Alojamientos de la ciudad de Madrid (www.esmadrid.com)",
       "precioEnDirecto": false,
       "provincias": [],
@@ -7483,7 +7483,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "5a4167465b430afddc1b",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N21a1e284f4b846e7884eb248584f232d",
+      "licencia": "https://datos.madrid.es/bnode/N0ea51b3a37a141728fa37cb03faa8093",
       "nombre": "Espacios relacionados con deporte y turismo de la ciudad de Madrid",
       "precioEnDirecto": false,
       "provincias": [],
@@ -14321,7 +14321,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "c1e64c381114379d6abc",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N0dcda2c6d3d148dfa03bffa8b15c6b79",
+      "licencia": "https://datos.madrid.es/bnode/N82bbd98232084ec3b5e19fa9cb44a027",
       "nombre": "Estudio de satisfacción de los Servicios de Atención al Visitante de Madrid (SAV)",
       "precioEnDirecto": false,
       "provincias": [],
@@ -33451,7 +33451,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "70cff176f54f0b8470a7",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/Nbcaff66c25ac492d9fc1e02e2477593b",
+      "licencia": "https://datos.madrid.es/bnode/N328be991947548ab95dea89de19ab362",
       "nombre": "Oficinas de turismo en Madrid",
       "precioEnDirecto": false,
       "provincias": [],
@@ -33986,6 +33986,23 @@
       "precioEnDirecto": false,
       "provincias": [],
       "url": "https://datos.gob.es/es/catalogo/a16003011-perfil-de-la-industria-turistica-tablas-estadisticas-2024",
+      "zonas": [
+        "Euskadi"
+      ]
+    },
+    {
+      "acceso": "metadatos_api",
+      "categorias": [
+        "viaje"
+      ],
+      "evidencia": "https://datos.gob.es/es/accessible-apidata",
+      "id": "02a4c94455fbb5278ded",
+      "integrado": false,
+      "licencia": null,
+      "nombre": "Perfil de la industria turística. Tablas estadísticas. 2025",
+      "precioEnDirecto": false,
+      "provincias": [],
+      "url": "https://datos.gob.es/es/catalogo/a16003011-perfil-de-la-industria-turistica-tablas-estadisticas-2025",
       "zonas": [
         "Euskadi"
       ]
@@ -41263,7 +41280,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "4d41482c660623523bd4",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N9bd80415ce1448f39247e938bb5e0848",
+      "licencia": "https://datos.madrid.es/bnode/N4979921d2d854b3f913787be862de1e5",
       "nombre": "Puntos de información turística",
       "precioEnDirecto": false,
       "provincias": [],
@@ -42218,7 +42235,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "33feac3589667956cbf3",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N1a1971612d6d44ed92d4067e2b094899",
+      "licencia": "https://datos.madrid.es/bnode/N96a00c7d85e54e9389d52709cd7b4e7a",
       "nombre": "Restaurantes con perfil turístico de la ciudad de Madrid (www.esmadrid.com)",
       "precioEnDirecto": false,
       "provincias": [],
@@ -44493,7 +44510,7 @@
       "evidencia": "https://datos.gob.es/es/accessible-apidata",
       "id": "ff6a0ff318c0cd820431",
       "integrado": false,
-      "licencia": "https://datos.madrid.es/bnode/N0e99a56280694ef5be4e5fc07c2a8185",
+      "licencia": "https://datos.madrid.es/bnode/Nf2e99c9705de483a966a1970ed6cd242",
       "nombre": "Tiendas, comercios y mercados con perfil turístico de la ciudad de Madrid (www.esmadrid.com)",
       "precioEnDirecto": false,
       "provincias": [],
@@ -58634,7 +58651,7 @@
     "api_no_conectada": 1,
     "datos_abiertos": 4,
     "manual": 118,
-    "metadatos_api": 2715,
+    "metadatos_api": 2716,
     "requiere_permiso": 1,
     "rss": 6
   },
