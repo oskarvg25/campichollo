@@ -7,8 +7,7 @@
     },
     "Navarra": {
       "source": "https://datos.gob.es/es/catalogo/a15002917-campamentos-de-turismo-campings-en-activo-del-registro-de-turismo-de-navarra1",
-      "status": "error",
-      "type": "URLError"
+      "status": "ok"
     },
     "Comunitat Valenciana": {
       "source": "https://datos.gob.es/es/catalogo/a10002983-datos-de-turismo-sobre-campings-en-la-comunitat-valenciana",
