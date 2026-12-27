@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:06:24Z",
+  "generatedAt": "2026-12-27T00:50:27Z",
   "reports": {
     "totalDiscovered": 15,
     "observations": 16,
-    "runs": 67,
+    "runs": 68,
     "activeOffers": 12,
     "byProvince": [
       {
@@ -37,18 +37,13 @@
       }
     ],
     "lastRun": {
-      "at": "2026-12-26T21:06:24Z",
-      "status": "partial_error",
+      "at": "2026-12-27T00:50:27Z",
+      "status": "verified_catalog_only",
       "activeOffers": 12,
       "newOffers": 0,
       "priceDrops": 0,
       "providersConfigured": 0,
-      "providerErrors": [
-        {
-          "id": "opendata-euskadi",
-          "error": "URLError"
-        }
-      ]
+      "providerErrors": []
     },
     "directory": {
       "source": "Open Data Euskadi · Gobierno Vasco",
@@ -68,7 +63,7 @@
           "count": 16
         }
       ],
-      "fetchedAt": "2026-12-26T17:37:24Z"
+      "fetchedAt": "2026-12-27T00:50:27Z"
     }
   },
   "offers": [
@@ -98,9 +93,9 @@
       "region": "Euskadi",
       "source": "Paradores",
       "url": "https://paradores.es/es/reservas/ofertas/788/338",
+      "expiresAt": "2027-12-29T22:59:59Z",
       "verifiedAt": "2026-12-08",
       "description": "Oferta limitada. Este parador es una excepción a la media pensión: exige alojamiento y desayuno, con un mínimo de dos noches. No confirma ocupación de cinco personas en una habitación.",
-      "expiresAt": "2027-12-29T22:59:59Z",
       "category": "hotel",
       "familyDiscount": false,
       "firstSeen": "2026-12-08T20:00:00Z",
@@ -248,10 +243,10 @@
       "region": "Aragón",
       "source": "Camping Peña Montañesa",
       "url": "https://www.penamontanesa.com/ofertas/familias-monoparentales-numerosas/",
+      "expiresAt": "2026-12-31T22:59:59Z",
       "verifiedAt": "2026-12-08",
       "description": "Tarifa promocional de la temporada 2026, salvo julio y agosto, no acumulable. Comprueba sus condiciones familiares y si quedan fechas de apertura; la ficha del bungalow familiar admite hasta cinco personas.",
       "capacityEvidence": "https://www.penamontanesa.com/alojamientos/bungalow-5-personas/",
-      "expiresAt": "2026-12-31T22:59:59Z",
       "category": "camping",
       "capacity": 5,
       "familyDiscount": true,
@@ -303,7 +298,7 @@
       "description": "Los vales de la campaña pueden canjearse en establecimientos de Euskadi, con las tarjetas EROSKI Club y Hirukide. Consulta cada cupón y sus condiciones.",
       "expiresAt": "2027-01-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-26T21:06:24Z"
+      "lastSeen": "2026-12-27T00:50:27Z"
     },
     {
       "id": "hirukide-euskadi-lowcost",
@@ -316,7 +311,7 @@
       "description": "La guía 2026 publica 3 céntimos por litro con la tarjeta correspondiente. Incluye estaciones de Berriz, Gordexola y Ortuella; solicita las instrucciones a Hirukide.",
       "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-26T21:06:24Z"
+      "lastSeen": "2026-12-27T00:50:27Z"
     },
     {
       "id": "hirukide-krunch",
@@ -329,7 +324,7 @@
       "description": "La guía autonómica 2026 lista un 10 % salvo productos que ya estén en oferta. Comprueba las condiciones en el local antes del pedido.",
       "reviewBy": "2026-12-31T22:59:59Z",
       "firstSeen": "2026-12-08T20:00:00Z",
-      "lastSeen": "2026-12-26T21:06:24Z"
+      "lastSeen": "2026-12-27T00:50:27Z"
     }
   ],
   "events": [
