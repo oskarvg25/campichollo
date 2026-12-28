@@ -15,8 +15,8 @@
       "url": "https://campinglapineda.com/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"6369b3fdf4d33b9fdbec797f43a4faf3\"",
-        "Last-Modified": "Mon, 21 Dec 2026 20:22:47 GMT"
+        "ETag": "\"601fa6f851f7b259ca90cfc778c10bca\"",
+        "Last-Modified": "Mon, 28 Dec 2026 19:16:43 GMT"
       }
     },
     "campings-cv": {
@@ -33,8 +33,8 @@
       "url": "https://www.fanucova.org/feed/",
       "status": "ok",
       "validators": {
-        "ETag": "\"ce3e0f1a35b2191df7bfe733b33be981\"",
-        "Last-Modified": "Thu, 24 Dec 2026 10:13:12 GMT"
+        "ETag": "\"ee1c793cc5aee002e539ff4633a1001e\"",
+        "Last-Modified": "Mon, 28 Dec 2026 14:29:15 GMT"
       }
     },
     "turismo-asturias": {
@@ -128,7 +128,7 @@
       "source": "Camping La Pineda de Salou",
       "title": "Descuentos Early Booking 2027 en reservas anticipadas para estancias en parcelas, mobil homes & bungalows",
       "url": "https://campinglapineda.com/descuentos-early-booking-2027-para-reservas-anticipadas-de-parcelas-camping-mobil-homes-en-tarragona/",
-      "publishedAt": "2026-11-06T06:10:17Z",
+      "publishedAt": "2026-12-27T19:10:17Z",
       "status": "pendiente_de_verificar",
       "signal": null,
       "detectedAt": "2026-12-09T09:28:47Z",
